@@ -49,11 +49,13 @@ Après chaque univers : séquence de classement (D42), comprise dans la durée d
 | 3.2 Mime-dessin | Faire reconnaître des références en mimant ou en dessinant | Représentant, 🏃 | E1, E2 |
 
 ### 4. CULTURE
+✅ Règles 4.1 et 4.3 validées le 15/12, 4.2 à définir : [sequences/4-culture.md](sequences/4-culture.md)
+
 | Séquence | Mécanique | Participation | Lien catalogue |
 |---|---|---|---|
-| 4.1 Plus ou moins / Timeline | Estimation et chronologie | Équipe | A3, A5 |
+| 4.1 Estimation · Plus ou moins · Timeline | Estimation, plus/moins, chronologie | Équipe | A3, A5 |
 | 4.2 Référence de Dijon | Questions Dijon / Bourgogne, en mode quiz sympa ❓ règle à définir | ? | A7, D63 |
-| 4.3 Quiz à compteur | 60 s par équipe, un maximum de bonnes réponses | Équipe | — |
+| 4.3 Quiz à compteur | Deux chronos de 60 s, la main passe à chaque bonne réponse | Équipe | — |
 
 ### 5. MUSIQUE
 | Séquence | Mécanique | Participation | Lien catalogue |

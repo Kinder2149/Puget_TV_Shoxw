@@ -104,3 +104,4 @@
 | D80 | Règles des 4 séquences CINÉMA : [sequences/1-cinema.md](sequences/1-cinema.md) | ✅ 15/12 |
 | D81 | Règles des 3 séquences BURGER QUIZ : [sequences/2-burger-quiz.md](sequences/2-burger-quiz.md) | ✅ 15/12 |
 | D82 | Règles des 2 séquences RÉFÉRENCES : [sequences/3-references.md](sequences/3-references.md) | ✅ 15/12 |
+| D83 | Règles des séquences CULTURE 4.1 et 4.3 (4.2 en attente, Q17) : [sequences/4-culture.md](sequences/4-culture.md) | ✅ 15/12 |

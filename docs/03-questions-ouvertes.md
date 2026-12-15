@@ -21,7 +21,7 @@
 - Q13 — Ouverture de l'émission : générique + présentation des candidats (cartes) + constitution des équipes sur place ?
 - ~~Q14~~ — ✅ Résolu le 15/12 → minutage validé dans [10-deroule.md](10-deroule.md).
 - Q16 — Règles détaillées et participation de chaque séquence (axe 1).
-- Q17 — Règle de « Référence de Dijon ».
+- Q17 — Règle de « Référence de Dijon » : Kinder y reviendra plus tard. 💡 Piste du 15/12 : photo très zoomée d'un détail de Dijon, dézoom en 3 étapes, chaque équipe verrouille sa réponse une fois (plus tôt = plus de points), anecdote à la révélation ; 8 mystères préparés.
 
 ### Équipes
 - Q20 — Les 2 noms d'équipes (+ les noms des 4 demi-équipes pour la finale ?).
