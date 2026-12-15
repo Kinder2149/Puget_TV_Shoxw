@@ -58,11 +58,13 @@ Après chaque univers : séquence de classement (D42), comprise dans la durée d
 | 4.3 Quiz à compteur | Deux chronos de 60 s, la main passe à chaque bonne réponse | Équipe | — |
 
 ### 5. MUSIQUE
+✅ Règles validées le 15/12 : [sequences/5-musique.md](sequences/5-musique.md)
+
 | Séquence | Mécanique | Participation | Lien catalogue |
 |---|---|---|---|
 | 5.1 Quiz musical | 60 s par équipe | Équipe | C1 |
 | 5.2 Maximum de références en 30 s | Version musicale du 2.1 | 2-3 joueurs | — |
-| 5.3 Blind-test mémoire | Reconnaître et retrouver des morceaux | Équipe | C1, C2 |
+| 5.3 Blind-test mémoire | ~10 chansons d'affilée, liste écrite dans l'ordre | Équipe | C1, C2 |
 
 ### 6. GRANDE FINALE
 Voir [07-finale.md](07-finale.md). Chaque équipe est coupée en deux pour faire 4 équipes, ou bien on joue une finale de remplacement à 2 équipes (D54, choix sur place).

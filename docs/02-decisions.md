@@ -105,3 +105,4 @@
 | D81 | Règles des 3 séquences BURGER QUIZ : [sequences/2-burger-quiz.md](sequences/2-burger-quiz.md) | ✅ 15/12 |
 | D82 | Règles des 2 séquences RÉFÉRENCES : [sequences/3-references.md](sequences/3-references.md) | ✅ 15/12 |
 | D83 | Règles des séquences CULTURE 4.1 et 4.3 (4.2 en attente, Q17) : [sequences/4-culture.md](sequences/4-culture.md) | ✅ 15/12 |
+| D84 | Règles des 3 séquences MUSIQUE : [sequences/5-musique.md](sequences/5-musique.md) | ✅ 15/12 |
