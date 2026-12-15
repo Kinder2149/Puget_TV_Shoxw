@@ -1,6 +1,8 @@
 # Séquences, animations et habillage sonore
 
-## 1. Structure en 5 actes 💡 (acceptée comme piste, pas figée — Q12)
+## 1. ~~Structure en 5 actes~~ — remplacée par les 5 univers (D09, voir [10-deroule.md](10-deroule.md))
+
+Ancienne piste, gardée pour mémoire :
 
 | Acte | Contenu | Durée indicative |
 |---|---|---|

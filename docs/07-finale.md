@@ -28,7 +28,9 @@ Exemple ×5 : +1 000 → +5 000 ; −3 000 → −15 000.
 - ❓ Q40 — Position des ×3, ×5, ×10 dans les 10 manches.
 - ❓ Q31 — Taux de conversion € → points (ou exprimer toute l'émission en €).
 - ❓ Q32/D55 — Calibrer les barèmes des manches pour qu'elles gardent du poids face à la finale. Ordre de grandeur : si la finale peut faire varier ±20 000, les manches doivent pouvoir creuser des écarts de quelques milliers.
-- ❓ Q03 — Que faire si on n'a que 2 ou 3 équipes (redécoupage en 4 ou finale de secours).
+- ✅ D54 — Sur place : chaque équipe coupée en deux, ou finale de remplacement à 2 équipes.
+- ❓ Q44 — Retour des gains des demi-équipes vers l'équipe mère ; choix de la finale de remplacement.
+- ❓ Q43 — Couleurs et tableau des scores à 4.
 - ⚠️ Éviter qu'une équipe sans rien à perdre joue n'importe comment et perturbe le classement.
 
 ## Idée proposée (💡) : 10 situations variées

@@ -12,9 +12,11 @@
 | D03 | Expérience = vraie compétition **+** spectacle (manches décalées, retournements, moments spectaculaires) | ✅ |
 | D04 | Ton : principalement grand public (A) avec une touche de parodie (C) | ✅ |
 | D05 | Durée cible : **45 à 60 minutes** | ✅ |
-| D06 | **6 à 8 manches**, finale comprise, transitions courtes mais scénarisées | ✅ |
+| D06 | ~~6 à 8 manches~~ → remplacé par D09 (5 univers, 15 séquences + finale) ; transitions courtes mais scénarisées | ✅ (⚠️ durée : Q15) |
 | D07 | Formats connus du grand public **revisités** avec des mécaniques originales | ✅ |
 | D08 | Difficulté variable : accessible, puis plus exigeante, avec pièges ; on mélange les types de manches (connaissance, mémoire, rapidité, créativité…) | ✅ |
+| D09 | **5 univers + finale, dans cet ordre** : CINÉMA → BURGER QUIZ → RÉFÉRENCES → CULTURE → MUSIQUE → GRANDE FINALE (détail : [10-deroule.md](10-deroule.md)) | ✅ 14/12 |
+| D09b | Principe général : **adaptation sur place** par le maître du jeu (équipes, finale, séquences) | ✅ 15/12 |
 
 ## Présentateur et pilotage
 
@@ -31,9 +33,9 @@
 
 | ID | Décision | Statut |
 |---|---|---|
-| D20 | 2 à 4 équipes selon le nombre de présents, générations mélangées | ✅ |
-| D21 | Équipes **fixes** du début à la fin | ✅ |
-| D22 | Noms d'équipes (2 à 4 identités) **préparés en amont** ; composition faite **sur place** | ✅ (voir ⚠️ Q01) |
+| D20 | ~~2 à 4 équipes selon le nombre de présents~~ → **2 équipes** (la plupart des jeux sont conçus pour 2), générations mélangées | ✅ 15/12 |
+| D21 | Équipes **fixes** du début à la fin (hors finale, voir D54) | ✅ |
+| D22 | ~~Compositions préparées + tirage au sort~~ → composition faite **sur place**, rien en avance | ✅ 15/12 |
 | D23 | Capitaine : **pas décidé**, on verra lors de la conception des manches si c'est utile | ✅ (reporté) |
 | D24 | Participation variée : toute l'équipe / un représentant / duels / désignation surprise ; les rôles tournent | ✅ |
 | D25 | Réponses : **système mixte** selon l'épreuve (oral, buzzer, ardoise, représentant, mime/dessin, confrontation) | ✅ |
@@ -67,7 +69,7 @@
 | D51 | Finale = **« Qui veut gagner de l'argent en masse ? »** (jeu personnel existant), ~10 manches internes | ✅ |
 | D52 | Résultat **cumulé** sur les 10 manches, environ −20 000 € à +20 000 € (parfois plus), converti en points | ✅ |
 | D53 | Multiplicateurs ×3, ×5, ×10 sur certaines manches internes, appliqués aux gains **et** aux pertes | ✅ |
-| D54 | Le jeu exige **4 équipes** : soit on redécoupe en 4 pour la finale, soit autre finale — adaptation sur place | ✅ (voir ❓ Q03) |
+| D54 | Le jeu exige **4 équipes** : sur place, soit **chaque équipe est coupée en deux** (4 demi-équipes), soit une **finale de remplacement** à 2 équipes | ✅ 15/12 |
 | D55 | Les barèmes des manches doivent être dans un ordre de grandeur proche de la finale | ✅ (principe) |
 
 ## Contenu et personnalisation

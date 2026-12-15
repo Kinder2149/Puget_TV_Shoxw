@@ -15,7 +15,8 @@
 | Format écrans | 16:9, 1920×1080, marges de sécurité, lisible depuis le canapé |
 | Noël | Très discret (quelques lumières chaudes au plus) |
 
-⚠️ Q02 : seulement deux couleurs d'équipe définies, il en faut **4** pour la finale.
+Équipes : **rouge** et **turquoise** (2 équipes, D20). Pour la finale à 4 demi-équipes, couleurs à définir (Q43).
+Cinq univers à habiller : CINÉMA · BURGER QUIZ · RÉFÉRENCES · CULTURE · MUSIQUE, + GRANDE FINALE (D09).
 
 ## Liste des visuels et avancement
 
@@ -23,12 +24,13 @@
 |---|---|---|---|
 | 1 | Logo PUGET TV SHOW | (conversation visuelle) | 🟡 traité, fichier à déposer (Q05) |
 | 2 | Fond générique | [prompts/02-fond-generique.md](prompts/02-fond-generique.md) | 🟡 prompt prêt |
-| 3 | Tableau des scores | [prompts/03-tableau-scores.md](prompts/03-tableau-scores.md) | 🟠 prompt à revoir (2 → 4 équipes) |
+| 3 | Tableau des scores | [prompts/03-tableau-scores.md](prompts/03-tableau-scores.md) | 🟡 prompt prêt (2 équipes OK) ; version finale à 4 à prévoir |
 | 4 | Annonce des points (gain / perte) | [prompts/04-annonce-points.md](prompts/04-annonce-points.md) | 🟡 prompt prêt |
 | 5 | Écrans de transition (thème / manche / on reprend) | [prompts/05-transitions.md](prompts/05-transitions.md) | 🟡 prompt prêt |
-| 6 | Carte participant (modèle) | [prompts/06-carte-participant.md](prompts/06-carte-participant.md) | 🟠 prompt à revoir (2 → 4 équipes) |
+| 6 | Carte participant (modèle) | [prompts/06-carte-participant.md](prompts/06-carte-participant.md) | 🟡 prompt prêt |
 | 7 | Écran question (base des épreuves) | — | ⏳ prochain |
-| — | Écrans spécifiques aux manches | — | ⛔ gelés tant que les manches ne sont pas choisies (Q06) |
+| 8 | Écrans d'univers (5 thèmes + finale) | — | ⏳ les univers sont connus, on peut les lancer |
+| — | Écrans spécifiques aux séquences | — | ⛔ après figeage des règles (axe 1) |
 
 ## Kit joueur (piste acceptée, contenu non figé)
 1. Présentation officielle · 2. Carte de joueur · 3. Fiche humoristique · 4. Identité de classement · 5. Badge personnel.

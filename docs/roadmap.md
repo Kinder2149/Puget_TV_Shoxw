@@ -18,8 +18,8 @@ Règle : **jouable d'abord, joli ensuite**. Chaque axe doit avoir une version mi
 
 | # | Axe | Où | Dépend de | Livrable | Version minimale jour J |
 |---|---|---|---|---|---|
-| 0 | **Figeage des fondations** | Conversation centrale | — | Q01-Q04, Q11-Q13 tranchées dans `02-decisions.md` | Obligatoire |
-| 1 | **Déroulé & manches** | Conversation d'axe | 0 | Liste des 6-8 manches + fiche règles par manche (`docs/manches/`) + conducteur | Obligatoire |
+| 0 | **Figeage des fondations** | Conversation centrale | — | ✅ Q01-Q04 tranchées le 15/12 ; reste Q13, Q15 (durée) | Obligatoire |
+| 1 | **Règles des séquences** | Conversation d'axe (une par univers possible) | 0 | Fiche règles de chacune des 15 séquences (`docs/sequences/`) + conducteur | Obligatoire |
 | 2 | **Barème & finale** | Conversation d'axe | 0, 1 | Barème de chaque manche, conversion finale, gestion 2-3 équipes | Obligatoire |
 | 3 | **Contenu** | Conversation d'axe (une par manche si besoin) | 1 | Questions/réponses, playlists, extraits (`contenu/`) | Obligatoire |
 | 4 | **Animation & séquences** | Conversation d'axe | 1 | Textes du présentateur, séquences humoristiques retenues, fiches de règles à lire | 2-3 séquences suffisent |

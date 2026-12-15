@@ -1,6 +1,6 @@
 # PUGET TV SHOW
 
-Émission de jeux télévisés familiale, jouée le soir de Noël à la maison : un présentateur (maître du jeu), 2 à 4 équipes intergénérationnelles, une télévision pilotée depuis un PC ou un téléphone.
+Émission de jeux télévisés familiale, jouée le soir de Noël à la maison : un présentateur (maître du jeu), 2 équipes intergénérationnelles faites sur place, 5 univers (Cinéma, Burger Quiz, Références, Culture, Musique) puis une grande finale, une télévision pilotée depuis un PC ou un téléphone.
 
 > Noël est l'occasion, pas le sujet : l'émission est **généraliste**, habillée pour Noël.
 
@@ -28,6 +28,7 @@
 | [docs/06-sequences-animations.md](docs/06-sequences-animations.md) | Séquences télé, animations visuelles, habillage sonore |
 | [docs/07-finale.md](docs/07-finale.md) | La finale « Qui veut gagner de l'argent en masse ? » |
 | [docs/08-references-culturelles.md](docs/08-references-culturelles.md) | Univers culturels à exploiter (films, musique, télé, Dijon) |
+| [docs/10-deroule.md](docs/10-deroule.md) | **Déroulé : les 5 univers, leurs 15 séquences et la finale** |
 | [docs/09-identite-visuelle.md](docs/09-identite-visuelle.md) | Charte graphique, liste des visuels, avancement |
 | [docs/prompts/](docs/prompts/) | Prompts de génération des visuels |
 | [docs/roadmap.md](docs/roadmap.md) | Feuille de route par axes |

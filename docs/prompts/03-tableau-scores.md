@@ -1,6 +1,6 @@
 # Prompt — Tableau des scores
 
-> ⚠️ Version actuelle pensée pour **2 équipes**. À revoir pour 2 à 4 équipes (Q02) avant production.
+> ✅ 2 équipes = format retenu (D20). Une variante à 4 sera nécessaire pour la finale (Q43).
 
 ---
 

@@ -1,7 +1,7 @@
 # Prompt — Fond générique PUGET TV SHOW
 
 > Décor récurrent : derrière le présentateur, annonces, transitions.
-> ⚠️ Mentionne « les cinq thèmes de l'émission » : à clarifier (Q04).
+> Les « cinq thèmes » = Cinéma, Burger Quiz, Références, Culture, Musique (D09).
 
 ---
 

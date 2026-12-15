@@ -1,6 +1,6 @@
 # Prompt — Modèle de carte participant
 
-> ⚠️ Parle des « deux équipes » : à revoir pour 2 à 4 équipes (Q02).
+> ✅ 2 équipes = format retenu (D20).
 
 ---
 
