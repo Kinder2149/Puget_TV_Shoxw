@@ -11,8 +11,8 @@
 | D02 | Émission **généraliste** ; Noël n'est que l'habillage et le prétexte | ✅ |
 | D03 | Expérience = vraie compétition **+** spectacle (manches décalées, retournements, moments spectaculaires) | ✅ |
 | D04 | Ton : principalement grand public (A) avec une touche de parodie (C) | ✅ |
-| D05 | Durée cible : **45 à 60 minutes** | ✅ |
-| D06 | ~~6 à 8 manches~~ → remplacé par D09 (5 univers, 15 séquences + finale) ; transitions courtes mais scénarisées | ✅ (⚠️ durée : Q15) |
+| D05 | Durée cible : ~~45 à 60 minutes~~ → **environ 90 minutes** (pour garder les 15 séquences + finale) | ✅ 15/12 |
+| D06 | ~~6 à 8 manches~~ → remplacé par D09 (5 univers, 15 séquences + finale) ; transitions courtes mais scénarisées | ✅ 15/12 |
 | D07 | Formats connus du grand public **revisités** avec des mécaniques originales | ✅ |
 | D08 | Difficulté variable : accessible, puis plus exigeante, avec pièges ; on mélange les types de manches (connaissance, mémoire, rapidité, créativité…) | ✅ |
 | D09 | **5 univers + finale, dans cet ordre** : CINÉMA → BURGER QUIZ → RÉFÉRENCES → CULTURE → MUSIQUE → GRANDE FINALE (détail : [10-deroule.md](10-deroule.md)) | ✅ 14/12 |

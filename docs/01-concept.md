@@ -10,6 +10,7 @@ Une vraie émission de jeux télévisés familiale, jouée à la maison le soir 
 
 ## Public
 - 7 à 14 personnes, de 10 à 80 ans, réparties sur place en **2 équipes**.
+- Durée : **environ 90 minutes**.
 - Un seul enfant (10 ans), tous les autres adultes.
 - Très branchés années 70/80/90/2000, culture cinéma française et hollywoodienne.
 - Majoritairement bourguignons (Dijon).

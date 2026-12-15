@@ -8,7 +8,7 @@
 | ~~Q02~~ | ~~Visuels prévus pour 2 équipes~~ | ✅ Résolu le 15/12 → D20 : 2 équipes, les prompts sont donc justes. Reste seulement l'affichage de la finale à 4 (Q43). | |
 | ~~Q03~~ | ~~Finale à 4 équipes~~ | ✅ Résolu le 15/12 → D54 : équipes coupées en deux ou finale de remplacement. Reste Q44. | |
 | ~~Q04~~ | ~~« Cinq thèmes »~~ | ✅ Résolu → D09 : Cinéma, Burger Quiz, Références, Culture, Musique. | |
-| Q15 | **15 séquences + finale en 45-60 min** | 4+3+2+3+3 séquences + ~10 manches de finale + classements ≈ 2 min 30 par séquence. Le « 6 à 8 manches » de départ ne correspond plus. | Soit viser ~75-90 min, soit marquer des séquences « sautables » que le maître du jeu choisit en direct. |
+| ~~Q15~~ | ~~15 séquences en 45-60 min~~ | ✅ Résolu le 15/12 → D05 : durée portée à ~90 min. | |
 | Q05 | **Logo** | Le prompt du fond dit que « le logo a été traité dans un travail précédent ». | Déposer le logo validé dans `assets/` et noter son statut. |
 | Q06 | **Production des visuels avant les règles** | On a déjà démarré la production visuelle alors que les manches ne sont pas définies (risque d'inversion signalé). | Limiter les visuels aux éléments génériques ; geler les écrans spécifiques aux manches jusqu'au choix des manches. |
 
@@ -19,7 +19,7 @@
 - ~~Q11~~ — ✅ Fil continu (score cumulé D41).
 - ~~Q12~~ — Remplacé par D09 : la structure en 5 actes cède la place aux 5 univers.
 - Q13 — Ouverture de l'émission : générique + présentation des candidats (cartes) + constitution des équipes sur place ?
-- Q14 — Minutage de chaque univers (lié à Q15).
+- Q14 — Minutage de chaque univers : proposition dans [10-deroule.md](10-deroule.md), à valider.
 - Q16 — Règles détaillées et participation de chaque séquence (axe 1).
 - Q17 — Règle de « Référence de Dijon ».
 

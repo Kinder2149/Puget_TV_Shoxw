@@ -4,18 +4,20 @@
 
 ## Vue d'ensemble
 
-| # | Univers | Esprit | Séquences | Durée cible ❓ |
+| # | Univers | Esprit | Séquences | Durée 💡 |
 |---|---|---|---|---|
-| 0 | **Lancement** | Générique, présentation, constitution des 2 équipes sur place | — | ~5 min |
-| 1 | **CINÉMA** | Films français et internationaux : connaissances, mémoire, interprétation | 4 | ? |
-| 2 | **BURGER QUIZ** | Humour, questions décalées, pièges, rapidité | 3 | ? |
-| 3 | **RÉFÉRENCES** | Culture pop, associations d'idées, mimes, dessins | 2 | ? |
-| 4 | **CULTURE** | Connaissances générales, chronologie, estimation, réflexion | 3 | ? |
-| 5 | **MUSIQUE** | Blind-test, mémoire musicale, rapidité | 3 | ? |
-| 6 | **GRANDE FINALE** | Qui veut gagner de l'argent en masse — 4 équipes | ~10 manches | 10-15 min |
-| 7 | **Clôture** | Classement final, remise des prix, générique de fin | — | ~3 min |
+| 0 | **Lancement** | Générique, présentation, constitution des 2 équipes sur place | — | 5 min |
+| 1 | **CINÉMA** | Films français et internationaux : connaissances, mémoire, interprétation | 4 | 15 min |
+| 2 | **BURGER QUIZ** | Humour, questions décalées, pièges, rapidité | 3 | 12 min |
+| 3 | **RÉFÉRENCES** | Culture pop, associations d'idées, mimes, dessins | 2 | 10 min |
+| 4 | **CULTURE** | Connaissances générales, chronologie, estimation, réflexion | 3 | 12 min |
+| 5 | **MUSIQUE** | Blind-test, mémoire musicale, rapidité | 3 | 12 min |
+| 6 | **GRANDE FINALE** | Qui veut gagner de l'argent en masse — 4 équipes | ~10 manches | 18 min |
+| 7 | **Clôture** | Classement final, remise des prix, générique de fin | — | 5 min |
 
-Après chaque univers : séquence de classement (D42).
+Après chaque univers : séquence de classement (D42), comprise dans la durée de l'univers.
+
+**Total ≈ 89 min** (💡 répartition proposée, à valider — Q14). Une petite pause peut se glisser avant la finale, le temps de couper les équipes en deux.
 
 ## Détail des séquences
 
@@ -57,5 +59,5 @@ Après chaque univers : séquence de classement (D42).
 ### 6. GRANDE FINALE
 Voir [07-finale.md](07-finale.md). Chaque équipe est coupée en deux pour faire 4 équipes, ou bien on joue une finale de remplacement à 2 équipes (D54, choix sur place).
 
-## ⚠️ Point d'attention : le temps
-15 séquences + 10 manches de finale + classements + transitions en 45-60 min, cela fait **~2 min 30 par séquence** en moyenne. Voir Q15 : soit on allonge la durée, soit on prévoit des séquences **sautables** (le maître du jeu choisit en direct, D12).
+## Le temps
+Durée portée à **~90 min** (D05) : environ 3 à 4 min par séquence, classement compris. Le maître du jeu garde la liberté de raccourcir ou prolonger en direct (D12).
