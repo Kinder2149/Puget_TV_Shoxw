@@ -1,0 +1,93 @@
+# Registre des décisions
+
+> Source de vérité du projet. Seules les décisions **confirmées par le product owner** figurent ici.
+> Une décision qui change est barrée et remplacée, jamais effacée silencieusement.
+
+## Concept et format
+
+| ID | Décision | Statut |
+|---|---|---|
+| D01 | Émission de jeux TV familiale, nom : **PUGET TV SHOW** | ✅ |
+| D02 | Émission **généraliste** ; Noël n'est que l'habillage et le prétexte | ✅ |
+| D03 | Expérience = vraie compétition **+** spectacle (manches décalées, retournements, moments spectaculaires) | ✅ |
+| D04 | Ton : principalement grand public (A) avec une touche de parodie (C) | ✅ |
+| D05 | Durée cible : **45 à 60 minutes** | ✅ |
+| D06 | **6 à 8 manches**, finale comprise, transitions courtes mais scénarisées | ✅ |
+| D07 | Formats connus du grand public **revisités** avec des mécaniques originales | ✅ |
+| D08 | Difficulté variable : accessible, puis plus exigeante, avec pièges ; on mélange les types de manches (connaissance, mémoire, rapidité, créativité…) | ✅ |
+
+## Présentateur et pilotage
+
+| ID | Décision | Statut |
+|---|---|---|
+| D10 | Le présentateur est **uniquement présentateur** | ✅ |
+| D11 | Rôle : **maître du jeu** avec une touche de showman | ✅ |
+| D12 | Imprévus : conducteur préparé **+** liberté de modifier en direct | ✅ |
+| D13 | Le spectacle se joue entre le présentateur et la TV, pilotée depuis PC ou téléphone | ✅ |
+| D14 | Contenus visuels **et** sonores (images, extraits vidéo, musiques, jingles) intégrés | ✅ |
+| D15 | Une application de régie dédiée est **dans le périmètre**, conçue plus tard | ✅ |
+
+## Équipes et participation
+
+| ID | Décision | Statut |
+|---|---|---|
+| D20 | 2 à 4 équipes selon le nombre de présents, générations mélangées | ✅ |
+| D21 | Équipes **fixes** du début à la fin | ✅ |
+| D22 | Noms d'équipes (2 à 4 identités) **préparés en amont** ; composition faite **sur place** | ✅ (voir ⚠️ Q01) |
+| D23 | Capitaine : **pas décidé**, on verra lors de la conception des manches si c'est utile | ✅ (reporté) |
+| D24 | Participation variée : toute l'équipe / un représentant / duels / désignation surprise ; les rôles tournent | ✅ |
+| D25 | Réponses : **système mixte** selon l'épreuve (oral, buzzer, ardoise, représentant, mime/dessin, confrontation) | ✅ |
+| D26 | Téléphones : **un par équipe, ponctuellement**, seulement si la manche le nécessite | ✅ |
+| D27 | Matériel physique possible, défini lors de la conception de chaque épreuve | ✅ |
+| D28 | Environ 80 % de jeux assis / 20 % en mouvement (mélange assis + debout) | ✅ |
+
+## Mécaniques intergénérationnelles
+
+| ID | Décision | Statut |
+|---|---|---|
+| D30 | Les rôles d'aide sont **temporaires**, choisis par l'équipe à chaque manche (pas des compétences attribuées aux joueurs) | ✅ |
+| D31 | Rôles de base : Appel à l'ancien · Spécialiste d'une décennie · Joker intergénérationnel · Transmission | ✅ |
+| D32 | Exemple validé : une manche de questions récentes où un **ancien** de chaque équipe est en adversité, avec des aides nommées par l'équipe (et inversement un jeune sur la musique « de vieux ») | ✅ |
+| D33 | Ces mécaniques sont **propres à certaines manches**, pas un système global de jokers | ✅ |
+
+## Points et classement
+
+| ID | Décision | Statut |
+|---|---|---|
+| D40 | Les épreuves rapportent les points principaux ; bonus/malus ponctuels décidés par le maître du jeu, sans rendre le classement arbitraire | ✅ |
+| D41 | Score **cumulé** sur toute l'émission | ✅ |
+| D42 | Classement affiché à la TV **après chaque manche**, comme une petite séquence | ✅ |
+| D43 | Les règles doivent être faciles à comptabiliser sans casser l'animation | ✅ |
+
+## Finale
+
+| ID | Décision | Statut |
+|---|---|---|
+| D50 | Toutes les équipes jouent la finale, qui peut **tout bousculer** | ✅ |
+| D51 | Finale = **« Qui veut gagner de l'argent en masse ? »** (jeu personnel existant), ~10 manches internes | ✅ |
+| D52 | Résultat **cumulé** sur les 10 manches, environ −20 000 € à +20 000 € (parfois plus), converti en points | ✅ |
+| D53 | Multiplicateurs ×3, ×5, ×10 sur certaines manches internes, appliqués aux gains **et** aux pertes | ✅ |
+| D54 | Le jeu exige **4 équipes** : soit on redécoupe en 4 pour la finale, soit autre finale — adaptation sur place | ✅ (voir ❓ Q03) |
+| D55 | Les barèmes des manches doivent être dans un ordre de grandeur proche de la finale | ✅ (principe) |
+
+## Contenu et personnalisation
+
+| ID | Décision | Statut |
+|---|---|---|
+| D60 | Pas (ou très peu) d'anecdotes familiales dans les questions | ✅ |
+| D61 | La personnalisation passe par les **cartes personnages** | ✅ |
+| D62 | Les cartes sont identitaires et humoristiques : **aucun avantage de jeu** | ✅ |
+| D63 | Culture générale locale : **Dijon / Bourgogne en mode quiz sympa** (pas une leçon d'histoire) | ✅ |
+| D64 | Références culturelles de base : voir [08-references-culturelles.md](08-references-culturelles.md) | ✅ |
+| D65 | On garde **toutes** les idées de jeux pour l'instant ; le tri viendra plus tard | ✅ |
+
+## Identité visuelle
+
+| ID | Décision | Statut |
+|---|---|---|
+| D70 | Les visuels sont produits dans une **conversation dédiée** | ✅ |
+| D71 | Palette : bleu nuit #101C3B · or #F5B82E · rouge #D92E42 · turquoise #23B8B0 · ivoire #F4F0E7 | ✅ (utilisée dans les prompts) |
+| D72 | Écrans 16:9 (1920×1080), lisibles depuis le canapé ; Noël très discret | ✅ |
+| D73 | Chaque manche a son univers visuel et son **jingle**, dans une identité commune | ✅ |
+| D74 | Les supports d'un même joueur ne doivent pas être des copies d'un même visuel | ✅ |
+| D75 | Cartes joueurs générées à partir de photos fournies, ressemblance prioritaire, via un prompt générique | ✅ |
