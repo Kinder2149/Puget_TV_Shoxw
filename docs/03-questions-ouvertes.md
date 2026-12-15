@@ -19,7 +19,7 @@
 - ~~Q11~~ — ✅ Fil continu (score cumulé D41).
 - ~~Q12~~ — Remplacé par D09 : la structure en 5 actes cède la place aux 5 univers.
 - Q13 — Ouverture de l'émission : générique + présentation des candidats (cartes) + constitution des équipes sur place ?
-- Q14 — Minutage de chaque univers : proposition dans [10-deroule.md](10-deroule.md), à valider.
+- ~~Q14~~ — ✅ Résolu le 15/12 → minutage validé dans [10-deroule.md](10-deroule.md).
 - Q16 — Règles détaillées et participation de chaque séquence (axe 1).
 - Q17 — Règle de « Référence de Dijon ».
 

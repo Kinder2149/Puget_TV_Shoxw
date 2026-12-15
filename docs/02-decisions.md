@@ -16,6 +16,7 @@
 | D07 | Formats connus du grand public **revisités** avec des mécaniques originales | ✅ |
 | D08 | Difficulté variable : accessible, puis plus exigeante, avec pièges ; on mélange les types de manches (connaissance, mémoire, rapidité, créativité…) | ✅ |
 | D09 | **5 univers + finale, dans cet ordre** : CINÉMA → BURGER QUIZ → RÉFÉRENCES → CULTURE → MUSIQUE → GRANDE FINALE (détail : [10-deroule.md](10-deroule.md)) | ✅ 14/12 |
+| D09c | Minutage validé : lancement 5 · Cinéma 15 · Burger Quiz 12 · Références 10 · Culture 12 · Musique 12 · Finale 18 · clôture 5 (≈ 89 min) | ✅ 15/12 |
 | D09b | Principe général : **adaptation sur place** par le maître du jeu (équipes, finale, séquences) | ✅ 15/12 |
 
 ## Présentateur et pilotage

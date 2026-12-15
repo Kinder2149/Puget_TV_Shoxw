@@ -18,7 +18,7 @@ Règle : **jouable d'abord, joli ensuite**. Chaque axe doit avoir une version mi
 
 | # | Axe | Où | Dépend de | Livrable | Version minimale jour J |
 |---|---|---|---|---|---|
-| 0 | **Figeage des fondations** | Conversation centrale | — | ✅ Q01-Q04 et Q15 (durée 90 min) tranchées le 15/12 ; reste Q13, Q14 | Obligatoire |
+| 0 | **Figeage des fondations** | Conversation centrale | — | ✅ Q01-Q04, Q14 et Q15 tranchées le 15/12 ; reste Q13 (ouverture) | Obligatoire |
 | 1 | **Règles des séquences** | Conversation d'axe (une par univers possible) | 0 | Fiche règles de chacune des 15 séquences (`docs/sequences/`) + conducteur | Obligatoire |
 | 2 | **Barème & finale** | Conversation d'axe | 0, 1 | Barème de chaque manche, conversion finale, gestion 2-3 équipes | Obligatoire |
 | 3 | **Contenu** | Conversation d'axe (une par manche si besoin) | 1 | Questions/réponses, playlists, extraits (`contenu/`) | Obligatoire |
@@ -49,3 +49,9 @@ On peut démarrer le squelette de l'app (affichage + scores + navigation) **en p
 - Chaque axe ouvert reçoit un **brief d'axe** préparé ici.
 - Chaque axe fermé revient avec un **bilan de clôture** → `docs/bilans/` → report dans `02-decisions.md`.
 - Un commit par mise à jour ; push systématique.
+
+## 📍 Point de reprise (15/12, fin de session)
+- Fondations figées : 2 équipes sur place, 5 univers dans l'ordre, ~90 min, minutage validé, finale adaptée sur place.
+- **Prochaine étape :** ouvrir l'axe 1 « Règles des séquences » (une conversation par univers possible), en commençant par CINÉMA. Le brief se prépare dans la conversation centrale.
+- Petites questions restantes : Q13 (ouverture), Q17 (Référence de Dijon), Q43-Q44 (finale à 4).
+- À déposer : logo et visuels validés (`assets/visuels/`), image des gains de la finale (`assets/finale/`).

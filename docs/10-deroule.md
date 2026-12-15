@@ -4,7 +4,7 @@
 
 ## Vue d'ensemble
 
-| # | Univers | Esprit | Séquences | Durée 💡 |
+| # | Univers | Esprit | Séquences | Durée ✅ |
 |---|---|---|---|---|
 | 0 | **Lancement** | Générique, présentation, constitution des 2 équipes sur place | — | 5 min |
 | 1 | **CINÉMA** | Films français et internationaux : connaissances, mémoire, interprétation | 4 | 15 min |
@@ -17,7 +17,7 @@
 
 Après chaque univers : séquence de classement (D42), comprise dans la durée de l'univers.
 
-**Total ≈ 89 min** (💡 répartition proposée, à valider — Q14). Une petite pause peut se glisser avant la finale, le temps de couper les équipes en deux.
+**Total ≈ 89 min** (✅ répartition validée le 15/12 — D09c). Une petite pause peut se glisser avant la finale, le temps de couper les équipes en deux.
 
 ## Détail des séquences
 
