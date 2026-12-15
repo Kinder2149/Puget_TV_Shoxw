@@ -15,9 +15,9 @@
 STATUT DU PROJET : Actif
 MISSION : Conception de l'émission — Cadrage
 REPRISE
-  Fait : concept, 5 univers et leurs 15 séquences, minutage (~90 min), finale adaptée sur place, règles CINÉMA et BURGER QUIZ (docs/02-decisions.md, D01 à D81)
+  Fait : concept, 5 univers et leurs 15 séquences, minutage (~90 min), finale adaptée sur place, règles CINÉMA, BURGER QUIZ et RÉFÉRENCES (docs/02-decisions.md, D01 à D82)
   Reste : règles des séquences, barème et finale, contenu, visuels, son, régie, répétition (docs/roadmap.md)
-  Prochaine action : phase 2, règles des 2 séquences RÉFÉRENCES (docs/10-deroule.md §3), même format que docs/sequences/1-cinema.md
+  Prochaine action : phase 2, règles des 3 séquences CULTURE (docs/10-deroule.md §4), dont Q17 Référence de Dijon, même format que docs/sequences/1-cinema.md
   Branche : main — Kinder2149/Puget_TV_Shoxw
   Date : 2026-12-15
 SERVICES : section 2
@@ -99,7 +99,7 @@ app/         régie et affichage TV (à venir, si Q70 retient l'application)
 | Date | Décision | Raison |
 |---|---|---|
 | 2026-12-15 | Projet rangé dans `applications_web`, famille Proche-petit groupe | Régie et affichage TV pilotés depuis PC ou téléphone, pour la famille |
-| 2026-12-14 / 15 | Les décisions ✅ de `docs/02-decisions.md` (D01 à D81) sont figées ; on n'en recopie pas le détail ici | Une information vit à un seul endroit |
+| 2026-12-14 / 15 | Les décisions ✅ de `docs/02-decisions.md` (D01 à D82) sont figées ; on n'en recopie pas le détail ici | Une information vit à un seul endroit |
 
 ---
 

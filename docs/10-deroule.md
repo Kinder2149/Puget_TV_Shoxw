@@ -41,9 +41,11 @@ Après chaque univers : séquence de classement (D42), comprise dans la durée d
 | 2.3 Ouvrez bien les yeux ! | Images fugaces, observation | Équipe | D1 |
 
 ### 3. RÉFÉRENCES
+✅ Règles validées le 15/12 : [sequences/3-references.md](sequences/3-references.md)
+
 | Séquence | Mécanique | Participation | Lien catalogue |
 |---|---|---|---|
-| 3.1 Références au buzzer | Buzzer libre, duos, générations opposées avec bonus | Buzzer / duos | A2, B5 |
+| 3.1 Références au buzzer | 3 modes enchaînés : solo, duo, génération opposée avec bonus | Buzzer / duos | A2, B5 |
 | 3.2 Mime-dessin | Faire reconnaître des références en mimant ou en dessinant | Représentant, 🏃 | E1, E2 |
 
 ### 4. CULTURE
