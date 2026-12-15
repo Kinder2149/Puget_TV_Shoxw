@@ -18,19 +18,20 @@
 | 2 X / 2 Y | Y gagnent +1 000 ; X perdent −1 000 |
 | 1 X / 3 Y | X gagne +3 000 ; Y perdent −1 000 |
 | 4 X | X perdent −1 000 |
-| 4 Y | X gagne +1 000 ⚠️ probablement « Y gagnent +1 000 » (Q41) |
+| 4 Y | les 4 Y gagnent +1 000 (✅ corrigé, Q41) |
 
 Exemple ×5 : +1 000 → +5 000 ; −3 000 → −15 000.
 
 > 📎 Déposer l'image source dans `assets/finale/` pour référence.
 
 ## Points ouverts
-- ❓ Q40 — Position des ×3, ×5, ×10 dans les 10 manches.
+- ✅ Q40 — Multiplicateurs aux manches **5 (×3), 8 (×5), 10 (×10)**, annoncés et affichés dès le début de la finale.
+- ✅ Q42 — Finale jouée en **euros**, convertis en points à la fin (taux : Q31).
 - ❓ Q31 — Taux de conversion € → points (ou exprimer toute l'émission en €).
 - ❓ Q32/D55 — Calibrer les barèmes des manches pour qu'elles gardent du poids face à la finale. Ordre de grandeur : si la finale peut faire varier ±20 000, les manches doivent pouvoir creuser des écarts de quelques milliers.
-- ✅ D54 — Sur place : chaque équipe coupée en deux, ou finale de remplacement à 2 équipes.
-- ❓ Q44 — Retour des gains des demi-équipes vers l'équipe mère ; choix de la finale de remplacement.
-- ❓ Q43 — Couleurs et tableau des scores à 4.
+- ✅ D54 — Toujours 4 demi-équipes (chaque équipe coupée en deux), pas de finale de remplacement.
+- ✅ Q44 — Total de l'équipe mère = **somme** de ses deux demi-équipes.
+- ✅ Q43 — Deux nuances par équipe mère ; à l'écran, demi-équipes regroupées sous leur équipe, total de l'équipe mère dessous (rendu : axe Identité visuelle).
 - ⚠️ Éviter qu'une équipe sans rien à perdre joue n'importe comment et perturbe le classement.
 
 ## Idée proposée (💡) : 10 situations variées

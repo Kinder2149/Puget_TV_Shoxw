@@ -20,7 +20,7 @@
 - ~~Q12~~ — Remplacé par D09 : la structure en 5 actes cède la place aux 5 univers.
 - Q13 — Ouverture de l'émission : générique + présentation des candidats (cartes) + constitution des équipes sur place ?
 - ~~Q14~~ — ✅ Résolu le 15/12 → minutage validé dans [10-deroule.md](10-deroule.md).
-- Q16 — Règles détaillées et participation de chaque séquence (axe 1).
+- ~~Q16~~ — ✅ Résolu le 15/12 → `docs/sequences/` (D80 à D84), sauf 4.2 Dijon (Q17).
 - Q17 — Règle de « Référence de Dijon » : Kinder y reviendra plus tard. 💡 Piste du 15/12 : photo très zoomée d'un détail de Dijon, dézoom en 3 étapes, chaque équipe verrouille sa réponse une fois (plus tôt = plus de points), anecdote à la révélation ; 8 mystères préparés.
 
 ### Équipes
@@ -34,11 +34,11 @@
 - Q32 — Faut-il plafonner l'impact de la finale pour que les manches gardent de la valeur ?
 
 ### Finale
-- Q40 — Les 10 manches internes, leurs gains et l'emplacement des ×3, ×5, ×10.
-- Q41 — Vérifier la ligne « 4 Y → X gagne +1 000 $ » du tableau des gains (probable erreur, devrait être Y).
-- Q42 — Unité : $ dans l'image, € dans les discussions.
-- Q43 — Affichage de la finale à 4 : couleurs des demi-équipes (par ex. deux nuances de rouge, deux de turquoise ?) et tableau des scores à 4.
-- Q44 — Si on coupe en 4 : comment les gains des deux demi-équipes reviennent-ils à l'équipe mère (somme ?) ; et quelle finale de remplacement à 2 équipes ?
+- ~~Q40~~ — ✅ Résolu le 15/12 (D54, D56 à D59) — Les 10 manches internes, leurs gains et l'emplacement des ×3, ×5, ×10.
+- ~~Q41~~ — ✅ Résolu le 15/12 (D54, D56 à D59) — Vérifier la ligne « 4 Y → X gagne +1 000 $ » du tableau des gains (probable erreur, devrait être Y).
+- ~~Q42~~ — ✅ Résolu le 15/12 (D54, D56 à D59) — Unité : $ dans l'image, € dans les discussions.
+- ~~Q43~~ — ✅ Résolu le 15/12 (D54, D56 à D59) — Affichage de la finale à 4 : couleurs des demi-équipes (par ex. deux nuances de rouge, deux de turquoise ?) et tableau des scores à 4.
+- ~~Q44~~ — ✅ Résolu le 15/12 (D54, D56 à D59) — Si on coupe en 4 : comment les gains des deux demi-équipes reviennent-ils à l'équipe mère (somme ?) ; et quelle finale de remplacement à 2 équipes ?
 
 ### Contenu
 - Q50 — Questions, extraits musicaux et vidéos de chaque manche.

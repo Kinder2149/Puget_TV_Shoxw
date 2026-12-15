@@ -50,7 +50,11 @@ On peut démarrer le squelette de l'app (affichage + scores + navigation) **en p
 - Chaque axe fermé revient avec un **bilan de clôture** → `docs/bilans/` → report dans `02-decisions.md`.
 - Un commit par mise à jour ; push systématique.
 
-## 📍 Point de reprise (15/12, fin de session)
+## 📍 Point de reprise (15/12, soir)
+- ✅ Axe 1 terminé : règles des 5 univers et de la finale (`docs/sequences/`, `07-finale.md`), sauf 4.2 Dijon (Q17).
+- Prochaine étape : axe 2 Barème (Q30-Q32), puis décision technique Q70.
+
+## Point de reprise précédent (15/12, fin de session)
 - Fondations figées : 2 équipes sur place, 5 univers dans l'ordre, ~90 min, minutage validé, finale adaptée sur place.
 - **Prochaine étape :** ouvrir l'axe 1 « Règles des séquences » (une conversation par univers possible), en commençant par CINÉMA. Le brief se prépare dans la conversation centrale.
 - Petites questions restantes : Q13 (ouverture), Q17 (Référence de Dijon), Q43-Q44 (finale à 4).

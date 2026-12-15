@@ -72,7 +72,11 @@
 | D51 | Finale = **« Qui veut gagner de l'argent en masse ? »** (jeu personnel existant), ~10 manches internes | ✅ |
 | D52 | Résultat **cumulé** sur les 10 manches, environ −20 000 € à +20 000 € (parfois plus), converti en points | ✅ |
 | D53 | Multiplicateurs ×3, ×5, ×10 sur certaines manches internes, appliqués aux gains **et** aux pertes | ✅ |
-| D54 | Le jeu exige **4 équipes** : sur place, soit **chaque équipe est coupée en deux** (4 demi-équipes), soit une **finale de remplacement** à 2 équipes | ✅ 15/12 |
+| D54 | Le jeu exige **4 équipes** : ~~soit coupe en deux, soit finale de remplacement à 2~~ → **toujours** chaque équipe coupée en deux (4 demi-équipes) | ✅ 15/12 |
+| D56 | Tableau des gains corrigé : 4 Y → les 4 gagnent +1 000 | ✅ 15/12 |
+| D57 | Multiplicateurs aux manches 5 (×3), 8 (×5), 10 (×10), annoncés dès le début | ✅ 15/12 |
+| D58 | Finale en euros, convertis en points à la fin (taux au barème, Q31) | ✅ 15/12 |
+| D59 | Total d'une équipe mère = somme de ses deux demi-équipes ; à l'écran, deux nuances de sa couleur, demi-équipes regroupées sous elle | ✅ 15/12 |
 | D55 | Les barèmes des manches doivent être dans un ordre de grandeur proche de la finale | ✅ (principe) |
 
 ## Contenu et personnalisation

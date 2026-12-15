@@ -15,9 +15,9 @@
 STATUT DU PROJET : Actif
 MISSION : Conception de l'émission — Cadrage
 REPRISE
-  Fait : concept, 5 univers et leurs 15 séquences, minutage (~90 min), finale adaptée sur place, règles des 5 univers sauf 4.2 Dijon (docs/sequences/, D01 à D84)
+  Fait : concept, 5 univers et leurs 15 séquences, minutage (~90 min), finale adaptée sur place, règles des 5 univers sauf 4.2 Dijon (docs/sequences/) et de la finale (docs/07-finale.md), D01 à D84
   Reste : règles des séquences, barème et finale, contenu, visuels, son, régie, répétition (docs/roadmap.md)
-  Prochaine action : phase 2, règles de la GRANDE FINALE (docs/07-finale.md, Q40 à Q44) ; Q17 (Dijon) en attente de Kinder, même format que docs/sequences/1-cinema.md
+  Prochaine action : phase 2, barème des points (Q30 à Q32, docs/03-questions-ouvertes.md) ; puis Q70 (outil de régie) ; Q17 (Dijon) en attente de Kinder, même format que docs/sequences/1-cinema.md
   Branche : main — Kinder2149/Puget_TV_Shoxw
   Date : 2026-12-15
 SERVICES : section 2
@@ -125,8 +125,8 @@ app/         régie et affichage TV (à venir, si Q70 retient l'application)
 
 ## 9. BACKLOG
 
-1. Règles de la finale (axe 1, fin) ; Q17 Dijon
-2. Barème et finale (axe 2)
+1. Barème (axe 2) ; Q17 Dijon
+2. Décision technique Q70 à Q72
 3. Contenu : questions, extraits, playlists (axe 3)
 4. Animation, visuels, son (axes 4 à 6)
 5. Régie technique selon Q70 (axe 7)
