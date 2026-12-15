@@ -29,6 +29,8 @@
 | [docs/07-finale.md](docs/07-finale.md) | La finale « Qui veut gagner de l'argent en masse ? » |
 | [docs/08-references-culturelles.md](docs/08-references-culturelles.md) | Univers culturels à exploiter (films, musique, télé, Dijon) |
 | [docs/10-deroule.md](docs/10-deroule.md) | **Déroulé : les 5 univers, leurs 15 séquences et la finale** |
+| [docs/sequences/](docs/sequences/) | **Règles des séquences, univers par univers** |
+| [docs/11-bareme.md](docs/11-bareme.md) | **Barème des points et conversion de la finale** |
 | [docs/09-identite-visuelle.md](docs/09-identite-visuelle.md) | Charte graphique, liste des visuels, avancement |
 | [docs/prompts/](docs/prompts/) | Prompts de génération des visuels |
 | [docs/roadmap.md](docs/roadmap.md) | Feuille de route par axes |

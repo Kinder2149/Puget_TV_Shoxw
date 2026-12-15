@@ -15,9 +15,9 @@
 STATUT DU PROJET : Actif
 MISSION : Conception de l'émission — Cadrage
 REPRISE
-  Fait : concept, 5 univers et leurs 15 séquences, minutage (~90 min), finale adaptée sur place, règles des 5 univers sauf 4.2 Dijon (docs/sequences/) et de la finale (docs/07-finale.md), D01 à D84
+  Fait : concept, 5 univers et leurs 15 séquences, minutage (~90 min), finale adaptée sur place, règles des 5 univers sauf 4.2 Dijon (docs/sequences/) et de la finale (docs/07-finale.md), barème (docs/11-bareme.md), D01 à D85
   Reste : règles des séquences, barème et finale, contenu, visuels, son, régie, répétition (docs/roadmap.md)
-  Prochaine action : phase 2, barème des points (Q30 à Q32, docs/03-questions-ouvertes.md) ; puis Q70 (outil de régie) ; Q17 (Dijon) en attente de Kinder
+  Prochaine action : phase 2, décision technique Q70 à Q72 (outil de régie, affichage TV, plan B) ; Q17 (Dijon) en attente de Kinder
   Branche : main — Kinder2149/Puget_TV_Shoxw
   Date : 2026-12-15
 SERVICES : section 2
@@ -99,7 +99,7 @@ app/         régie et affichage TV (à venir, si Q70 retient l'application)
 | Date | Décision | Raison |
 |---|---|---|
 | 2026-12-15 | Projet rangé dans `applications_web`, famille Proche-petit groupe | Régie et affichage TV pilotés depuis PC ou téléphone, pour la famille |
-| 2026-12-14 / 15 | Les décisions ✅ de `docs/02-decisions.md` (D01 à D84) sont figées ; on n'en recopie pas le détail ici | Une information vit à un seul endroit |
+| 2026-12-14 / 15 | Les décisions ✅ de `docs/02-decisions.md` (D01 à D85) sont figées ; on n'en recopie pas le détail ici | Une information vit à un seul endroit |
 
 ---
 
@@ -125,8 +125,7 @@ app/         régie et affichage TV (à venir, si Q70 retient l'application)
 
 ## 9. BACKLOG
 
-1. Barème (axe 2) ; Q17 Dijon
-2. Décision technique Q70 à Q72
+1. Décision technique Q70 à Q72 ; Q17 Dijon, Q13, Q20
 3. Contenu : questions, extraits, playlists (axe 3)
 4. Animation, visuels, son (axes 4 à 6)
 5. Régie technique selon Q70 (axe 7)

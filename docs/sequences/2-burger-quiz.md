@@ -2,7 +2,7 @@
 
 > ✅ Validé le 15/12. Durée de l'univers : 12 min, classement compris (D09c).
 > Contenu préparé en double, choix et adaptation sur place par le maître du jeu (D09d).
-> Points : ❓ à fixer avec le barème (axe 2).
+> Points : voir [../11-bareme.md](../11-bareme.md) (D85).
 
 ## 2.1 Maximum de références en 30 s
 - 2 ou 3 joueurs par équipe (nombre ajusté sur place).

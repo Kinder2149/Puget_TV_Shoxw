@@ -29,9 +29,9 @@
 - Q22 — Besoin ou non d'un capitaine (à revoir pendant la conception des manches).
 
 ### Points
-- Q30 — Barème général des manches.
-- Q31 — Conversion € → points de la finale (ou inversement : tout en € ?).
-- Q32 — Faut-il plafonner l'impact de la finale pour que les manches gardent de la valeur ?
+- ~~Q30~~ — ✅ Résolu le 15/12 → [11-bareme.md](11-bareme.md) (D85) — Barème général des manches.
+- ~~Q31~~ — ✅ Résolu le 15/12 → [11-bareme.md](11-bareme.md) (D85) — Conversion € → points de la finale (ou inversement : tout en € ?).
+- ~~Q32~~ — ✅ Résolu le 15/12 → [11-bareme.md](11-bareme.md) (D85) — Faut-il plafonner l'impact de la finale pour que les manches gardent de la valeur ?
 
 ### Finale
 - ~~Q40~~ — ✅ Résolu le 15/12 (D54, D56 à D59) — Les 10 manches internes, leurs gains et l'emplacement des ×3, ×5, ×10.

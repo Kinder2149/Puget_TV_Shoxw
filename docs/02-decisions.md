@@ -110,3 +110,4 @@
 | D82 | Règles des 2 séquences RÉFÉRENCES : [sequences/3-references.md](sequences/3-references.md) | ✅ 15/12 |
 | D83 | Règles des séquences CULTURE 4.1 et 4.3 (4.2 en attente, Q17) : [sequences/4-culture.md](sequences/4-culture.md) | ✅ 15/12 |
 | D84 | Règles des 3 séquences MUSIQUE : [sequences/5-musique.md](sequences/5-musique.md) | ✅ 15/12 |
+| D85 | Barème des points des manches et conversion de la finale (1 point pour 1 000 €, sans plafond) : [11-bareme.md](11-bareme.md) | ✅ 15/12 |

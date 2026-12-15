@@ -2,7 +2,7 @@
 
 > ✅ 4.1 et 4.3 validées le 15/12 ; ❓ 4.2 à définir plus tard (Q17). Durée de l'univers : 12 min, classement compris (D09c).
 > Contenu préparé en double, choix et adaptation sur place par le maître du jeu (D09d).
-> Points : ❓ à fixer avec le barème (axe 2).
+> Points : voir [../11-bareme.md](../11-bareme.md) (D85).
 
 ## 4.1 Estimation · Plus ou moins · Timeline
 Questions sérieuses et loufoques mélangées (« Combien de moutarde un Dijonnais mange-t-il par an ? »).

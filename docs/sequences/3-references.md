@@ -2,7 +2,7 @@
 
 > ✅ Validé le 15/12. Durée de l'univers : 10 min, classement compris (D09c).
 > Contenu préparé en double, choix et adaptation sur place par le maître du jeu (D09d).
-> Points : ❓ à fixer avec le barème (axe 2).
+> Points : voir [../11-bareme.md](../11-bareme.md) (D85).
 
 ## 3.1 Références au buzzer
 - Une référence pop s'affiche à la TV (image, son, slogan à compléter) : dessins animés, pubs, émissions, jouets, jeux vidéo.

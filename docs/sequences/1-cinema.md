@@ -2,7 +2,7 @@
 
 > ✅ Validé le 15/12. Durée de l'univers : 15 min, classement compris (D09c).
 > Contenu préparé en double, choix et adaptation sur place par le maître du jeu (D09d).
-> Points : ❓ à fixer avec le barème (axe 2).
+> Points : voir [../11-bareme.md](../11-bareme.md) (D85).
 
 ## 1.1 Grand quiz cinéma
 - 8 questions jouées (4 par équipe, à tour de rôle) ; **16 préparées**.
