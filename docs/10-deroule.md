@@ -22,12 +22,14 @@ Après chaque univers : séquence de classement (D42), comprise dans la durée d
 ## Détail des séquences
 
 ### 1. CINÉMA
+✅ Règles validées le 15/12 : [sequences/1-cinema.md](sequences/1-cinema.md)
+
 | Séquence | Mécanique | Participation | Lien catalogue |
 |---|---|---|---|
-| 1.1 Grand quiz cinéma | Questions à 4 réponses, alternance entre équipes | Équipe | A1 |
-| 1.2 Question commune au buzzer | Les deux équipes peuvent répondre, la plus rapide | Buzzer | A2 |
-| 1.3 Duel intergénérationnel | Confrontation entre générations, bonus pour les joueurs en soutien | Duel + aides | B5, D30-D32 |
-| 1.4 Relais cinéma | Phrases tordues + films à faire deviner en mime | Relais, 🏃 | B1, E1, F2 |
+| 1.1 Grand quiz cinéma | 8 questions à 4 réponses, alternance, vol possible | Équipe | A1 |
+| 1.2 Question commune au buzzer | 6 questions ouvertes, buzzer-objet, duel pur | Duel | A2 |
+| 1.3 Duel intergénérationnel | 12 questions en 2 blocs d'époques, 4 pouvoirs à usage unique | Équipe + pouvoirs | B5, D30-D34 |
+| 1.4 Relais de l'information | File indienne, transmission sans son | Relais, 🏃 | F2 |
 
 ### 2. BURGER QUIZ
 | Séquence | Mécanique | Participation | Lien catalogue |

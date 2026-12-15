@@ -18,6 +18,7 @@
 | D09 | **5 univers + finale, dans cet ordre** : CINÉMA → BURGER QUIZ → RÉFÉRENCES → CULTURE → MUSIQUE → GRANDE FINALE (détail : [10-deroule.md](10-deroule.md)) | ✅ 14/12 |
 | D09c | Minutage validé : lancement 5 · Cinéma 15 · Burger Quiz 12 · Références 10 · Culture 12 · Musique 12 · Finale 18 · clôture 5 (≈ 89 min) | ✅ 15/12 |
 | D09b | Principe général : **adaptation sur place** par le maître du jeu (équipes, finale, séquences) | ✅ 15/12 |
+| D09d | Contenu préparé **en double** pour tout le projet ; le maître du jeu choisit et adapte sur place (moment, nombre de joueurs, une ou deux animations) | ✅ 15/12 |
 
 ## Présentateur et pilotage
 
@@ -52,6 +53,7 @@
 | D31 | Rôles de base : Appel à l'ancien · Spécialiste d'une décennie · Joker intergénérationnel · Transmission | ✅ |
 | D32 | Exemple validé : une manche de questions récentes où un **ancien** de chaque équipe est en adversité, avec des aides nommées par l'équipe (et inversement un jeune sur la musique « de vieux ») | ✅ |
 | D33 | Ces mécaniques sont **propres à certaines manches**, pas un système global de jokers | ✅ |
+| D34 | Les 4 rôles de D31 deviennent des **pouvoirs à usage unique** par équipe, portés par des joueurs désignés (détail : [sequences/1-cinema.md](sequences/1-cinema.md) §1.3) | ✅ 15/12 |
 
 ## Points et classement
 
@@ -94,3 +96,9 @@
 | D73 | Chaque manche a son univers visuel et son **jingle**, dans une identité commune | ✅ |
 | D74 | Les supports d'un même joueur ne doivent pas être des copies d'un même visuel | ✅ |
 | D75 | Cartes joueurs générées à partir de photos fournies, ressemblance prioritaire, via un prompt générique | ✅ |
+
+## Règles des séquences
+
+| ID | Décision | Statut |
+|---|---|---|
+| D80 | Règles des 4 séquences CINÉMA : [sequences/1-cinema.md](sequences/1-cinema.md) | ✅ 15/12 |
