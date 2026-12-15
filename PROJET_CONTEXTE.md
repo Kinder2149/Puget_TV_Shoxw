@@ -17,7 +17,7 @@ MISSION : Conception de l'émission — Cadrage
 REPRISE
   Fait : concept, 5 univers et leurs 15 séquences, minutage (~90 min), finale adaptée sur place, règles des 5 univers sauf 4.2 Dijon (docs/sequences/) et de la finale (docs/07-finale.md), D01 à D84
   Reste : règles des séquences, barème et finale, contenu, visuels, son, régie, répétition (docs/roadmap.md)
-  Prochaine action : phase 2, barème des points (Q30 à Q32, docs/03-questions-ouvertes.md) ; puis Q70 (outil de régie) ; Q17 (Dijon) en attente de Kinder, même format que docs/sequences/1-cinema.md
+  Prochaine action : phase 2, barème des points (Q30 à Q32, docs/03-questions-ouvertes.md) ; puis Q70 (outil de régie) ; Q17 (Dijon) en attente de Kinder
   Branche : main — Kinder2149/Puget_TV_Shoxw
   Date : 2026-12-15
 SERVICES : section 2
