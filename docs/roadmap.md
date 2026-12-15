@@ -52,7 +52,8 @@ On peut démarrer le squelette de l'app (affichage + scores + navigation) **en p
 
 ## 📍 Point de reprise (15/12, soir)
 - ✅ Axe 1 terminé : règles des 5 univers et de la finale (`docs/sequences/`, `07-finale.md`), sauf 4.2 Dijon (Q17).
-- Prochaine étape : axe 2 Barème (Q30-Q32), puis décision technique Q70.
+- ✅ Axe 2 Barème terminé (`11-bareme.md`, D85) ; décision technique prise (D86 à D88) : application locale, HDMI, pas de plan B.
+- Prochaine étape : figeage puis plan de la mission « application de régie ».
 
 ## Point de reprise précédent (15/12, fin de session)
 - Fondations figées : 2 équipes sur place, 5 univers dans l'ordre, ~90 min, minutage validé, finale adaptée sur place.

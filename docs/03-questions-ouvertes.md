@@ -52,6 +52,6 @@
 - Q62 — Contenu définitif des cartes joueurs (5 supports envisagés).
 
 ### Technique
-- Q70 — Outil de régie : PowerPoint/Keynote amélioré, web app, autre ?
-- Q71 — Pilotage depuis le téléphone, buzzers par téléphone, affichage TV (câble, Chromecast…).
-- Q72 — Plan B en cas de panne.
+- ~~Q70~~ — ✅ Résolu le 15/12 → D86 : application locale — Outil de régie : PowerPoint/Keynote amélioré, web app, autre ?
+- ~~Q71~~ — ✅ Résolu le 15/12 → D87 : câble HDMI, buzzers par téléphone parqués — Pilotage depuis le téléphone, buzzers par téléphone, affichage TV (câble, Chromecast…).
+- ~~Q72~~ — ✅ Résolu le 15/12 → D88 : pas de plan B, test en amont — Plan B en cas de panne.

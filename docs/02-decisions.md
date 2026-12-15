@@ -111,3 +111,11 @@
 | D83 | Règles des séquences CULTURE 4.1 et 4.3 (4.2 en attente, Q17) : [sequences/4-culture.md](sequences/4-culture.md) | ✅ 15/12 |
 | D84 | Règles des 3 séquences MUSIQUE : [sequences/5-musique.md](sequences/5-musique.md) | ✅ 15/12 |
 | D85 | Barème des points des manches et conversion de la finale (1 point pour 1 000 €, sans plafond) : [11-bareme.md](11-bareme.md) | ✅ 15/12 |
+
+## Régie technique
+
+| ID | Décision | Statut |
+|---|---|---|
+| D86 | Régie = **application locale** sur le PC : une page « TV » plein écran et une page « télécommande » sur le téléphone, reliées par le Wi-Fi de la maison, sans Internet ni compte ; socle « petit serveur Python + page web » (comme Pilotage) ; contenu dans des fichiers simples modifiables sans toucher au code | ✅ 15/12 |
+| D87 | PC relié à la TV par **câble HDMI**, son par la TV ; buzzers par téléphone non retenus (buzzer-objet) | ✅ 15/12 |
+| D88 | **Pas de plan B** en cas de panne : Kinder teste en amont (répétition du 23/12) | ✅ 15/12 |

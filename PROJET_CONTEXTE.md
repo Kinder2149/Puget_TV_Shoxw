@@ -15,14 +15,14 @@
 STATUT DU PROJET : Actif
 MISSION : Conception de l'émission — Cadrage
 REPRISE
-  Fait : concept, 5 univers et leurs 15 séquences, minutage (~90 min), finale adaptée sur place, règles des 5 univers sauf 4.2 Dijon (docs/sequences/) et de la finale (docs/07-finale.md), barème (docs/11-bareme.md), D01 à D85
+  Fait : concept, 5 univers et leurs 15 séquences, minutage (~90 min), finale adaptée sur place, règles des 5 univers sauf 4.2 Dijon (docs/sequences/) et de la finale (docs/07-finale.md), barème (docs/11-bareme.md), choix de la régie (D86 à D88)
   Reste : règles des séquences, barème et finale, contenu, visuels, son, régie, répétition (docs/roadmap.md)
-  Prochaine action : phase 2, décision technique Q70 à Q72 (outil de régie, affichage TV, plan B) ; Q17 (Dijon) en attente de Kinder
+  Prochaine action : phase 3, figeage puis plan de la mission « application de régie » ; Q17 (Dijon) en attente de Kinder
   Branche : main — Kinder2149/Puget_TV_Shoxw
   Date : 2026-12-15
 SERVICES : section 2
 IDÉES PARQUÉES :
-  - buzzers et réponses sur les téléphones des équipes (« Plan A+ », si le temps le permet)
+  - buzzers et réponses sur les téléphones des équipes (non retenu, D87)
 ```
 
 ---
@@ -33,7 +33,7 @@ IDÉES PARQUÉES :
 |---|---|
 | Nom | PUGET TV SHOW |
 | Famille | Proche-petit groupe |
-| Type | À trancher par Kinder (Q70) : petite application web locale proposée, diaporama en plan B |
+| Type | Web (application locale de régie, D86) |
 | Objectif (1 phrase) | Faire vivre en famille, le soir de Noël, une vraie émission de jeux télévisés : compétition entre 2 équipes intergénérationnelles et spectacle sur la TV. |
 | Statut | Voir le bloc STATUT en tête de fichier |
 | Utilisateurs | Un présentateur (maître du jeu) et 7 à 14 joueurs de 10 à 80 ans |
@@ -44,7 +44,7 @@ IDÉES PARQUÉES :
 
 ## 2. STACK ET SERVICES
 
-**Stack :** à trancher par Kinder au figeage (Q70, Q71, Q72). Rien n'est construit dans `app/`.
+**Stack :** socle 3 sans IA (méthode, 4_REFERENCE §5) : petit serveur Python local + pages HTML/CSS/JS (« TV » et « télécommande »), contenu en fichiers JSON ; PC relié à la TV en HDMI (D86, D87). Détail technique fixé au plan. Rien n'est construit dans `app/`.
 
 **Services**
 
@@ -99,7 +99,8 @@ app/         régie et affichage TV (à venir, si Q70 retient l'application)
 | Date | Décision | Raison |
 |---|---|---|
 | 2026-12-15 | Projet rangé dans `applications_web`, famille Proche-petit groupe | Régie et affichage TV pilotés depuis PC ou téléphone, pour la famille |
-| 2026-12-14 / 15 | Les décisions ✅ de `docs/02-decisions.md` (D01 à D85) sont figées ; on n'en recopie pas le détail ici | Une information vit à un seul endroit |
+| 2026-12-15 | Régie : socle 3 (serveur Python local + pages web) sans IA, sans service en ligne | Synchroniser la TV et le téléphone demande un petit serveur ; même principe que Pilotage |
+| 2026-12-14 / 15 | Les décisions ✅ de `docs/02-decisions.md` (D01 à D88) sont figées ; on n'en recopie pas le détail ici | Une information vit à un seul endroit |
 
 ---
 
@@ -125,7 +126,7 @@ app/         régie et affichage TV (à venir, si Q70 retient l'application)
 
 ## 9. BACKLOG
 
-1. Décision technique Q70 à Q72 ; Q17 Dijon, Q13, Q20
+1. Application de régie (axe 7) ; en parallèle Q17 Dijon, Q13 ouverture, Q20 noms d'équipes
 3. Contenu : questions, extraits, playlists (axe 3)
 4. Animation, visuels, son (axes 4 à 6)
 5. Régie technique selon Q70 (axe 7)
