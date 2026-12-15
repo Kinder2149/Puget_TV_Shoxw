@@ -1,0 +1,133 @@
+# PROJET_CONTEXTE — PUGET TV SHOW
+
+> Source de vérité absolue. Lire EN ENTIER avant toute action.
+> Toute décision qui contredit ce fichier est interdite.
+> Si une demande sort de ce cadre : poser UNE question avant d'agir.
+
+**Famille** : Proche-petit groupe
+**Dernière mise à jour** : 2026-12-15
+
+---
+
+## STATUT — fait foi pour les statuts (lu par Pilotage)
+
+```
+STATUT DU PROJET : Actif
+MISSION : Conception de l'émission — Cadrage
+REPRISE
+  Fait : concept, 5 univers et leurs 15 séquences, minutage (~90 min), finale adaptée sur place (docs/02-decisions.md, D01 à D75)
+  Reste : règles des séquences, barème et finale, contenu, visuels, son, régie, répétition (docs/roadmap.md)
+  Prochaine action : phase 2, règles des séquences de l'univers CINÉMA (docs/10-deroule.md §1), puis Q13, Q17, Q43-Q44
+  Branche : main — Kinder2149/Puget_TV_Shoxw
+  Date : 2026-12-15
+SERVICES : section 2
+IDÉES PARQUÉES :
+  - buzzers et réponses sur les téléphones des équipes (« Plan A+ », si le temps le permet)
+```
+
+---
+
+## 1. IDENTITÉ
+
+| Champ | Valeur |
+|---|---|
+| Nom | PUGET TV SHOW |
+| Famille | Proche-petit groupe |
+| Type | À trancher par Kinder (Q70) : petite application web locale proposée, diaporama en plan B |
+| Objectif (1 phrase) | Faire vivre en famille, le soir de Noël, une vraie émission de jeux télévisés : compétition entre 2 équipes intergénérationnelles et spectacle sur la TV. |
+| Statut | Voir le bloc STATUT en tête de fichier |
+| Utilisateurs | Un présentateur (maître du jeu) et 7 à 14 joueurs de 10 à 80 ans |
+| Échéance | Diffusion le 24-25 décembre 2026 ; répétition générale le 23 |
+| Dernière mise à jour | 2026-12-15 |
+
+---
+
+## 2. STACK ET SERVICES
+
+**Stack :** à trancher par Kinder au figeage (Q70, Q71, Q72). Rien n'est construit dans `app/`.
+
+**Services**
+
+| Service | À quoi il sert | Outil d'accès | État de connexion et date |
+|---|---|---|---|
+| GitHub (Kinder2149/Puget_TV_Shoxw) | Sauvegarde et reprise depuis n'importe quel poste | Ligne de commande (git) | Connecté, 2026-12-15 |
+
+---
+
+## 3. ARCHITECTURE
+
+```
+docs/        conception (source de travail : décisions, déroulé, questions ouvertes, prompts visuels, bilans)
+contenu/     questions, réponses, listes de blind test (à venir)
+assets/      visuels, sons, vidéos validés (à venir)
+app/         régie et affichage TV (à venir, si Q70 retient l'application)
+```
+
+---
+
+## 4. FONCTIONNALITÉS
+
+**✅ Stables**
+- Conception de base : voir `docs/02-decisions.md`.
+
+**🚧 En cours**
+- Conception de l'émission (phase 2) : règles des séquences.
+- Visuels génériques (prompts dans `docs/prompts/`), commencés en avance sur le cycle.
+
+**❌ Bugs connus**
+- aucun
+
+**🔒 Hors scope**
+- Anecdotes familiales dans les questions (D60).
+- Avantage de jeu lié aux cartes personnages (D62).
+
+---
+
+## 5. RÈGLES SPÉCIFIQUES AU PROJET
+
+- Le registre `docs/02-decisions.md` porte le détail des décisions du jeu ; toute décision de Kinder y est reportée, barrée et remplacée si elle change, jamais effacée.
+- Toujours distinguer ✅ Validé · 💡 Proposé · ❓ À définir ; une proposition de Claude n'est pas une décision.
+- Toute contradiction va dans `docs/03-questions-ouvertes.md`.
+- Ne jamais retirer une idée du catalogue sans accord (D65).
+- Jouable d'abord, joli ensuite : chaque axe a une version minimale qui suffit le jour J (`docs/roadmap.md`).
+- Visuels propres à une manche gelés tant que ses règles ne sont pas figées (Q06) ; seuls les visuels génériques avancent.
+
+---
+
+## 6. DÉCISIONS FIGÉES
+
+| Date | Décision | Raison |
+|---|---|---|
+| 2026-12-15 | Projet rangé dans `applications_web`, famille Proche-petit groupe | Régie et affichage TV pilotés depuis PC ou téléphone, pour la famille |
+| 2026-12-14 / 15 | Les décisions ✅ de `docs/02-decisions.md` (D01 à D75) sont figées ; on n'en recopie pas le détail ici | Une information vit à un seul endroit |
+
+---
+
+## 7. FICHIERS DE DOCUMENTATION
+
+| Fichier | Statut | Note |
+|---|---|---|
+| PROJET_CONTEXTE.md | ✅ | Ce fichier |
+| CHANGELOG.md | ✅ | |
+| CLAUDE.md | ✅ | Consignes du projet, antérieures à la méthode v9 : à aligner |
+| README.md | ✅ | Carte des documents |
+| docs/ | ✅ | Toute la conception |
+
+---
+
+## 8. SESSION EN COURS
+
+**Graphify :** ☐ GRAPH_REPORT.md lu | ☑ Absent → signalé, peu utile tant qu'il n'y a pas de code (R28)
+**Objectif de la session :** reprise du dépôt et création de cette fiche
+**Résultat fin de session :** projet rangé, fiche et CHANGELOG créés
+
+---
+
+## 9. BACKLOG
+
+1. Règles des 15 séquences, univers par univers (axe 1)
+2. Barème et finale (axe 2)
+3. Contenu : questions, extraits, playlists (axe 3)
+4. Animation, visuels, son (axes 4 à 6)
+5. Régie technique selon Q70 (axe 7)
+6. Répétition générale sur la vraie TV, plan B imprimé (axe 8)
