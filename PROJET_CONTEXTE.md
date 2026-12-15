@@ -13,11 +13,11 @@
 
 ```
 STATUT DU PROJET : Actif
-MISSION : Conception de l'émission — Cadrage
+MISSION : Application de régie — Cadrage
 REPRISE
   Fait : concept, 5 univers et leurs 15 séquences, minutage (~90 min), finale adaptée sur place, règles des 5 univers sauf 4.2 Dijon (docs/sequences/) et de la finale (docs/07-finale.md), barème (docs/11-bareme.md), choix de la régie (D86 à D88)
   Reste : règles des séquences, barème et finale, contenu, visuels, son, régie, répétition (docs/roadmap.md)
-  Prochaine action : phase 3, figeage puis plan de la mission « application de régie » ; Q17 (Dijon) en attente de Kinder
+  Prochaine action : phase 4, validation par Kinder du plan docs/plan-regie.md et de tous ses critères ; Q17 (Dijon) en attente de Kinder
   Branche : main — Kinder2149/Puget_TV_Shoxw
   Date : 2026-12-15
 SERVICES : section 2
@@ -34,6 +34,7 @@ IDÉES PARQUÉES :
 | Nom | PUGET TV SHOW |
 | Famille | Proche-petit groupe |
 | Type | Web (application locale de régie, D86) |
+| Profil de design | Vitrine (usage principal : le spectacle à la TV) ; charte : D71 à D75, `docs/09-identite-visuelle.md` |
 | Objectif (1 phrase) | Faire vivre en famille, le soir de Noël, une vraie émission de jeux télévisés : compétition entre 2 équipes intergénérationnelles et spectacle sur la TV. |
 | Statut | Voir le bloc STATUT en tête de fichier |
 | Utilisateurs | Un présentateur (maître du jeu) et 7 à 14 joueurs de 10 à 80 ans |
@@ -99,6 +100,7 @@ app/         régie et affichage TV (à venir, si Q70 retient l'application)
 | Date | Décision | Raison |
 |---|---|---|
 | 2026-12-15 | Projet rangé dans `applications_web`, famille Proche-petit groupe | Régie et affichage TV pilotés depuis PC ou téléphone, pour la famille |
+| 2026-12-15 | **Figeage** par Kinder : famille Proche-petit groupe, socle 3 sans IA, profil Vitrine, charte existante, vision = règles, finale, barème et régie validés | Phase 3 |
 | 2026-12-15 | Régie : socle 3 (serveur Python local + pages web) sans IA, sans service en ligne | Synchroniser la TV et le téléphone demande un petit serveur ; même principe que Pilotage |
 | 2026-12-14 / 15 | Les décisions ✅ de `docs/02-decisions.md` (D01 à D88) sont figées ; on n'en recopie pas le détail ici | Une information vit à un seul endroit |
 
