@@ -1,6 +1,6 @@
 # Plan — Mission « Application de régie »
 
-> Phase 4, rédigé le 2026-12-15. Statut : 💡 en attente de validation de Kinder (plan + tous les critères en une fois, R6).
+> Phase 4, rédigé le 2026-12-15. Statut : ✅ **validé par Kinder le 2026-12-15** (plan + tous les critères, R6, R7).
 > Décisions appliquées : D86 à D88 (régie), règles `docs/sequences/`, finale `07-finale.md` (D54, D56 à D59), barème `11-bareme.md` (D85), charte D71 à D75 (`09-identite-visuelle.md`), profil de design Vitrine.
 > Socle 3 sans IA : serveur Python local + pages HTML/CSS/JS ; contenu en fichiers JSON dans `contenu/` ; code dans `app/`.
 > Preuves : N1 à chaque étape (tests de logique Python) ; N2 Playwright seulement si le critère demande deux appareils (TV + télécommande) ; N3 = banc Playwright complet à la clôture.

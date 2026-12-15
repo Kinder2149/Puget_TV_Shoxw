@@ -13,11 +13,12 @@
 
 ```
 STATUT DU PROJET : Actif
-MISSION : Application de régie — Cadrage
+MISSION : Application de régie — Plan prêt
+ÉTAPE : 1/11 — Socle : serveur, page TV, télécommande — S — À faire
 REPRISE
   Fait : concept, 5 univers et leurs 15 séquences, minutage (~90 min), finale adaptée sur place, règles des 5 univers sauf 4.2 Dijon (docs/sequences/) et de la finale (docs/07-finale.md), barème (docs/11-bareme.md), choix de la régie (D86 à D88)
   Reste : règles des séquences, barème et finale, contenu, visuels, son, régie, répétition (docs/roadmap.md)
-  Prochaine action : phase 4, validation par Kinder du plan docs/plan-regie.md et de tous ses critères ; Q17 (Dijon) en attente de Kinder
+  Prochaine action : ouvrir le chantier dans une conversation neuve avec le prompt de lancement (docs/plan-regie.md, étape 1) ; Q17 (Dijon) en attente de Kinder
   Branche : main — Kinder2149/Puget_TV_Shoxw
   Date : 2026-12-15
 SERVICES : section 2
