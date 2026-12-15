@@ -102,3 +102,4 @@
 | ID | Décision | Statut |
 |---|---|---|
 | D80 | Règles des 4 séquences CINÉMA : [sequences/1-cinema.md](sequences/1-cinema.md) | ✅ 15/12 |
+| D81 | Règles des 3 séquences BURGER QUIZ : [sequences/2-burger-quiz.md](sequences/2-burger-quiz.md) | ✅ 15/12 |

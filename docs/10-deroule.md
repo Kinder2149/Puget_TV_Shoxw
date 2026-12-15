@@ -32,6 +32,8 @@ Après chaque univers : séquence de classement (D42), comprise dans la durée d
 | 1.4 Relais de l'information | File indienne, transmission sans son | Relais, 🏃 | F2 |
 
 ### 2. BURGER QUIZ
+✅ Règles validées le 15/12 : [sequences/2-burger-quiz.md](sequences/2-burger-quiz.md)
+
 | Séquence | Mécanique | Participation | Lien catalogue |
 |---|---|---|---|
 | 2.1 Maximum de références en 30 s | Citer un maximum de références sur un sujet | 2-3 joueurs par équipe | — |
