@@ -13,7 +13,7 @@
 |---|---|---|
 | 1.1 Grand quiz | 2 par bonne réponse ; 1 pour un vol | ~6 |
 | 1.2 Buzzer | 2 par bonne réponse | ~6 |
-| 1.3 Pouvoirs | 2 par bonne réponse ; Transmission réussie : 4 ; Joker intergénérationnel : si juste, ❓ points à réaligner (ancienne formule : « l'équipe consultée gagne 1 », écrite quand le joker consultait l'équipe adverse ; D92) | ~10 |
+| 1.3 Pouvoirs | 2 par bonne réponse ; Transmission réussie : 4 ; Joker intergénérationnel : si juste, 2 points comme une bonne réponse, rien de plus (D92) | ~10 |
 | 1.4 Relais | 5 par relais réussi | ~5 |
 | 2.1 30 secondes | 1 par référence valide | ~12 |
 | 2.2 Questions pièges | 2 par bonne réponse | ~12 |

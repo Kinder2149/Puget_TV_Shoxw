@@ -56,4 +56,4 @@
 - ~~Q71~~ — ✅ Résolu le 15/12 → D87 : câble HDMI, buzzers par téléphone parqués — Pilotage depuis le téléphone, buzzers par téléphone, affichage TV (câble, Chromecast…).
 - ~~Q72~~ — ✅ Résolu le 15/12 → D88 : pas de plan B, test en amont — Plan B en cas de panne.
 
-- ~~**Q90 — Joker intergénérationnel (1.3)**~~ — ✅ Tranché le 16/12 → D92 : on fait intervenir quelqu'un d'autre. Reste à réaligner les points dans `11-bareme.md`.
+- ~~**Q90 — Joker intergénérationnel (1.3)**~~ — ✅ Tranché le 16/12 → D92 : on fait intervenir quelqu'un d'autre. Points alignés : 2 points, rien de plus.
