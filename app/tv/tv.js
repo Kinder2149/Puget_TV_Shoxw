@@ -66,5 +66,3 @@ function rendre(vue) {
     (SANS_BARRE.includes(e.kind) ? '' : barreScores(vue));
   annoncer(vue);
 }
-Regie.surChangement(rendre);
-Regie.demarrer();

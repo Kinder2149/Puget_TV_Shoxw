@@ -26,3 +26,24 @@ html, body { overflow: hidden; }
   background: var(--or); color: var(--nuit); opacity: 0; transform: translateY(-20px); transition: all .35s; z-index: 5; }
 #annonce.vu { opacity: 1; transform: none; }
 #annonce.neg { background: var(--ivoire); color: var(--rouge); }
+/* Chronomètres, compteurs */
+.chrono { font-family: "Consolas", "Courier New", monospace; font-weight: 800; color: var(--ivoire); line-height: 1; }
+.chrono.geant { font-size: 300px; margin: 20px 0; }
+.chrono.grand { font-size: 200px; }
+.chrono.actif { color: var(--or); }
+.chrono.urgent { color: var(--rouge); animation: puls .8s infinite; }
+.chrono.fini { color: var(--rouge); opacity: .6; }
+@keyframes puls { 50% { transform: scale(1.06); } }
+.compteur { font-size: 48px; display: flex; align-items: center; gap: 24px; }
+.compteur b { font-size: 90px; color: var(--or); background: var(--nuit2); border-radius: 18px; padding: 0 36px; }
+.badge-equipe { font-size: 48px; font-weight: 800; padding: 8px 48px; border-radius: 60px; margin-bottom: 28px; }
+.badge-equipe.rouge { background: var(--rouge); } .badge-equipe.turquoise { background: var(--turq); color: var(--nuit); }
+.titre-grand.sujet { max-width: 1500px; }
+.reponse { font-size: 80px; font-weight: 800; color: var(--or); margin-top: 40px; max-width: 1500px; }
+.duos { display: flex; gap: 120px; margin: 20px 0 40px; }
+.duo { width: 640px; padding: 30px 0; border-radius: 28px; background: var(--nuit2); border: 8px solid transparent; }
+.duo .nom { font-size: 56px; font-weight: 700; }
+.duo.rouge .nom { color: var(--rouge); } .duo.turquoise .nom { color: var(--turq); }
+.duo.main { border-color: var(--or); }
+.main-tag { font-size: 44px; min-height: 56px; color: var(--or); }
+.question-grande { font-size: 72px; font-weight: 700; max-width: 1600px; line-height: 1.15; }

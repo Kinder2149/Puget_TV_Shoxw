@@ -16,3 +16,9 @@ nav button#btn-prec { background: var(--ivoire); flex: .7; }
 .rangee button.fort { background: var(--or); }
 .rangee button.bonus { background: transparent; color: var(--ivoire); border: 1px solid var(--ivoire); font-size: 14px; font-weight: 400; }
 button.discret { background: transparent; color: var(--ivoire); font-size: 14px; font-weight: 400; margin-top: 4px; }
+.grosnombre { font-size: 56px; font-weight: 800; color: var(--or); font-family: Consolas, monospace; margin-bottom: 6px; }
+.liste { font-size: 18px; line-height: 1.35; margin: 4px 0; } .liste.fort { color: var(--or); font-weight: 700; }
+.mini { flex: 1; min-width: 140px; padding: 8px; border-radius: 10px; font-size: 15px; background: var(--nuit); }
+.mini b { display: block; font-size: 34px; font-family: Consolas, monospace; color: var(--or); }
+.mini.rouge { border-left: 6px solid var(--rouge); } .mini.turquoise { border-left: 6px solid var(--turq); }
+.rangee button.eq-rouge { background: var(--rouge); color: var(--ivoire); } .rangee button.eq-turq { background: var(--turq); }

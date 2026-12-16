@@ -13,6 +13,9 @@ def conducteur_de_base():
     ]
 
 
+ALTERNE = {"qcm", "liste30", "mime", "images", "relais"}   # équipe qui joue : une sur deux
+
+
 def _phases(kind, data):
     if kind in ("qcm", "ouverte", "pieges", "reference", "relais", "estimation", "plusmoins"):
         return 2
@@ -58,6 +61,8 @@ def construire(contenu):
                           titre="%s — %s %d/%d" % (s["id"], kind, n, len(items)))
                 if kind in DUREES:
                     et["duree"] = s.get("duree", DUREES[kind])
+                if kind in ALTERNE and "equipe" not in data:
+                    data["equipe"] = ("rouge", "turquoise")[(n - 1) % 2]
                 etapes.append(et)
         etapes.append({"id": "classement-" + u["id"], "kind": "classement", "titre": "Classement après %s" % u["titre"],
                        "phases": 1, "univers": u["id"], "data": {"titre": u["titre"]}})

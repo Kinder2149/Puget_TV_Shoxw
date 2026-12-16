@@ -19,6 +19,52 @@ const act = (o) => `data-act='${JSON.stringify(o).replace(/'/g, '&#39;')}'`;
 // Panneaux propres à chaque type d'écran : (étape, phase, vue) -> HTML
 const PANNEAUX = {};
 
+// --- chronomètre et compteur (étape 4)
+function chronoVue(vue, e, nom) {
+  const c = vue.etat.chronos && vue.etat.chronos[e.id + '/' + nom];
+  const total = (e.duree || 60) * 1000;
+  if (!c) return { ms: total, marche: false };
+  const ms = c.depuis == null ? c.restant_ms : Math.max(0, c.restant_ms - (Regie.maintenant() - c.depuis));
+  return { ms, marche: c.depuis != null && ms > 0 };
+}
+const fmt = (ms) => { const s = Math.ceil(ms / 1000); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; };
+
+function panneauChrono(e, vue, avecCompteur, libelle) {
+  const c = chronoVue(vue, e, 'principal');
+  const n = (vue.etat.compteurs && vue.etat.compteurs[e.id]) || 0;
+  return `<section class="bloc"><h3>Chronomètre</h3>
+    <div class="grosnombre" data-testid="chrono-tel" data-cle="${e.id}/principal">${fmt(c.ms)}</div>
+    <div class="rangee">
+      ${[30, 60, 90].map((d) => `<button ${act({ type: 'chrono_regler', duree_s: d })} data-testid="duree-${d}">${d} s</button>`).join('')}
+    </div><div class="rangee" style="margin-top:8px">
+      <button class="fort" ${act({ type: c.marche ? 'chrono_arreter' : 'chrono_demarrer' })} data-testid="chrono-bascule">${c.marche ? '⏸ Arrêter' : '▶ Démarrer'}</button>
+      <button ${act({ type: 'chrono_raz' })} data-testid="chrono-raz">↺ Remettre</button>
+    </div></section>` + (avecCompteur ? `<section class="bloc"><h3>${libelle}</h3>
+    <div class="rangee"><button ${act({ type: 'compteur', delta: -1 })} data-testid="compteur-moins">−1</button>
+    <span class="grosnombre" data-testid="compteur-tel" style="margin:0 14px">${n}</span>
+    <button class="fort" ${act({ type: 'compteur', delta: 1 })} data-testid="compteur-plus">+1</button></div></section>` : '');
+}
+
+PANNEAUX.liste30 = (e, ph, vue) => panneauChrono(e, vue, true, 'Réponses valides');
+PANNEAUX.mime = (e, ph, vue) => `<section class="bloc"><h3>Cartes (${esc(e.data.mode)})</h3><div class="liste">${e.data.cartes.map(esc).join(' · ')}</div></section>` + panneauChrono(e, vue, true, 'Cartes trouvées');
+PANNEAUX.relais = (e, ph, vue) => `<section class="bloc"><h3>À transmettre (secret)</h3><div class="liste fort">${esc(e.data.element)}</div></section>` + (ph === 0 ? panneauChrono(e, vue, false) : '');
+
+PANNEAUX.compteur = (e, ph, vue) => {
+  const q = (vue.etat.q43 && vue.etat.q43[e.id]) || { main: null, q: 0 };
+  const question = e.data.questions[q.q % e.data.questions.length];
+  const ch = (eq) => `<div class="mini ${eq}" data-testid="chrono-tel-${eq}">${esc(vue.equipes[eq])}<b>${fmt(chronoVue(vue, e, eq).ms)}</b>${q.main === eq ? ' ✋' : ''}</div>`;
+  return `<section class="bloc"><h3>Deux chronos</h3><div class="rangee">${ch('rouge')}${ch('turquoise')}</div>
+    <div class="rangee" style="margin-top:10px">
+      <button class="eq-rouge" ${act({ type: 'q43_main', equipe: 'rouge' })} data-testid="main-rouge">✋ Main : rouge</button>
+      <button class="eq-turq" ${act({ type: 'q43_main', equipe: 'turquoise' })} data-testid="main-turquoise">✋ Main : turquoise</button></div></section>
+    <section class="bloc"><h3>Question ${q.q + 1}</h3><div class="liste">${esc(question.question)}</div>
+      <div class="liste fort">→ ${esc(question.reponse)}</div>
+      <div class="rangee" style="margin-top:10px">
+        <button class="fort" ${act({ type: 'q43_valider' })} data-testid="q43-valider">✔ Bonne réponse (la main passe)</button>
+        <button ${act({ type: 'q43_passer' })} data-testid="q43-passer">↷ Passer</button>
+        <button ${act({ type: 'q43_pause' })} data-testid="q43-pause">⏸ Pause</button></div></section>`;
+};
+
 function panneauScores(e, vue) {
   const pts = e.points || 1;
   const ligne = (eq) => {
@@ -45,4 +91,11 @@ function rendre(vue) {
   $cmd.innerHTML = (f ? f(e, p.phase, vue) : '') + (sansScores ? '' : panneauScores(e, vue));
 }
 Regie.surChangement(rendre);
+setInterval(() => { // le chrono du téléphone avance sans nouvelle donnée du serveur
+  document.querySelectorAll('[data-cle]').forEach((el) => {
+    const v = Regie.vue; if (!v) return;
+    const c = v.etat.chronos && v.etat.chronos[el.dataset.cle];
+    if (c && c.depuis != null) el.textContent = fmt(Math.max(0, c.restant_ms - (Regie.maintenant() - c.depuis)));
+  });
+}, 250);
 Regie.demarrer();

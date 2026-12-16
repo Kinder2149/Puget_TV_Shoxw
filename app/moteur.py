@@ -62,6 +62,96 @@ def recaler(etat, conducteur):
     _clamp_pos(etat, conducteur)
 
 
+# ---------------------------------------------------------------- chronomètres
+# etat["chronos"][clé] = {"total_ms", "restant_ms", "depuis"} ; clé = "<id d'étape>/<nom>".
+# `depuis` = heure serveur (ms) du dernier démarrage, ou None si arrêté.
+
+def _cle(etape, nom):
+    return "%s/%s" % (etape["id"], nom)
+
+
+def _chrono(etat, etape, nom):
+    """Le chronomètre (créé à sa durée par défaut s'il n'existe pas encore)."""
+    d = int(etape.get("duree", 60)) * 1000
+    return etat.setdefault("chronos", {}).setdefault(_cle(etape, nom), {"total_ms": d, "restant_ms": d, "depuis": None})
+
+
+def restant_ms(chrono, maintenant_ms):
+    if chrono["depuis"] is None:
+        return chrono["restant_ms"]
+    return max(0, chrono["restant_ms"] - (maintenant_ms - chrono["depuis"]))
+
+
+def _demarrer(c, now):
+    if c["depuis"] is None and c["restant_ms"] > 0:
+        c["depuis"] = now
+
+
+def _arreter(c, now):
+    c["restant_ms"] = restant_ms(c, now)
+    c["depuis"] = None
+
+
+def _arreter_tous(etat, now):
+    for c in etat.get("chronos", {}).values():
+        _arreter(c, now)
+
+
+def _regler(c, duree_s):
+    c["total_ms"] = c["restant_ms"] = int(duree_s * 1000)
+    c["depuis"] = None
+
+
+def _q43(etat, etape):
+    return etat.setdefault("q43", {}).setdefault(etape["id"], {"main": None, "q": 0})
+
+
+def _action_chrono(etat, action, conducteur, t, now):
+    e = _etape(conducteur, etat)
+    nom = action.get("nom", "principal")
+    if t == "chrono_regler":
+        _regler(_chrono(etat, e, nom), float(action["duree_s"]))
+    elif t == "chrono_demarrer":
+        _demarrer(_chrono(etat, e, nom), now)
+    elif t == "chrono_arreter":
+        _arreter(_chrono(etat, e, nom), now)
+    elif t == "chrono_raz":
+        c = _chrono(etat, e, nom)
+        c["restant_ms"], c["depuis"] = c["total_ms"], None
+    elif t == "compteur":
+        c = etat.setdefault("compteurs", {})
+        c[e["id"]] = max(0, c.get(e["id"], 0) + int(action["delta"]))
+    elif t in ("q43_main", "q43_valider", "q43_passer", "q43_pause"):
+        q = _q43(etat, e)
+        chr_ = {eq: _chrono(etat, e, eq) for eq in EQUIPES}
+        if t == "q43_main":
+            _donner_main(q, chr_, action["equipe"], now)
+        elif t == "q43_pause":
+            for c in chr_.values():
+                _arreter(c, now)
+        elif t == "q43_passer":
+            q["q"] += 1
+        else:   # bonne réponse validée : la main passe à l'autre équipe, question suivante
+            q["q"] += 1
+            if q["main"]:
+                _donner_main(q, chr_, [x for x in EQUIPES if x != q["main"]][0], now)
+
+
+def _donner_main(q, chr_, equipe, now):
+    if equipe not in EQUIPES:
+        raise ValueError("équipe inconnue : %r" % equipe)
+    q["main"] = equipe
+    for eq, c in chr_.items():
+        if eq == equipe:
+            _demarrer(c, now)
+        else:
+            _arreter(c, now)
+
+
+CHRONO_ACTIONS = ("chrono_regler", "chrono_demarrer", "chrono_arreter", "chrono_raz", "compteur",
+                  "q43_main", "q43_valider", "q43_passer", "q43_pause")
+
+
 def suivant(etat, conducteur):
     p = etat["pos"]
     e = _etape(conducteur, etat)
@@ -85,10 +175,13 @@ def appliquer(etat, action, conducteur, maintenant_ms=0):
     """Renvoie un nouvel état (l'ancien n'est pas modifié)."""
     etat = copy.deepcopy(etat)
     t = action.get("type")
+    avant = dict(etat["pos"])
     if t == "suivant":
         suivant(etat, conducteur)
     elif t == "precedent":
         precedent(etat, conducteur)
+    elif t in CHRONO_ACTIONS:
+        _action_chrono(etat, action, conducteur, t, maintenant_ms)
     elif t == "points":
         _ajouter_points(etat, conducteur, action, "points")
     elif t == "bonus":
@@ -101,4 +194,6 @@ def appliquer(etat, action, conducteur, maintenant_ms=0):
     else:
         raise ValueError("action inconnue : %r" % t)
     _clamp_pos(etat, conducteur)
+    if etat["pos"] != avant:
+        _arreter_tous(etat, maintenant_ms)   # on quitte l'écran : plus de chrono qui court
     return etat
