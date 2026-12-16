@@ -1,0 +1,14 @@
+{
+ "titre": "PUGET TV SHOW",
+ "equipes": {
+  "rouge": "Équipe rouge",
+  "turquoise": "Équipe turquoise"
+ },
+ "univers": [
+  "01-cinema.json",
+  "02-burger-quiz.json",
+  "03-references.json",
+  "04-culture.json",
+  "05-musique.json"
+ ]
+}

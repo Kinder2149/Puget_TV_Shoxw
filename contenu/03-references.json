@@ -1,0 +1,443 @@
+{
+ "id": "references",
+ "titre": "RÉFÉRENCES",
+ "duree_min": 10,
+ "sequences": [
+  {
+   "id": "3.1",
+   "titre": "Références au buzzer",
+   "type": "reference",
+   "points": 2,
+   "regle": "Trois modes : solo, duo, génération opposée (4 points). Buzzer-objet ; mauvaise réponse : l'adversaire répond.",
+   "items": [
+    {
+     "id": "R31-S1",
+     "niv": 1,
+     "mode": "Solo",
+     "forme": "slogan",
+     "slogan": "« Haribo, c'est beau la vie, pour les grands et les ... »",
+     "support": "Slogan à compléter",
+     "reponse": "petits",
+     "revelation": "Dans le top 5 des slogans préférés des Français (enquête Toluna / New Business, 2025)."
+    },
+    {
+     "id": "R31-S2",
+     "niv": 1,
+     "mode": "Solo",
+     "forme": "slogan",
+     "slogan": "« Parce que je le ... bien » (L'Oréal)",
+     "support": "Slogan à compléter",
+     "reponse": "vaux",
+     "revelation": "Slogan de la marque de cosmétiques."
+    },
+    {
+     "id": "R31-S4",
+     "niv": 1,
+     "mode": "Solo",
+     "forme": "image",
+     "question": "Quelle petite tortue, héroïne d'albums canadiens puis de dessin animé, enfile sa carapace pour aller à l'école ?",
+     "image": "images/3.1-r31-s4-franklin.png",
+     "support": "Image (silhouette)",
+     "reponse": "Franklin",
+     "revelation": "Premier album en 1986 (Paulette Bourgeois et Brenda Clark)."
+    },
+    {
+     "id": "R31-S5",
+     "niv": 1,
+     "mode": "Solo",
+     "forme": "image",
+     "question": "Quel jeu vidéo met en scène un plombier moustachu en salopette rouge, qui saute sur des champignons ?",
+     "image": "images/3.1-r31-s5-super-mario.png",
+     "support": "Image",
+     "reponse": "Super Mario",
+     "revelation": "Frère de Luigi."
+    },
+    {
+     "id": "R31-S6",
+     "niv": 1,
+     "mode": "Solo",
+     "forme": "image",
+     "question": "Comment s'appelle le reporter à houppette, héros de la BD d'Hergé, accompagné de son chien Milou ?",
+     "image": "images/3.1-r31-s6-tintin.png",
+     "support": "Nom + extrait de générique",
+     "reponse": "Tintin",
+     "revelation": "Première aventure le 10 janvier 1929 dans « Le Petit Vingtième »."
+    },
+    {
+     "id": "R31-S3",
+     "niv": 2,
+     "mode": "Solo",
+     "forme": "slogan",
+     "slogan": "« Du pain, du vin, du ... »",
+     "support": "Slogan à compléter",
+     "reponse": "Boursin",
+     "revelation": "Premier slogan chez les 65 ans et plus (même enquête). Boursin a fait de la pub télé dès 1968."
+    },
+    {
+     "id": "R32-D1",
+     "niv": 1,
+     "mode": "Duo",
+     "forme": "image",
+     "question": "Quel dessin animé Disney (1994) met en scène un lionceau nommé Simba ?",
+     "image": "images/3.1-r32-d1-le-roi-lion.png",
+     "support": "Image",
+     "reponse": "Le Roi Lion",
+     "revelation": "Et son oncle Scar n'est pas un modèle de famille."
+    },
+    {
+     "id": "R32-D4",
+     "niv": 1,
+     "mode": "Duo",
+     "forme": "image",
+     "question": "Quel étalon sauvage, héros d'un dessin animé DreamWorks de 2002, a pour chanteur Bryan Adams ?",
+     "image": "images/3.1-r32-d4-spirit.png",
+     "support": "Image",
+     "reponse": "Spirit",
+     "revelation": "« Spirit, l'étalon des plaines » : un cheval qui ne dit pas un mot."
+    },
+    {
+     "id": "R32-D6",
+     "niv": 1,
+     "mode": "Duo",
+     "forme": "slogan",
+     "slogan": "« Orangina, secouez-... »",
+     "support": "Slogan",
+     "reponse": "moi",
+     "revelation": "Le slogan « Secouez-moi » vient du fait qu'il faut mélanger la pulpe."
+    },
+    {
+     "id": "R32-D2",
+     "niv": 2,
+     "mode": "Duo",
+     "forme": "image",
+     "question": "Quelle émission de télévision se tient dans un fort au large de l'île d'Aix et se termine par la salle du Trésor ?",
+     "image": "images/3.1-r32-d2-fort-boyard.png",
+     "support": "Image du fort",
+     "reponse": "Fort Boyard",
+     "revelation": "Première diffusion le 7 juillet 1990 ; le Père Fouras en est le personnage central."
+    },
+    {
+     "id": "R32-D3",
+     "niv": 2,
+     "mode": "Duo",
+     "forme": "image",
+     "question": "« Midi les ... » : quelle marque jeunesse de France 5 accueillait les tout-petits à l'heure du déjeuner ?",
+     "image": "images/3.1-r32-d3-zouzous-midi-les-zouzous.png",
+     "support": "Générique / logo",
+     "reponse": "Zouzous (« Midi les Zouzous »)",
+     "revelation": "Marque lancée en 1999 sur La Cinquième / France 5.",
+     "verif": "⚠️ « Midi les Zouzous » : nom de la case confirmé par une seule source peu fiable, à contrôler (INA / France Télévisions)."
+    },
+    {
+     "id": "R32-D5",
+     "niv": 2,
+     "mode": "Duo",
+     "forme": "image",
+     "question": "Quel jeu de blocs qui tombent, venu de Russie, est un classique de la Game Boy ?",
+     "image": "images/3.1-r32-d5-tetris.png",
+     "support": "Image",
+     "reponse": "Tetris",
+     "revelation": "Créé en 1984 par Alexeï Pajitnov."
+    },
+    {
+     "id": "R33-3",
+     "niv": 1,
+     "mode": "Génération opposée",
+     "forme": "image",
+     "question": "Quel casse-tête de 6 faces colorées se « mélange » et se résout ?",
+     "image": "images/3.1-r33-3-le-rubik-s-cube.png",
+     "support": "Image",
+     "reponse": "Le Rubik's Cube",
+     "revelation": "Inventé en 1974 par Ernő Rubik, mondialement célèbre dans les années 80.",
+     "epoque": "Années 80",
+     "points": 4
+    },
+    {
+     "id": "R33-4",
+     "niv": 1,
+     "mode": "Génération opposée",
+     "forme": "image",
+     "question": "Quel jeu en ligne à succès permet de bâtir en cubes et de survivre aux monstres comme les creepers ?",
+     "image": "images/3.1-r33-4-minecraft.png",
+     "support": "Image",
+     "reponse": "Minecraft",
+     "revelation": "Sorti en 2011.",
+     "epoque": "Années 2010-20",
+     "cible": "jeune",
+     "points": 4
+    },
+    {
+     "id": "R33-1",
+     "niv": 2,
+     "mode": "Génération opposée",
+     "forme": "image",
+     "question": "Quel robot géant défend la Terre dans un dessin animé japonais, avec des « fulguropoings » ?",
+     "image": "images/3.1-r33-1-goldorak.png",
+     "support": "Image + thème",
+     "reponse": "Goldorak",
+     "revelation": "Première diffusion en France le 3 juillet 1978, dans « Récré A2 » sur Antenne 2.",
+     "epoque": "Années 70-80",
+     "cible": "ancien",
+     "points": 4
+    },
+    {
+     "id": "R33-5",
+     "niv": 2,
+     "mode": "Génération opposée",
+     "forme": "image",
+     "question": "Quel jeu de bataille royale a popularisé la danse « Floss » ?",
+     "image": "images/3.1-r33-5-fortnite.png",
+     "support": "Image",
+     "reponse": "Fortnite",
+     "revelation": "Sorti en 2017.",
+     "epoque": "Années 2010-20",
+     "points": 4
+    },
+    {
+     "id": "R33-6",
+     "niv": 2,
+     "mode": "Génération opposée",
+     "forme": "image",
+     "question": "Quel jeu de déduction en ligne (équipages et imposteurs) a explosé en 2020 ?",
+     "image": "images/3.1-r33-6-among-us.png",
+     "support": "Image",
+     "reponse": "Among Us",
+     "revelation": "Sorti en 2018 : il a dormi presque deux ans avant de devenir un phénomène (streamers, été 2020).",
+     "epoque": "Années 2010-20",
+     "points": 4
+    },
+    {
+     "id": "R33-2",
+     "niv": 3,
+     "mode": "Génération opposée",
+     "forme": "slogan",
+     "slogan": "Dans la pub Omo Micro avec des singes : « Omo Micro, tutti rikiki, maousse ... »",
+     "support": "Extrait de pub",
+     "reponse": "costo",
+     "revelation": "Les singes y parlent une langue inventée, lancée pour la marque en 1995.",
+     "epoque": "Années 90",
+     "cible": "ancien",
+     "points": 4
+    },
+    {
+     "id": "R31-S7",
+     "niv": 1,
+     "mode": "Solo",
+     "forme": "slogan",
+     "slogan": "« Carglass répare, Carglass ... »",
+     "support": "Slogan à compléter",
+     "reponse": "remplace",
+     "revelation": "Sur le podium des slogans préférés des Français (enquête 2025).",
+     "reserve": true
+    },
+    {
+     "id": "R31-S8",
+     "niv": 1,
+     "mode": "Solo",
+     "forme": "slogan",
+     "slogan": "« McDonald's : Venez comme vous ... »",
+     "support": "Slogan à compléter",
+     "reponse": "êtes",
+     "revelation": "Dans le top 5 des slogans préférés des Français (enquête 2025).",
+     "reserve": true
+    },
+    {
+     "id": "R31-S9",
+     "niv": 1,
+     "mode": "Solo",
+     "forme": "slogan",
+     "slogan": "« Red Bull donne des ... »",
+     "support": "Slogan à compléter",
+     "reponse": "ailes",
+     "revelation": "Dans le top 5 de la même enquête.",
+     "reserve": true
+    },
+    {
+     "id": "R31-S10",
+     "niv": 2,
+     "mode": "Solo",
+     "forme": "slogan",
+     "slogan": "« Lidl : Le vrai prix des bonnes ... »",
+     "support": "Slogan à compléter",
+     "reponse": "choses",
+     "revelation": "Dans le top 5 de la même enquête.",
+     "reserve": true
+    },
+    {
+     "id": "R32-D8",
+     "niv": 1,
+     "mode": "Duo",
+     "forme": "image",
+     "question": "Dans les pubs depuis 1998, quel animal des Alpes « fabrique à la main » le chocolat Milka ?",
+     "image": "images/3.1-r32-d8-la-marmotte.png",
+     "support": "Image d'un chocolat violet",
+     "reponse": "La marmotte",
+     "revelation": "La vache violette, elle, orne l'emballage depuis 1988.",
+     "reserve": true
+    },
+    {
+     "id": "R32-D9",
+     "niv": 1,
+     "mode": "Duo",
+     "forme": "image",
+     "question": "Dans « Winnie l'ourson », quel ami bondit partout, du Bois des Rêves Bleus ?",
+     "image": "images/3.1-r32-d9-tigrou.png",
+     "support": "Image",
+     "reponse": "Tigrou",
+     "revelation": "Les amis de Winnie : Porcinet, Bourriquet, Tigrou et Coco Lapin.",
+     "reserve": true
+    },
+    {
+     "id": "R32-D10",
+     "niv": 1,
+     "mode": "Duo",
+     "forme": "image",
+     "question": "Quel film Disney de 1937 est le premier long métrage d'animation en cellulos ?",
+     "image": "images/3.1-r32-d10-blanche-neige-et-les-sept-nains.png",
+     "support": "Image des sept nains",
+     "reponse": "Blanche-Neige et les sept nains",
+     "revelation": "On parlait de « la folie de Disney » avant sa sortie.",
+     "reserve": true
+    },
+    {
+     "id": "R32-D7",
+     "niv": 2,
+     "mode": "Duo",
+     "forme": "slogan",
+     "slogan": "« Des pâtes, oui, mais des ... »",
+     "support": "Slogan",
+     "reponse": "Panzani",
+     "revelation": "Slogan de la marque, porté par le curé Don Patillo (inspiré de Don Camillo), joué par André Aubert à partir de 1975.",
+     "reserve": true
+    },
+    {
+     "id": "R33-7",
+     "niv": 1,
+     "mode": "Génération opposée",
+     "forme": "image",
+     "question": "Quel petit animal virtuel, dans un œuf en plastique, faut-il nourrir sous peine de le voir mourir ?",
+     "image": "images/3.1-r33-7-le-tamagotchi.png",
+     "support": "Image",
+     "reponse": "Le Tamagotchi",
+     "revelation": "Lancé au Japon le 23 novembre 1996, en France en 1997.",
+     "epoque": "Années 90",
+     "points": 4,
+     "reserve": true
+    },
+    {
+     "id": "R33-8",
+     "niv": 2,
+     "mode": "Génération opposée",
+     "forme": "image",
+     "question": "Dans quelle série pour enfants un chien nommé Pollux vit-il avec Margote et Zébulon ?",
+     "image": "images/3.1-r33-8-le-manege-enchante.png",
+     "support": "Générique",
+     "reponse": "Le Manège enchanté",
+     "revelation": "Diffusée à partir de 1963-1964 sur l'ORTF (selon les sources).",
+     "epoque": "Années 60-70",
+     "cible": "ancien",
+     "points": 4,
+     "reserve": true
+    },
+    {
+     "id": "R33-9",
+     "niv": 2,
+     "mode": "Génération opposée",
+     "forme": "slogan",
+     "slogan": "« Sega, c'est plus fort que ... »",
+     "support": "Extrait de pub",
+     "reponse": "toi",
+     "revelation": "Slogan de la campagne « Maître Sega », dans les années 90.",
+     "epoque": "Années 90",
+     "points": 4,
+     "reserve": true
+    },
+    {
+     "id": "R33-10",
+     "niv": 2,
+     "mode": "Génération opposée",
+     "forme": "image",
+     "question": "Quelle animatrice présentait « Récré A2 », où est né Goldorak ?",
+     "image": "images/3.1-r33-10-dorothee.png",
+     "support": "Image",
+     "reponse": "Dorothée",
+     "revelation": "Émission d'Antenne 2 du 3 juillet 1978 à 1988.",
+     "epoque": "Années 70-80",
+     "cible": "ancien",
+     "points": 4,
+     "reserve": true
+    }
+   ]
+  },
+  {
+   "id": "3.2",
+   "titre": "Mime-dessin",
+   "type": "mime",
+   "points": 1,
+   "duree": 60,
+   "regle": "Un représentant fait deviner un maximum de cartes en 60 s : un passage en mime, un en dessin. Une carte peut être passée.",
+   "items": [
+    {
+     "mode": "Mime",
+     "cartes": [
+      "Louis de Funès en colère",
+      "Indiana Jones face aux serpents",
+      "Spider-Man",
+      "Zorro",
+      "Pikachu",
+      "Tarzan",
+      "Tigrou qui bondit",
+      "Hulk",
+      "Titanic (« Je suis le roi du monde »)",
+      "Claude François"
+     ]
+    },
+    {
+     "mode": "Mime",
+     "cartes": [
+      "Dark Vador",
+      "Chewbacca",
+      "Jack Sparrow",
+      "Mario",
+      "Elsa (La Reine des neiges)",
+      "Obélix qui porte un menhir",
+      "Spirit, le cheval qui se cabre",
+      "Le Père Noël coincé dans la cheminée",
+      "Jacquouille la Fripouille",
+      "Johnny Hallyday"
+     ]
+    },
+    {
+     "mode": "Dessin",
+     "cartes": [
+      "Tintin et Milou",
+      "Mickey",
+      "Idéfix",
+      "Winnie l'ourson et son pot de miel",
+      "Un renne du Père Noël",
+      "Un pot de moutarde",
+      "La marmite de potion magique",
+      "Pac-Man",
+      "Minecraft (un creeper)",
+      "Le Capitaine Crochet"
+     ]
+    },
+    {
+     "mode": "Dessin",
+     "cartes": [
+      "La tour Eiffel",
+      "Le sabre laser",
+      "Un Lego",
+      "Le Roi Lion",
+      "Un bonhomme de neige",
+      "Un Minion",
+      "Une DeLorean (Retour vers le futur)",
+      "Bourriquet, sans sa queue",
+      "Roger Rabbit",
+      "Franklin la tortue"
+     ]
+    }
+   ]
+  }
+ ]
+}

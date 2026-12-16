@@ -1,0 +1,683 @@
+{
+ "id": "musique",
+ "titre": "MUSIQUE",
+ "duree_min": 12,
+ "sequences": [
+  {
+   "id": "5.1",
+   "titre": "Quiz musical",
+   "type": "quiz_musical",
+   "points": 1,
+   "duree": 60,
+   "regle": "60 s par équipe : extraits de 5 à 10 s enchaînés, trouver le titre ou l'interprète. Toute l'équipe peut répondre.",
+   "items": [
+    {
+     "id": "A1",
+     "equipe": "rouge",
+     "extraits": [
+      {
+       "id": "A1-1",
+       "src": "sons/extraits/A1-01-les-champs-elysees.mp3",
+       "interprete": "Joe Dassin",
+       "titre": "Les Champs-Élysées",
+       "annee": 1969,
+       "partie": "refrain « Aux Champs-Élysées »",
+       "niv": 1
+      },
+      {
+       "id": "A1-2",
+       "src": "sons/extraits/A1-02-dancing-queen.mp3",
+       "interprete": "ABBA",
+       "titre": "Dancing Queen",
+       "annee": 1976,
+       "partie": "intro au piano + début du refrain",
+       "niv": 1
+      },
+      {
+       "id": "A1-3",
+       "src": "sons/extraits/A1-03-allumer-le-feu.mp3",
+       "interprete": "Johnny Hallyday",
+       "titre": "Allumer le feu",
+       "annee": 1998,
+       "partie": "refrain « Allumer le feu » (album Ce que je sais, paroles de Zazie, musique de Pascal Obispo)",
+       "niv": 1
+      },
+      {
+       "id": "A1-4",
+       "src": "sons/extraits/A1-04-theme-de-star-wars.mp3",
+       "interprete": "John Williams",
+       "titre": "Thème de Star Wars",
+       "annee": 1977,
+       "partie": "fanfare d'ouverture",
+       "niv": 1
+      },
+      {
+       "id": "A1-6",
+       "src": "sons/extraits/A1-06-billie-jean.mp3",
+       "interprete": "Michael Jackson",
+       "titre": "Billie Jean",
+       "annee": 1983,
+       "partie": "ligne de basse d'intro",
+       "niv": 1
+      },
+      {
+       "id": "A1-7",
+       "src": "sons/extraits/A1-07-pokemon-generique-francais.mp3",
+       "interprete": "Jean-Marc Anthony Kabeya",
+       "titre": "Pokémon (générique français)",
+       "annee": 1999,
+       "partie": "refrain « Attrapez-les tous »",
+       "niv": 1
+      },
+      {
+       "id": "A1-8",
+       "src": "sons/extraits/A1-08-jingle-sncf-4-notes.mp3",
+       "interprete": "SNCF",
+       "titre": "Jingle SNCF (4 notes)",
+       "partie": "les 4 notes",
+       "niv": 1
+      },
+      {
+       "id": "A1-5",
+       "src": "sons/extraits/A1-05-tatoue-moi.mp3",
+       "interprete": "Mozart, l'opéra rock",
+       "titre": "Tatoue-moi",
+       "annee": 2009,
+       "partie": "refrain",
+       "niv": 2
+      }
+     ]
+    },
+    {
+     "id": "B1",
+     "equipe": "turquoise",
+     "extraits": [
+      {
+       "id": "B1-2",
+       "src": "sons/extraits/B1-02-stayin-alive.mp3",
+       "interprete": "Bee Gees",
+       "titre": "Stayin' Alive",
+       "annee": 1977,
+       "partie": "intro rythmique",
+       "niv": 1
+      },
+      {
+       "id": "B1-4",
+       "src": "sons/extraits/B1-04-theme-d-indiana-jones.mp3",
+       "interprete": "John Williams",
+       "titre": "Thème d'Indiana Jones",
+       "annee": 1981,
+       "partie": "thème d'ouverture",
+       "niv": 1
+      },
+      {
+       "id": "B1-5",
+       "src": "sons/extraits/B1-05-papaoutai.mp3",
+       "interprete": "Stromae",
+       "titre": "Papaoutai",
+       "annee": 2013,
+       "partie": "refrain",
+       "niv": 1
+      },
+      {
+       "id": "B1-6",
+       "src": "sons/extraits/B1-06-i-will-survive.mp3",
+       "interprete": "Gloria Gaynor",
+       "titre": "I Will Survive",
+       "annee": 1978,
+       "partie": "intro au piano",
+       "niv": 1
+      },
+      {
+       "id": "B1-1",
+       "src": "sons/extraits/B1-01-comme-d-habitude.mp3",
+       "interprete": "Claude François",
+       "titre": "Comme d'habitude",
+       "annee": 1967,
+       "partie": "refrain",
+       "niv": 2
+      },
+      {
+       "id": "B1-3",
+       "src": "sons/extraits/B1-03-envole-moi.mp3",
+       "interprete": "Jean-Jacques Goldman",
+       "titre": "Envole-moi",
+       "annee": 1984,
+       "partie": "refrain « Envole-moi » (album Positif)",
+       "niv": 2
+      },
+      {
+       "id": "B1-7",
+       "src": "sons/extraits/B1-07-goldorak-generique.mp3",
+       "interprete": "Noam",
+       "titre": "Goldorak (générique)",
+       "annee": 1978,
+       "partie": "refrain",
+       "niv": 2
+      },
+      {
+       "id": "B1-8",
+       "src": "sons/extraits/B1-08-je-danse-le-mia.mp3",
+       "interprete": "IAM",
+       "titre": "Je danse le mia",
+       "annee": 1993,
+       "partie": "intro",
+       "niv": 2
+      }
+     ]
+    },
+    {
+     "id": "A2",
+     "equipe": "rouge",
+     "extraits": [
+      {
+       "id": "A2-1",
+       "src": "sons/extraits/A2-01-alexandrie-alexandra.mp3",
+       "interprete": "Claude François",
+       "titre": "Alexandrie Alexandra",
+       "annee": 1977,
+       "partie": "refrain",
+       "niv": 1
+      },
+      {
+       "id": "A2-2",
+       "src": "sons/extraits/A2-02-liberee-delivree.mp3",
+       "interprete": "Anaïs Delva",
+       "titre": "Libérée, délivrée",
+       "precision": "version française de La Reine des neiges",
+       "annee": 2013,
+       "partie": "refrain",
+       "niv": 1
+      },
+      {
+       "id": "A2-3",
+       "src": "sons/extraits/A2-03-happy.mp3",
+       "interprete": "Pharrell Williams",
+       "titre": "Happy",
+       "annee": 2013,
+       "partie": "refrain (« Because I'm happy »)",
+       "niv": 1
+      },
+      {
+       "id": "A2-4",
+       "src": "sons/extraits/A2-04-hakuna-matata.mp3",
+       "interprete": "Timon et Pumbaa",
+       "titre": "Hakuna Matata",
+       "precision": "Le Roi Lion, musique d'Elton John, paroles de Tim Rice",
+       "annee": 1994,
+       "partie": "refrain",
+       "niv": 1
+      },
+      {
+       "id": "A2-5",
+       "src": "sons/extraits/A2-05-bohemian-rhapsody.mp3",
+       "interprete": "Queen",
+       "titre": "Bohemian Rhapsody",
+       "annee": 1975,
+       "partie": "début au piano",
+       "niv": 1
+      },
+      {
+       "id": "A2-7",
+       "src": "sons/extraits/A2-07-theme-de-james-bond.mp3",
+       "interprete": "Monty Norman",
+       "titre": "Thème de James Bond",
+       "annee": 1962,
+       "partie": "riff de guitare d'ouverture",
+       "niv": 1
+      },
+      {
+       "id": "A2-8",
+       "src": "sons/extraits/A2-08-djadja.mp3",
+       "interprete": "Aya Nakamura",
+       "titre": "Djadja",
+       "annee": 2018,
+       "partie": "refrain",
+       "niv": 1
+      },
+      {
+       "id": "A2-6",
+       "src": "sons/extraits/A2-06-ne-en-17-a-leidenstadt.mp3",
+       "interprete": "Fredericks Goldman Jones",
+       "titre": "Né en 17 à Leidenstadt",
+       "precision": "Jean-Jacques Goldman",
+       "annee": 1990,
+       "partie": "premières notes",
+       "niv": 2
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "equipe": "turquoise",
+     "extraits": [
+      {
+       "id": "B2-2",
+       "src": "sons/extraits/B2-02-nuit-de-folie.mp3",
+       "interprete": "Début de Soirée",
+       "titre": "Nuit de folie",
+       "annee": 1988,
+       "partie": "refrain",
+       "niv": 1
+      },
+      {
+       "id": "B2-3",
+       "src": "sons/extraits/B2-03-uptown-funk.mp3",
+       "interprete": "Mark Ronson / Bruno Mars",
+       "titre": "Uptown Funk",
+       "annee": 2014,
+       "partie": "intro",
+       "niv": 1
+      },
+      {
+       "id": "B2-4",
+       "src": "sons/extraits/B2-04-theme-de-retour-vers-le-futur.mp3",
+       "interprete": "Alan Silvestri",
+       "titre": "Thème de Retour vers le futur",
+       "annee": 1985,
+       "partie": "fanfare",
+       "niv": 1
+      },
+      {
+       "id": "B2-5",
+       "src": "sons/extraits/B2-05-quelque-chose-de-tennessee.mp3",
+       "interprete": "Johnny Hallyday",
+       "titre": "Quelque chose de Tennessee",
+       "annee": 1985,
+       "partie": "refrain (single de décembre 1985, album Rock'n'Roll Attitude, signé Michel Berger)",
+       "niv": 1
+      },
+      {
+       "id": "B2-6",
+       "src": "sons/extraits/B2-06-le-telephone-pleure.mp3",
+       "interprete": "Claude François",
+       "titre": "Le Téléphone pleure",
+       "annee": 1974,
+       "partie": "refrain « Le téléphone pleure »",
+       "niv": 1
+      },
+      {
+       "id": "B2-7",
+       "src": "sons/extraits/B2-07-rasputin.mp3",
+       "interprete": "Boney M.",
+       "titre": "Rasputin",
+       "annee": 1978,
+       "partie": "intro",
+       "niv": 1
+      },
+      {
+       "id": "B2-8",
+       "src": "sons/extraits/B2-08-shape-of-you.mp3",
+       "interprete": "Ed Sheeran",
+       "titre": "Shape of You",
+       "annee": 2017,
+       "partie": "intro",
+       "niv": 1
+      },
+      {
+       "id": "B2-1",
+       "src": "sons/extraits/B2-01-paroles-paroles.mp3",
+       "interprete": "Dalida et Alain Delon",
+       "titre": "Paroles, paroles",
+       "annee": 1973,
+       "partie": "début du dialogue",
+       "niv": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5.2",
+   "titre": "Maximum de références musicales en 30 s",
+   "type": "liste30",
+   "points": 1,
+   "duree": 30,
+   "regle": "Comme 2.1, avec des chansons. Titre douteux : « Chantez-le ! ».",
+   "items": [
+    {
+     "id": "M52-01",
+     "niv": 1,
+     "sujet": "Chansons de Claude François",
+     "exemples": [
+      "Alexandrie Alexandra",
+      "Comme d'habitude",
+      "Cette année-là",
+      "Le Téléphone pleure",
+      "Le Lundi au soleil",
+      "Magnolias for ever"
+     ]
+    },
+    {
+     "id": "M52-03",
+     "niv": 1,
+     "sujet": "Chansons de Noël",
+     "exemples": [
+      "Petit Papa Noël",
+      "Jingle Bells",
+      "Vive le vent",
+      "Mon beau sapin",
+      "Last Christmas",
+      "All I Want for Christmas Is You"
+     ]
+    },
+    {
+     "id": "M52-05",
+     "niv": 1,
+     "sujet": "Chansons de Disney (n'importe quel film)",
+     "exemples": [
+      "Libérée délivrée",
+      "Hakuna Matata",
+      "Le Cercle de la vie",
+      "Il en faut peu pour être heureux",
+      "Bibbidi-Bobbidi-Boo"
+     ]
+    },
+    {
+     "id": "M52-08",
+     "niv": 1,
+     "sujet": "Chansons avec un prénom de fille dans le titre",
+     "exemples": [
+      "Alexandrie Alexandra",
+      "Angie",
+      "Caroline",
+      "Michelle",
+      "Marinella",
+      "Gloria"
+     ],
+     "verif": "⚠️ (exemples connus mais non revérifiés ; « Lucie » retiré, titre douteux)"
+    },
+    {
+     "id": "M52-02",
+     "niv": 2,
+     "sujet": "Chansons de Jean-Jacques Goldman (seul ou en groupe)",
+     "exemples": [
+      "Il suffira d'un signe",
+      "Quand la musique est bonne",
+      "Envole-moi",
+      "Encore un matin",
+      "Là-bas",
+      "Au bout de mes rêves",
+      "Né en 17 à Leidenstadt"
+     ]
+    },
+    {
+     "id": "M52-04",
+     "niv": 2,
+     "sujet": "Chansons avec un animal dans le titre",
+     "exemples": [
+      "Eye of the Tiger",
+      "Le Lion est mort ce soir",
+      "Les Sardines",
+      "Le Loup, la Biche et le Chevalier"
+     ],
+     "verif": "⚠️ (exemples non revérifiés ; le maître du jeu accepte tout titre valide, « Chantez-le ! » en cas de doute)"
+    },
+    {
+     "id": "M52-06",
+     "niv": 2,
+     "sujet": "Chansons avec une ville dans le titre",
+     "exemples": [
+      "New York New York",
+      "San Francisco",
+      "Paris s'éveille",
+      "Rio"
+     ],
+     "verif": "⚠️ (exemples connus mais non revérifiés)"
+    },
+    {
+     "id": "M52-07",
+     "niv": 2,
+     "sujet": "Chansons de Johnny Hallyday",
+     "exemples": [
+      "Allumer le feu",
+      "Que je t'aime",
+      "Je suis né dans la rue",
+      "L'envie",
+      "Quelque chose de Tennessee",
+      "Le Pénitencier",
+      "Gabrielle"
+     ]
+    },
+    {
+     "id": "M52-R2",
+     "niv": 1,
+     "reserve": true,
+     "sujet": "Chansons avec une couleur dans le titre",
+     "exemples": [
+      "Yellow",
+      "Purple Rain",
+      "Noir c'est noir",
+      "Yellow Submarine",
+      "La vie en rose",
+      "Back in Black"
+     ],
+     "verif": "⚠️ (exemples connus mais non revérifiés ; « Bleu comme toi » retiré, titre douteux)"
+    },
+    {
+     "id": "M52-R1",
+     "niv": 2,
+     "reserve": true,
+     "sujet": "Chansons de Mozart, l'opéra rock",
+     "exemples": [
+      "Tatoue-moi",
+      "L'Assasymphonie",
+      "Six pieds sous terre"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5.3",
+   "titre": "Blind-test mémoire",
+   "type": "blindtest",
+   "points": 1,
+   "duree_extrait": 30,
+   "regle": "Une dizaine de chansons passent d'affilée. Les deux équipes écrivent les titres dans l'ordre. Correction titre par titre.",
+   "items": [
+    {
+     "id": "L1-01",
+     "src": "sons/blindtest/L1-01-que-je-t-aime.mp3",
+     "interprete": "Johnny Hallyday",
+     "titre": "Que je t'aime",
+     "liste": 1,
+     "partie": "refrain",
+     "niv": 1,
+     "annee": 1969
+    },
+    {
+     "id": "L1-02",
+     "src": "sons/blindtest/L1-02-waterloo.mp3",
+     "interprete": "ABBA",
+     "titre": "Waterloo",
+     "liste": 1,
+     "partie": "refrain",
+     "niv": 1,
+     "annee": 1974
+    },
+    {
+     "id": "L1-05",
+     "src": "sons/blindtest/L1-05-l-aventurier.mp3",
+     "interprete": "Indochine",
+     "titre": "L'Aventurier",
+     "liste": 1,
+     "partie": "refrain",
+     "niv": 1,
+     "annee": 1982
+    },
+    {
+     "id": "L1-06",
+     "src": "sons/blindtest/L1-06-thriller.mp3",
+     "interprete": "Michael Jackson",
+     "titre": "Thriller",
+     "liste": 1,
+     "partie": "intro",
+     "niv": 1,
+     "annee": 1982
+    },
+    {
+     "id": "L1-09",
+     "src": "sons/blindtest/L1-09-alors-on-danse.mp3",
+     "interprete": "Stromae",
+     "titre": "Alors on danse",
+     "liste": 1,
+     "partie": "refrain",
+     "niv": 1,
+     "annee": 2009
+    },
+    {
+     "id": "L1-03",
+     "src": "sons/blindtest/L1-03-quand-la-musique-est-bonne.mp3",
+     "interprete": "Jean-Jacques Goldman",
+     "titre": "Quand la musique est bonne",
+     "liste": 1,
+     "partie": "refrain",
+     "niv": 2,
+     "annee": 1982
+    },
+    {
+     "id": "L1-04",
+     "src": "sons/blindtest/L1-04-cette-annee-la.mp3",
+     "interprete": "Claude François",
+     "titre": "Cette année-là",
+     "liste": 1,
+     "partie": "refrain",
+     "niv": 2,
+     "annee": 1976
+    },
+    {
+     "id": "L1-07",
+     "src": "sons/blindtest/L1-07-l-assasymphonie.mp3",
+     "interprete": "Mozart, l'opéra rock",
+     "titre": "L'Assasymphonie",
+     "liste": 1,
+     "partie": "refrain",
+     "niv": 2,
+     "annee": 2009
+    },
+    {
+     "id": "L1-08",
+     "src": "sons/blindtest/L1-08-pour-que-tu-m-aimes-encore.mp3",
+     "interprete": "Céline Dion",
+     "titre": "Pour que tu m'aimes encore",
+     "liste": 1,
+     "partie": "refrain",
+     "niv": 2,
+     "annee": 1995
+    },
+    {
+     "id": "L1-10",
+     "src": "sons/blindtest/L1-10-get-lucky.mp3",
+     "interprete": "Daft Punk",
+     "titre": "Get Lucky",
+     "liste": 1,
+     "partie": "intro",
+     "niv": 2,
+     "annee": 2013
+    },
+    {
+     "id": "L2-02",
+     "src": "sons/blindtest/L2-02-le-lundi-au-soleil.mp3",
+     "interprete": "Claude François",
+     "titre": "Le Lundi au soleil",
+     "liste": 2,
+     "partie": "refrain",
+     "niv": 1,
+     "annee": 1972
+    },
+    {
+     "id": "L2-06",
+     "src": "sons/blindtest/L2-06-i-wanna-dance-with-somebody.mp3",
+     "interprete": "Whitney Houston",
+     "titre": "I Wanna Dance with Somebody",
+     "liste": 2,
+     "partie": "refrain",
+     "niv": 1,
+     "annee": 1987
+    },
+    {
+     "id": "L2-10",
+     "src": "sons/blindtest/L2-10-don-t-start-now.mp3",
+     "interprete": "Dua Lipa",
+     "titre": "Don't Start Now",
+     "liste": 2,
+     "partie": "refrain",
+     "niv": 1,
+     "annee": 2019
+    },
+    {
+     "id": "L2-01",
+     "src": "sons/blindtest/L2-01-l-envie.mp3",
+     "interprete": "Johnny Hallyday",
+     "titre": "L'envie",
+     "precision": "écrite par Goldman",
+     "liste": 2,
+     "partie": "refrain",
+     "niv": 2,
+     "annee": 1987
+    },
+    {
+     "id": "L2-03",
+     "src": "sons/blindtest/L2-03-la-bas.mp3",
+     "interprete": "Jean-Jacques Goldman et Sirima",
+     "titre": "Là-bas",
+     "liste": 2,
+     "partie": "début du duo",
+     "niv": 2,
+     "annee": 1987
+    },
+    {
+     "id": "L2-04",
+     "src": "sons/blindtest/L2-04-un-autre-monde.mp3",
+     "interprete": "Téléphone",
+     "titre": "Un autre monde",
+     "liste": 2,
+     "partie": "premiers couplets",
+     "niv": 2,
+     "annee": 1984
+    },
+    {
+     "id": "L2-07",
+     "src": "sons/blindtest/L2-07-libertine.mp3",
+     "interprete": "Mylène Farmer",
+     "titre": "Libertine",
+     "liste": 2,
+     "partie": "refrain",
+     "niv": 2,
+     "annee": 1986
+    },
+    {
+     "id": "L2-08",
+     "src": "sons/blindtest/L2-08-jour-1.mp3",
+     "interprete": "Louane",
+     "titre": "Jour 1",
+     "liste": 2,
+     "partie": "refrain",
+     "niv": 2,
+     "annee": 2015
+    },
+    {
+     "id": "L2-09",
+     "src": "sons/blindtest/L2-09-six-pieds-sous-terre.mp3",
+     "interprete": "Mozart, l'opéra rock",
+     "titre": "Six pieds sous terre",
+     "liste": 2,
+     "partie": "refrain",
+     "niv": 2,
+     "annee": 2009
+    },
+    {
+     "id": "L2-05",
+     "src": "sons/blindtest/L2-05-marcia-baila.mp3",
+     "interprete": "Les Rita Mitsouko",
+     "titre": "Marcia Baïla",
+     "liste": 2,
+     "partie": "refrain",
+     "niv": 3,
+     "annee": 1984
+    }
+   ],
+   "liste_taille": 10
+  }
+ ]
+}

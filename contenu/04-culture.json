@@ -1,0 +1,1096 @@
+{
+ "id": "culture",
+ "titre": "CULTURE",
+ "duree_min": 12,
+ "sequences": [
+  {
+   "id": "4.1",
+   "titre": "Estimation · Plus ou moins · Timeline",
+   "type": "estimation",
+   "points": 2,
+   "regle": "Estimation (la plus proche gagne), Plus ou moins (réponse simultanée), Timeline (5 cartes à remettre dans l'ordre en 60 s).",
+   "items": [
+    {
+     "id": "K41E-02",
+     "niv": 1,
+     "type": "estimation",
+     "question": "En quelle année le premier homme a-t-il marché sur la Lune ?",
+     "reponse": 1969,
+     "unite": "année",
+     "revelation": "Neil Armstrong, Apollo 11. Tintin, lui, y avait mis les pieds en 1954 : avec Milou et le capitaine, et avec 15 ans d'avance."
+    },
+    {
+     "id": "K41E-01",
+     "niv": 2,
+     "type": "estimation",
+     "question": "Quelle est la hauteur de la tour Eiffel, antenne comprise ?",
+     "reponse": 330,
+     "unite": "mètres",
+     "revelation": "Elle a pris 6 m en mars 2022 : une nouvelle antenne radio, posée par hélicoptère. Avant, 324 m. Elle a grandi plus vite que vous depuis la 6ᵉ. (Source : site officiel de la tour Eiffel)"
+    },
+    {
+     "id": "K41E-03",
+     "niv": 2,
+     "type": "estimation",
+     "question": "Combien d'habitants compte la France, à peu près ?",
+     "reponse": 68000000,
+     "unite": "habitants",
+     "revelation": "Environ 68 millions… dont plusieurs millions ont déjà vu La Grande Vadrouille."
+    },
+    {
+     "id": "K41E-04",
+     "niv": 2,
+     "type": "estimation",
+     "question": "Quelle distance sépare la Terre de la Lune ?",
+     "reponse": 384400,
+     "unite": "kilomètres",
+     "revelation": "Distance moyenne. Han Solo ferait ça en un clin d'œil… mais en « parsecs », qui est une distance, pas un temps."
+    },
+    {
+     "id": "K41E-06",
+     "niv": 2,
+     "type": "estimation",
+     "question": "Combien de pays sont membres de l'ONU ?",
+     "reponse": 193,
+     "unite": "pays",
+     "revelation": "Plus qu'il n'y a de langues dans votre famille, probablement."
+    },
+    {
+     "id": "K41E-07",
+     "niv": 2,
+     "type": "estimation",
+     "question": "Quelle est l'altitude de l'Everest ?",
+     "reponse": 8849,
+     "unite": "mètres",
+     "revelation": "Mesure de 2020 : 8 848,86 m. Sacrément haut pour un tas de cailloux."
+    },
+    {
+     "id": "K41E-08",
+     "niv": 2,
+     "type": "estimation",
+     "question": "Combien d'habitants compte Dijon ?",
+     "reponse": 159000,
+     "unite": "habitants",
+     "revelation": "159 346 en 2021 (Insee, population municipale). Une ville, un pot de moutarde par frigo (probablement)."
+    },
+    {
+     "id": "K41E-09",
+     "niv": 2,
+     "type": "estimation",
+     "question": "Combien d'entrées La Grande Vadrouille a-t-elle faites en France ?",
+     "reponse": 17000000,
+     "unite": "entrées",
+     "revelation": "Environ 17,27 millions en 1966. Seuls Titanic puis Bienvenue chez les Ch'tis (20,4 M) ont fait mieux. Bourvil + Louis de Funès + un Opéra de Paris : la recette ne vieillit pas. (Source : classements du box-office français)"
+    },
+    {
+     "id": "K41E-10",
+     "niv": 2,
+     "type": "estimation",
+     "question": "Combien d'os compte le squelette d'un adulte ?",
+     "reponse": 206,
+     "unite": "os",
+     "revelation": "Et pas un seul ne sait chanter du Johnny."
+    },
+    {
+     "id": "K41E-11",
+     "niv": 2,
+     "type": "estimation",
+     "question": "Combien de touches a un piano ?",
+     "reponse": 88,
+     "unite": "touches",
+     "revelation": "52 blanches et 36 noires. Mozart n'en a jamais eu besoin de plus."
+    },
+    {
+     "id": "K41E-13",
+     "niv": 2,
+     "type": "estimation",
+     "question": "Combien d'albums de Tintin Hergé a-t-il dessinés (le dernier, inachevé, compris) ?",
+     "reponse": 24,
+     "unite": "albums",
+     "revelation": "23 terminés + « Tintin et l'Alph-Art », laissé inachevé. Milou n'a jamais touché ses droits d'auteur. (Source : site officiel tintin.com)"
+    },
+    {
+     "id": "K41E-14",
+     "niv": 2,
+     "type": "estimation",
+     "question": "Combien d'entrées Les Visiteurs ont-ils faites en France en 1993 ?",
+     "reponse": 13700000,
+     "unite": "entrées",
+     "revelation": "Environ 13,67 millions. Plus que Le Corniaud (≈ 11 M). Jacquouille n'en a pas demandé tant : « Okay ! »"
+    },
+    {
+     "id": "K41E-15",
+     "niv": 2,
+     "type": "estimation",
+     "question": "En quelle année Astérix est-il apparu pour la première fois dans le journal Pilote ?",
+     "reponse": 1959,
+     "unite": "année",
+     "revelation": "Le 29 octobre 1959 : Goscinny et Uderzo. Il a donc l'âge d'un grand-parent, et reste le plus fort du village. (Source : Larousse)"
+    },
+    {
+     "id": "K41E-05",
+     "niv": 3,
+     "type": "estimation",
+     "question": "Combien de marches pour monter jusqu'au 2ᵉ étage de la tour Eiffel, à pied ?",
+     "reponse": 674,
+     "unite": "marches",
+     "revelation": "1 665 jusqu'au sommet. Pas de panique : l'ascenseur existe.",
+     "verif": "⚠️ à revérifier : (valeur 1 665 au sommet / 674 au 2ᵉ étage : donnée usuelle du site officiel, non revérifiée dans cette session)"
+    },
+    {
+     "id": "K41E-12",
+     "niv": 3,
+     "type": "estimation",
+     "question": "Quelle est la longueur de la Loire ?",
+     "reponse": 1006,
+     "unite": "kilomètres",
+     "revelation": "Plus long fleuve de France. Un fleuve qui n'a pas besoin de GPS."
+    },
+    {
+     "id": "K41P-01",
+     "niv": 1,
+     "type": "plusmoins",
+     "question": "Hauteur de la tour Eiffel",
+     "chiffre": 250,
+     "valeur": 330,
+     "reponse": "plus",
+     "unite": "m",
+     "points": 1,
+     "revelation": "Elle aurait pu être démontée en 1909. Heureusement, personne n'a osé."
+    },
+    {
+     "id": "K41P-02",
+     "niv": 1,
+     "type": "plusmoins",
+     "question": "Altitude de l'Everest",
+     "chiffre": 9000,
+     "valeur": 8849,
+     "reponse": "moins",
+     "unite": "m",
+     "points": 1,
+     "revelation": "Même pas besoin de 9 000."
+    },
+    {
+     "id": "K41P-05",
+     "niv": 1,
+     "type": "plusmoins",
+     "question": "Touches d'un piano",
+     "chiffre": 100,
+     "valeur": 88,
+     "reponse": "moins",
+     "unite": "",
+     "points": 1,
+     "revelation": "Mozart n'en voulait pas plus."
+    },
+    {
+     "id": "K41P-08",
+     "niv": 1,
+     "type": "plusmoins",
+     "question": "Distance Terre-Lune",
+     "chiffre": 500000,
+     "valeur": 384400,
+     "reponse": "moins",
+     "unite": "km",
+     "points": 1,
+     "revelation": "Le Faucon Millenium y serait en un peu de temps."
+    },
+    {
+     "id": "K41P-12",
+     "niv": 1,
+     "type": "plusmoins",
+     "question": "Longueur d'un marathon",
+     "chiffre": 50,
+     "valeur": 42.195,
+     "reponse": "moins",
+     "unite": "km",
+     "points": 1,
+     "revelation": "Même Forrest Gump a fait plus."
+    },
+    {
+     "id": "K41P-15",
+     "niv": 1,
+     "type": "plusmoins",
+     "question": "Population mondiale",
+     "chiffre": 7000000000,
+     "valeur": 8000000000,
+     "reponse": "plus",
+     "unite": "",
+     "points": 1,
+     "revelation": "Et un seul Johnny."
+    },
+    {
+     "id": "K41P-16",
+     "niv": 1,
+     "type": "plusmoins",
+     "question": "Durée du film « Titanic »",
+     "chiffre": 120,
+     "valeur": 194,
+     "reponse": "plus",
+     "unite": "min",
+     "points": 1,
+     "revelation": "Le bateau coule plus vite que le film ne se finit."
+    },
+    {
+     "id": "K41P-21",
+     "niv": 1,
+     "type": "plusmoins",
+     "question": "Entrées de La Grande Vadrouille en France",
+     "chiffre": 10000000,
+     "valeur": 17270000,
+     "reponse": "plus",
+     "unite": "",
+     "points": 1,
+     "revelation": "Le film le plus vu de France pendant de longues années."
+    },
+    {
+     "id": "K41P-22",
+     "niv": 1,
+     "type": "plusmoins",
+     "question": "Albums de Tintin",
+     "chiffre": 30,
+     "valeur": 24,
+     "reponse": "moins",
+     "unite": "",
+     "points": 1,
+     "revelation": "Pas de quoi remplir l'étagère de tout le salon."
+    },
+    {
+     "id": "K41P-03",
+     "niv": 2,
+     "type": "plusmoins",
+     "question": "Longueur de la Loire",
+     "chiffre": 800,
+     "valeur": 1006,
+     "reponse": "plus",
+     "unite": "km",
+     "points": 1,
+     "revelation": "Elle roule sa bosse depuis le mont Gerbier-de-Jonc."
+    },
+    {
+     "id": "K41P-04",
+     "niv": 2,
+     "type": "plusmoins",
+     "question": "Habitants de Dijon",
+     "chiffre": 200000,
+     "valeur": 159000,
+     "reponse": "moins",
+     "unite": "",
+     "points": 1,
+     "revelation": "Une ville de moutarde, pas de métropole."
+    },
+    {
+     "id": "K41P-06",
+     "niv": 2,
+     "type": "plusmoins",
+     "question": "Os du squelette adulte",
+     "chiffre": 150,
+     "valeur": 206,
+     "reponse": "plus",
+     "unite": "",
+     "points": 1,
+     "revelation": "Bébé en a plus (≈ 300) : ils se soudent en grandissant."
+    },
+    {
+     "id": "K41P-07",
+     "niv": 2,
+     "type": "plusmoins",
+     "question": "Pays membres de l'ONU",
+     "chiffre": 150,
+     "valeur": 193,
+     "reponse": "plus",
+     "unite": "",
+     "points": 1,
+     "revelation": "Un sacré repas de Noël."
+    },
+    {
+     "id": "K41P-09",
+     "niv": 2,
+     "type": "plusmoins",
+     "question": "Habitants de la France",
+     "chiffre": 60000000,
+     "valeur": 68000000,
+     "reponse": "plus",
+     "unite": "",
+     "points": 1,
+     "revelation": "Beaucoup de monde pour un seul village gaulois."
+    },
+    {
+     "id": "K41P-10",
+     "niv": 2,
+     "type": "plusmoins",
+     "question": "Départements français",
+     "chiffre": 90,
+     "valeur": 101,
+     "reponse": "plus",
+     "unite": "",
+     "points": 1,
+     "revelation": "Vous pouvez tous les citer ? Non. Pas même Obélix."
+    },
+    {
+     "id": "K41P-11",
+     "niv": 2,
+     "type": "plusmoins",
+     "question": "Année du naufrage du Titanic",
+     "chiffre": 1920,
+     "valeur": 1912,
+     "reponse": "moins",
+     "unite": "",
+     "points": 1,
+     "revelation": "Le film dure presque aussi longtemps que la traversée."
+    },
+    {
+     "id": "K41P-13",
+     "niv": 2,
+     "type": "plusmoins",
+     "question": "Poids du cerveau adulte",
+     "chiffre": 2,
+     "valeur": 1.4,
+     "reponse": "moins",
+     "unite": "kg",
+     "points": 1,
+     "revelation": "Il pèse moins qu'un pot de moutarde XXL de restaurant."
+    },
+    {
+     "id": "K41P-14",
+     "niv": 2,
+     "type": "plusmoins",
+     "question": "Hauteur de la grande pyramide de Gizeh",
+     "chiffre": 100,
+     "valeur": 139,
+     "reponse": "plus",
+     "unite": "m",
+     "points": 1,
+     "revelation": "Obélix en a transporté des plus petites."
+    },
+    {
+     "id": "K41P-17",
+     "niv": 2,
+     "type": "plusmoins",
+     "question": "Altitude du mont Blanc",
+     "chiffre": 4000,
+     "valeur": 4806,
+     "reponse": "plus",
+     "unite": "m",
+     "points": 1,
+     "revelation": "Le toit de la France, ça se mérite : prévoyez un bon pique-nique."
+    },
+    {
+     "id": "K41P-18",
+     "niv": 2,
+     "type": "plusmoins",
+     "question": "États membres de l'Union européenne",
+     "chiffre": 30,
+     "valeur": 27,
+     "reponse": "moins",
+     "unite": "",
+     "points": 1,
+     "revelation": "Moins que les parfums de glace d'un marchand moyen."
+    },
+    {
+     "id": "K41P-23",
+     "niv": 2,
+     "type": "plusmoins",
+     "question": "Âge de Yoda quand il meurt (dans Le Retour du Jedi)",
+     "chiffre": 500,
+     "valeur": 900,
+     "reponse": "plus",
+     "unite": "ans",
+     "points": 1,
+     "revelation": "« Neuf cents ans, j'ai. » Un grand-père très en forme.",
+     "verif": "⚠️ (âge tiré du film : dialogue de Yoda « 900 ans », non revérifié par recherche)"
+    },
+    {
+     "id": "K41P-24",
+     "niv": 2,
+     "type": "plusmoins",
+     "question": "Année de la naissance d'Astérix dans Pilote",
+     "chiffre": 1970,
+     "valeur": 1959,
+     "reponse": "moins",
+     "unite": "",
+     "points": 1,
+     "revelation": "Plus vieux que Johnny n'a eu de tubes."
+    },
+    {
+     "id": "K41P-25",
+     "niv": 2,
+     "type": "plusmoins",
+     "question": "Entrées des Visiteurs en France",
+     "chiffre": 20000000,
+     "valeur": 13700000,
+     "reponse": "moins",
+     "unite": "",
+     "points": 1,
+     "revelation": "Mais 13,7 M, c'est déjà beaucoup de « Okay »."
+    },
+    {
+     "id": "K41P-26",
+     "niv": 2,
+     "type": "plusmoins",
+     "question": "Année de sortie de Blanche-Neige (premier long métrage de Disney)",
+     "chiffre": 1950,
+     "valeur": 1937,
+     "reponse": "moins",
+     "unite": "",
+     "points": 1,
+     "revelation": "Les 7 nains sont plus vieux que vos parents."
+    },
+    {
+     "id": "K41P-27",
+     "niv": 2,
+     "type": "plusmoins",
+     "question": "Année de la première apparition de Mickey (Steamboat Willie)",
+     "chiffre": 1950,
+     "valeur": 1928,
+     "reponse": "moins",
+     "unite": "",
+     "points": 1,
+     "revelation": "Il a 98 ans et n'a pas pris une ride."
+    },
+    {
+     "id": "K41P-28",
+     "niv": 2,
+     "type": "plusmoins",
+     "question": "Recettes mondiales d'Avengers : Endgame",
+     "chiffre": 2000000000,
+     "valeur": 2900000000,
+     "reponse": "plus",
+     "unite": "$",
+     "points": 1,
+     "revelation": "Thanos a claqué des doigts… et le tiroir-caisse aussi."
+    },
+    {
+     "id": "K41T-1",
+     "type": "timeline",
+     "titre": "Inventions",
+     "points": 1,
+     "cartes": [
+      {
+       "texte": "L'imprimerie de Gutenberg",
+       "annee": "vers 1450"
+      },
+      {
+       "texte": "Le téléphone de Bell",
+       "annee": "1876"
+      },
+      {
+       "texte": "Le cinématographe des frères Lumière, première séance payante",
+       "annee": "1895"
+      },
+      {
+       "texte": "Le World Wide Web",
+       "annee": "1991"
+      },
+      {
+       "texte": "L'iPhone",
+       "annee": "2007"
+      }
+     ]
+    },
+    {
+     "id": "K41T-2",
+     "type": "timeline",
+     "titre": "Événements",
+     "points": 1,
+     "cartes": [
+      {
+       "texte": "Prise de la Bastille",
+       "annee": "1789"
+      },
+      {
+       "texte": "Naufrage du Titanic",
+       "annee": "1912"
+      },
+      {
+       "texte": "Fin de la Seconde Guerre mondiale",
+       "annee": "1945"
+      },
+      {
+       "texte": "Premier pas sur la Lune",
+       "annee": "1969"
+      },
+      {
+       "texte": "Chute du mur de Berlin",
+       "annee": "1989"
+      }
+     ]
+    },
+    {
+     "id": "K41T-3",
+     "type": "timeline",
+     "titre": "Films",
+     "points": 1,
+     "cartes": [
+      {
+       "texte": "La Grande Vadrouille",
+       "annee": "1966"
+      },
+      {
+       "texte": "Star Wars",
+       "annee": "1977"
+      },
+      {
+       "texte": "Retour vers le futur",
+       "annee": "1985"
+      },
+      {
+       "texte": "Titanic",
+       "annee": "1997"
+      },
+      {
+       "texte": "La Reine des neiges",
+       "annee": "2013"
+      }
+     ]
+    },
+    {
+     "id": "K41T-4",
+     "type": "timeline",
+     "titre": "Objets et culture",
+     "points": 1,
+     "cartes": [
+      {
+       "texte": "Tour Eiffel",
+       "annee": "1889"
+      },
+      {
+       "texte": "Premier Tour de France",
+       "annee": "1903"
+      },
+      {
+       "texte": "La brique Lego moderne",
+       "annee": "1958"
+      },
+      {
+       "texte": "Le Walkman",
+       "annee": "1979"
+      },
+      {
+       "texte": "La Game Boy",
+       "annee": "1989"
+      }
+     ]
+    },
+    {
+     "id": "K41T-5",
+     "type": "timeline",
+     "titre": "Dijon / Bourgogne",
+     "points": 1,
+     "cartes": [
+      {
+       "texte": "Fondation de l'abbaye de Cîteaux",
+       "annee": "1098"
+      },
+      {
+       "texte": "Fondation des Hospices de Beaune",
+       "annee": "1443"
+      },
+      {
+       "texte": "Naissance de Gustave Eiffel à Dijon",
+       "annee": "1832"
+      },
+      {
+       "texte": "Mise en service du tramway de Dijon, ligne T1",
+       "annee": "septembre 2012"
+      },
+      {
+       "texte": "Les Climats du vignoble de Bourgogne inscrits à l'UNESCO",
+       "annee": "2015"
+      }
+     ]
+    },
+    {
+     "id": "K41T-6",
+     "type": "timeline",
+     "titre": "Star Wars",
+     "points": 1,
+     "cartes": [
+      {
+       "texte": "Star Wars, la saga commence",
+       "annee": "1977"
+      },
+      {
+       "texte": "L'Empire contre-attaque",
+       "annee": "1980"
+      },
+      {
+       "texte": "Le Retour du Jedi",
+       "annee": "1983"
+      },
+      {
+       "texte": "La Menace fantôme",
+       "annee": "1999"
+      },
+      {
+       "texte": "Le Réveil de la Force",
+       "annee": "2015"
+      }
+     ]
+    },
+    {
+     "id": "K41T-7",
+     "type": "timeline",
+     "titre": "Disney",
+     "points": 1,
+     "cartes": [
+      {
+       "texte": "Mickey dans Steamboat Willie",
+       "annee": "1928"
+      },
+      {
+       "texte": "Blanche-Neige et les sept nains",
+       "annee": "1937"
+      },
+      {
+       "texte": "Le Livre de la jungle",
+       "annee": "1967"
+      },
+      {
+       "texte": "Le Roi Lion",
+       "annee": "1994"
+      },
+      {
+       "texte": "La Reine des neiges",
+       "annee": "2013"
+      }
+     ]
+    },
+    {
+     "id": "K41T-8",
+     "type": "timeline",
+     "titre": "Comédies françaises",
+     "points": 1,
+     "cartes": [
+      {
+       "texte": "Les Tontons flingueurs",
+       "annee": "1963"
+      },
+      {
+       "texte": "Le Gendarme de Saint-Tropez",
+       "annee": "1964"
+      },
+      {
+       "texte": "La Grande Vadrouille",
+       "annee": "1966"
+      },
+      {
+       "texte": "Les Bronzés",
+       "annee": "1978"
+      },
+      {
+       "texte": "Les Visiteurs",
+       "annee": "1993"
+      }
+     ]
+    },
+    {
+     "id": "K41T-9",
+     "type": "timeline",
+     "titre": "BD, Marvel et blockbusters",
+     "points": 1,
+     "cartes": [
+      {
+       "texte": "Tintin au pays des Soviets",
+       "annee": "1929"
+      },
+      {
+       "texte": "Astérix dans Pilote",
+       "annee": "1959"
+      },
+      {
+       "texte": "Spider-Man, première apparition en BD",
+       "annee": "1962"
+      },
+      {
+       "texte": "Iron Man, premier film Marvel Studios",
+       "annee": "2008"
+      },
+      {
+       "texte": "Avengers : Endgame",
+       "annee": "2019"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4.2",
+   "titre": "Référence de Dijon",
+   "type": "a_definir",
+   "regle": "Règle à définir plus tard.",
+   "items": [],
+   "note": "Règle en attente de Kinder (Q17). Les 10 mystères proposés sont dans contenu/brouillons/culture.md."
+  },
+  {
+   "id": "4.3",
+   "titre": "Quiz à compteur",
+   "type": "compteur",
+   "points": 10,
+   "duree": 60,
+   "regle": "Deux chronos de 60 s : seul celui de l'équipe qui a la main tourne. Bonne réponse : la main passe. L'équipe qui garde du temps gagne.",
+   "items": [
+    {
+     "id": "K43-01",
+     "niv": 1,
+     "question": "Comment s'appelle le chien de Tintin ?",
+     "reponse": "Milou"
+    },
+    {
+     "id": "K43-02",
+     "niv": 1,
+     "question": "Quel capitaine lance « Mille millions de mille sabords ! » ?",
+     "reponse": "Le capitaine Haddock"
+    },
+    {
+     "id": "K43-03",
+     "niv": 1,
+     "question": "Qui prépare la potion magique dans le village d'Astérix ?",
+     "reponse": "Panoramix"
+    },
+    {
+     "id": "K43-04",
+     "niv": 1,
+     "question": "Dans quoi Obélix est-il tombé quand il était petit ?",
+     "reponse": "La marmite de potion magique"
+    },
+    {
+     "id": "K43-05",
+     "niv": 1,
+     "question": "Comment s'appelle le petit chien d'Obélix ?",
+     "reponse": "Idéfix"
+    },
+    {
+     "id": "K43-06",
+     "niv": 1,
+     "question": "De quelle couleur est le sabre laser de Dark Vador ?",
+     "reponse": "Rouge"
+    },
+    {
+     "id": "K43-07",
+     "niv": 1,
+     "question": "Comment s'appelle le grand Wookiee, copilote de Han Solo ?",
+     "reponse": "Chewbacca"
+    },
+    {
+     "id": "K43-08",
+     "niv": 1,
+     "question": "Quel robot doré de Star Wars parle des millions de langues ?",
+     "reponse": "C-3PO"
+    },
+    {
+     "id": "K43-09",
+     "niv": 1,
+     "question": "Quel est le vrai nom d'Iron Man ?",
+     "reponse": "Tony Stark"
+    },
+    {
+     "id": "K43-12",
+     "niv": 1,
+     "question": "Combien de nains accompagnent Blanche-Neige ?",
+     "reponse": "7"
+    },
+    {
+     "id": "K43-13",
+     "niv": 1,
+     "question": "Quelle chaussure Cendrillon perd-elle au bal ?",
+     "reponse": "Une pantoufle de verre"
+    },
+    {
+     "id": "K43-14",
+     "niv": 1,
+     "question": "Comment s'appelle le papa lion de Simba ?",
+     "reponse": "Mufasa"
+    },
+    {
+     "id": "K43-16",
+     "niv": 1,
+     "question": "Quel animal est Franklin, le héros du dessin animé ?",
+     "reponse": "Une tortue"
+    },
+    {
+     "id": "K43-17",
+     "niv": 1,
+     "question": "Quel ami de Winnie l'ourson perd souvent sa queue ?",
+     "reponse": "Bourriquet"
+    },
+    {
+     "id": "K43-18",
+     "niv": 1,
+     "question": "Quel acteur joue avec Louis de Funès dans La Grande Vadrouille ?",
+     "reponse": "Bourvil"
+    },
+    {
+     "id": "K43-20",
+     "niv": 1,
+     "question": "Quel acteur joue Jacquouille dans Les Visiteurs ?",
+     "reponse": "Christian Clavier"
+    },
+    {
+     "id": "K43-22",
+     "niv": 1,
+     "question": "Dans quelle ville se passe le film Taxi ?",
+     "reponse": "Marseille"
+    },
+    {
+     "id": "K43-23",
+     "niv": 1,
+     "question": "Quelle voiture voyage dans le temps dans Retour vers le futur ?",
+     "reponse": "La DeLorean"
+    },
+    {
+     "id": "K43-24",
+     "niv": 1,
+     "question": "Comment s'appelle le cow-boy de Toy Story ?",
+     "reponse": "Woody"
+    },
+    {
+     "id": "K43-25",
+     "niv": 1,
+     "question": "Quel Pokémon jaune est la mascotte de la série ?",
+     "reponse": "Pikachu"
+    },
+    {
+     "id": "K43-27",
+     "niv": 1,
+     "question": "Quel animal est Oggy, le héros du dessin animé ?",
+     "reponse": "Un chat"
+    },
+    {
+     "id": "K43-29",
+     "niv": 1,
+     "question": "Quel bonhomme de neige rêve de l'été dans La Reine des neiges ?",
+     "reponse": "Olaf"
+    },
+    {
+     "id": "K43-30",
+     "niv": 1,
+     "question": "Comment s'appelle le poisson-clown du Monde de Nemo ?",
+     "reponse": "Nemo"
+    },
+    {
+     "id": "K43-32",
+     "niv": 1,
+     "question": "Dans quelle émission le Père Fouras pose-t-il des énigmes ?",
+     "reponse": "Fort Boyard"
+    },
+    {
+     "id": "K43-37",
+     "niv": 1,
+     "question": "Quel dinosaure carnivore est la grande star de Jurassic Park ?",
+     "reponse": "Le Tyrannosaure (T-Rex)"
+    },
+    {
+     "id": "K43-38",
+     "niv": 1,
+     "question": "Quel sorcier à lunettes a une cicatrice en forme d'éclair ?",
+     "reponse": "Harry Potter"
+    },
+    {
+     "id": "K43-39",
+     "niv": 1,
+     "question": "Comment s'appelle le frère de Mario dans les jeux vidéo ?",
+     "reponse": "Luigi"
+    },
+    {
+     "id": "K43-40",
+     "niv": 1,
+     "question": "Dans Minecraft, quel monstre vert explose quand il s'approche de vous ?",
+     "reponse": "Le creeper"
+    },
+    {
+     "id": "K43-41",
+     "niv": 1,
+     "question": "Quel animal bleu est Sonic ?",
+     "reponse": "Un hérisson"
+    },
+    {
+     "id": "K43-42",
+     "niv": 1,
+     "question": "Quelle princesse faut-il sauver dans Super Mario ?",
+     "reponse": "La princesse Peach"
+    },
+    {
+     "id": "K43-43",
+     "niv": 1,
+     "question": "Quel est le plus haut sommet de France ?",
+     "reponse": "Le mont Blanc"
+    },
+    {
+     "id": "K43-44",
+     "niv": 1,
+     "question": "Qui a peint la Joconde ?",
+     "reponse": "Léonard de Vinci"
+    },
+    {
+     "id": "K43-45",
+     "niv": 1,
+     "question": "En quelle année a eu lieu la Révolution française ?",
+     "reponse": "1789"
+    },
+    {
+     "id": "K43-46",
+     "niv": 1,
+     "question": "Quel roi de France est surnommé « le Roi-Soleil » ?",
+     "reponse": "Louis XIV"
+    },
+    {
+     "id": "K43-47",
+     "niv": 1,
+     "question": "Dans quelle ville se sont déroulés les Jeux olympiques d'été de 2024 ?",
+     "reponse": "Paris"
+    },
+    {
+     "id": "K43-48",
+     "niv": 1,
+     "question": "Quel est le plus grand animal du monde ?",
+     "reponse": "La baleine bleue"
+    },
+    {
+     "id": "K43-49",
+     "niv": 1,
+     "question": "Quelle est la plus haute montagne du monde ?",
+     "reponse": "L'Everest"
+    },
+    {
+     "id": "K43-50",
+     "niv": 1,
+     "question": "Qui a écrit « Roméo et Juliette » ?",
+     "reponse": "William Shakespeare"
+    },
+    {
+     "id": "K43-54",
+     "niv": 1,
+     "question": "Comment s'appelle le plus grand désert chaud du monde ?",
+     "reponse": "Le Sahara"
+    },
+    {
+     "id": "K43-55",
+     "niv": 1,
+     "question": "Qui a écrit « Le Petit Prince » ?",
+     "reponse": "Antoine de Saint-Exupéry"
+    },
+    {
+     "id": "K43-10",
+     "niv": 2,
+     "question": "Quel pays imaginaire dirige Black Panther ?",
+     "reponse": "Le Wakanda"
+    },
+    {
+     "id": "K43-11",
+     "niv": 2,
+     "question": "Comment s'appelle le marteau de Thor ?",
+     "reponse": "Mjöllnir"
+    },
+    {
+     "id": "K43-15",
+     "niv": 2,
+     "question": "Que veut dire « Hakuna Matata » ?",
+     "reponse": "« Pas de soucis »"
+    },
+    {
+     "id": "K43-19",
+     "niv": 2,
+     "question": "Dans Le Gendarme de Saint-Tropez, quel est le nom du gendarme joué par Louis de Funès ?",
+     "reponse": "Cruchot"
+    },
+    {
+     "id": "K43-21",
+     "niv": 2,
+     "question": "Comment s'appelle le chevalier du film Les Visiteurs ?",
+     "reponse": "Godefroy de Montmirail"
+    },
+    {
+     "id": "K43-26",
+     "niv": 2,
+     "question": "Combien y avait-il de Pokémon dans la toute première génération ?",
+     "reponse": "151"
+    },
+    {
+     "id": "K43-28",
+     "niv": 2,
+     "question": "Dans quelle ville vit Bob l'éponge ?",
+     "reponse": "Bikini Bottom (Fond de Bikini)"
+    },
+    {
+     "id": "K43-31",
+     "niv": 2,
+     "question": "Dans Kaamelott, quel chevalier dit souvent « C'est pas faux » ?",
+     "reponse": "Perceval"
+    },
+    {
+     "id": "K43-33",
+     "niv": 2,
+     "question": "Quel animal fait la farce (et un peu peur) aux candidats d'Intervilles ?",
+     "reponse": "La vachette"
+    },
+    {
+     "id": "K43-34",
+     "niv": 2,
+     "question": "Comment s'appelle le café de la série Friends ?",
+     "reponse": "Central Perk"
+    },
+    {
+     "id": "K43-36",
+     "niv": 2,
+     "question": "Quel métier fait Amélie Poulain ?",
+     "reponse": "Serveuse"
+    },
+    {
+     "id": "K43-51",
+     "niv": 2,
+     "question": "Quel peintre a réalisé « La Nuit étoilée » ?",
+     "reponse": "Vincent van Gogh"
+    },
+    {
+     "id": "K43-52",
+     "niv": 2,
+     "question": "Quel scientifique français a mis au point un vaccin contre la rage (1885) ?",
+     "reponse": "Louis Pasteur"
+    },
+    {
+     "id": "K43-53",
+     "niv": 2,
+     "question": "Quel est le plus petit pays du monde ?",
+     "reponse": "Le Vatican"
+    },
+    {
+     "id": "K43-56",
+     "niv": 2,
+     "question": "Quel est le plus grand organe du corps humain ?",
+     "reponse": "La peau"
+    },
+    {
+     "id": "K43-57",
+     "niv": 2,
+     "question": "Combien d'étoiles figurent sur le drapeau européen ?",
+     "reponse": "12"
+    },
+    {
+     "id": "K43-58",
+     "niv": 2,
+     "question": "Quel apéritif (vin blanc + crème de cassis) porte le nom d'un maire de Dijon ?",
+     "reponse": "Le kir"
+    },
+    {
+     "id": "K43-59",
+     "niv": 2,
+     "question": "Quel animal est le symbole de Dijon (celui qu'on caresse de la main gauche) ?",
+     "reponse": "La chouette"
+    },
+    {
+     "id": "K43-60",
+     "niv": 2,
+     "question": "Quel humoriste a lancé l'émission Burger Quiz en 2001 ?",
+     "reponse": "Alain Chabat",
+     "verif": "⚠️ (année 2001 et créateur : connaissance générale, non revérifiée dans cette session)"
+    },
+    {
+     "id": "K43-35",
+     "niv": 3,
+     "question": "Dans Le Dîner de cons, quel est le prénom de Pignon ?",
+     "reponse": "François"
+    }
+   ]
+  }
+ ]
+}

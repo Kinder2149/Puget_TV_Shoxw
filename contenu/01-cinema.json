@@ -1,0 +1,677 @@
+{
+ "id": "cinema",
+ "titre": "CINÉMA",
+ "duree_min": 15,
+ "sequences": [
+  {
+   "id": "1.1",
+   "titre": "Grand quiz cinéma",
+   "type": "qcm",
+   "points": 2,
+   "regle": "4 réponses proposées. L'équipe se concerte 15 s, un seul joueur répond. Mauvaise réponse : l'autre équipe peut voler la question (1 point).",
+   "items": [
+    {
+     "id": "C11-01",
+     "niv": 1,
+     "question": "Dans « Le Monde de Nemo », quel animal est Nemo ?",
+     "reponses": [
+      "Un hippocampe",
+      "Un poisson-clown",
+      "Un requin végétarien",
+      "Une sardine à l'huile"
+     ],
+     "bonne": 1,
+     "revelation": "Pixar, 2003. Son père traverse tout l'océan pour le retrouver : une sardine à l'huile n'en aurait jamais fait autant."
+    },
+    {
+     "id": "C11-02",
+     "niv": 1,
+     "question": "Dans « Le Retour du Jedi », l'amiral Ackbar, à tête de poisson, lance sa réplique la plus célèbre. Laquelle ?",
+     "reponses": [
+      "« C'est la fête ! »",
+      "« C'est ma tournée ! »",
+      "« C'est pas moi, c'est Chewbacca ! »",
+      "« C'est un piège ! »"
+     ],
+     "bonne": 3,
+     "revelation": "Film de 1983. Ackbar n'a que 14 répliques dans le film, et celle-ci est devenue un mème mondial."
+    },
+    {
+     "id": "C11-03",
+     "niv": 1,
+     "question": "Dans « Winnie l'ourson », quel ami est un âne toujours de mauvaise humeur ?",
+     "reponses": [
+      "Porcinet",
+      "Tigrou",
+      "Bourriquet",
+      "Coco Lapin"
+     ],
+     "bonne": 2,
+     "revelation": "Tigrou, lui, ne tient pas en place. Tous vivent dans le Bois des Rêves Bleus."
+    },
+    {
+     "id": "C11-04",
+     "niv": 2,
+     "question": "Qui signe les chansons du dessin animé « Spirit, l'étalon des plaines » (2002) ?",
+     "reponses": [
+      "Bryan Adams",
+      "Johnny Hallyday",
+      "Jean-Jacques Goldman",
+      "Claude François"
+     ],
+     "bonne": 0,
+     "revelation": "Le film est de DreamWorks, pas de Disney. Johnny, Goldman et Cloclo étaient pris ailleurs."
+    },
+    {
+     "id": "C11-05",
+     "niv": 2,
+     "question": "Dans « Fantômas » (1964), quel rôle joue Louis de Funès ?",
+     "reponses": [
+      "Fantômas",
+      "Le commissaire Juve",
+      "Le journaliste Fandor",
+      "Le garçon de café"
+     ],
+     "bonne": 1,
+     "revelation": "Jean Marais joue à la fois Fantômas et Fandor : il se court donc après lui-même."
+    },
+    {
+     "id": "C11-06",
+     "niv": 2,
+     "question": "Dans « La Grande Vadrouille », quel est le métier du personnage de Bourvil ?",
+     "reponses": [
+      "Boulanger",
+      "Facteur",
+      "Chef d'orchestre",
+      "Peintre en bâtiment"
+     ],
+     "bonne": 3,
+     "revelation": "Augustin Bouvet. Le chef d'orchestre irascible, c'est Louis de Funès (Stanislas Lefort). 17,2 millions d'entrées en 1966 : record français jusqu'à Titanic."
+    },
+    {
+     "id": "C11-07",
+     "niv": 2,
+     "question": "Dans « Le Corniaud » (1965), Bourvil convoie sans le savoir une voiture pleine de trafic de Naples à Bordeaux. Laquelle ?",
+     "reponses": [
+      "Une Cadillac",
+      "Un tracteur",
+      "Une Mobylette",
+      "Un corbillard"
+     ],
+     "bonne": 0,
+     "revelation": "Antoine Maréchal (Bourvil) pour le trafiquant Saroyan (Louis de Funès) : premier film où les deux sont à égalité à l'affiche."
+    },
+    {
+     "id": "C11-08",
+     "niv": 2,
+     "question": "Quel film Disney de 1937 est considéré comme le premier long métrage d'animation en cellulos ?",
+     "reponses": [
+      "Pinocchio",
+      "Blanche-Neige et les sept nains",
+      "Bambi",
+      "Dumbo"
+     ],
+     "bonne": 1,
+     "revelation": "Avant sa sortie, on parlait de « la folie de Disney ». Il a ensuite battu des records."
+    },
+    {
+     "id": "C11-09",
+     "niv": 2,
+     "question": "Dans « Les Visiteurs » (1993), quel mot anglais Jacquouille la Fripouille lance-t-il à tout bout de champ ?",
+     "reponses": [
+      "Cheese",
+      "Hello",
+      "Okay",
+      "Bingo"
+     ],
+     "bonne": 2,
+     "revelation": "Passé dans le langage courant, comme « binz ». Le producteur voulait même couper « binz ». 13,8 millions d'entrées."
+    },
+    {
+     "id": "C11-10",
+     "niv": 2,
+     "question": "Quel film a lancé l'univers cinématographique Marvel en 2008 ?",
+     "reponses": [
+      "Thor",
+      "Captain America",
+      "Iron Man",
+      "Avengers"
+     ],
+     "bonne": 2,
+     "revelation": "Robert Downey Jr. en Tony Stark. La « phase 1 » se termine avec Avengers en 2012."
+    },
+    {
+     "id": "C11-11",
+     "niv": 2,
+     "question": "Combien de Pierres d'Infinité Thanos doit-il réunir pour son claquement de doigts ?",
+     "reponses": [
+      "6",
+      "3",
+      "9",
+      "12"
+     ],
+     "bonne": 0,
+     "revelation": "Infinity War (2018) : la moitié de l'univers disparaît. Endgame (2019) remet tout en place."
+    },
+    {
+     "id": "C11-12",
+     "niv": 2,
+     "question": "Dans « Astérix et Obélix : Mission Cléopâtre » (2002), quelle actrice joue Cléopâtre ?",
+     "reponses": [
+      "Josiane Balasko",
+      "Monica Bellucci",
+      "Chantal Lauby",
+      "Une momie"
+     ],
+     "bonne": 1,
+     "revelation": "Alain Chabat réalise et joue César ; Jamel Debbouze est Numérobis ; Depardieu et Clavier sont Obélix et Astérix."
+    },
+    {
+     "id": "C11-13",
+     "niv": 2,
+     "question": "Dans « Retour vers le futur », quelle voiture sert de machine à voyager dans le temps ?",
+     "reponses": [
+      "Une Twingo",
+      "Une Ferrari",
+      "Une DeLorean",
+      "Un Combi Volkswagen"
+     ],
+     "bonne": 2,
+     "revelation": "Il lui faut atteindre 88 miles à l'heure."
+    },
+    {
+     "id": "C11-14",
+     "niv": 2,
+     "question": "Dans la saga « Taxi », quelle voiture conduit Daniel ?",
+     "reponses": [
+      "Renault Mégane",
+      "Citroën Xsara",
+      "Peugeot 205",
+      "Peugeot 406"
+     ],
+     "bonne": 3,
+     "revelation": "Une 406 blanche. Émilien, le policier, est celui qui ne sait pas conduire."
+    },
+    {
+     "id": "C11-15",
+     "niv": 3,
+     "question": "Quel réalisateur a signé « Le Corniaud », « La Grande Vadrouille » et « Rabbi Jacob » ?",
+     "reponses": [
+      "Claude Zidi",
+      "Georges Lautner",
+      "Jean Girault",
+      "Gérard Oury"
+     ],
+     "bonne": 3,
+     "revelation": "Jean Girault, lui, c'est « Le Gendarme de Saint-Tropez » et « La Soupe aux choux »."
+    },
+    {
+     "id": "C11-16",
+     "niv": 3,
+     "question": "Qui joue « Le Capitan » dans le film de cape et d'épée de 1960 ?",
+     "reponses": [
+      "Jean Gabin",
+      "Jean Marais",
+      "Alain Delon",
+      "Jean-Paul Belmondo"
+     ],
+     "bonne": 1,
+     "revelation": "Réalisé par André Hunebelle (le même que Fantômas), avec Bourvil. Sortie le 5 octobre 1960."
+    }
+   ]
+  },
+  {
+   "id": "1.2",
+   "titre": "Question commune au buzzer",
+   "type": "ouverte",
+   "points": 2,
+   "regle": "Un représentant par équipe. Première main sur l'objet = la parole. Mauvaise réponse : seul le représentant adverse répond.",
+   "items": [
+    {
+     "id": "C12-01",
+     "niv": 1,
+     "question": "Comment s'appelle le droïde doré de Star Wars, qui parle six millions de langues et se plaint tout le temps ?",
+     "reponse": "C-3PO",
+     "revelation": "Son copain, la poubelle bleue et blanche qui bipe, c'est R2-D2.",
+     "variantes": [
+      "C3PO"
+     ]
+    },
+    {
+     "id": "C12-02",
+     "niv": 1,
+     "question": "Quel petit maître Jedi vert, âgé de 900 ans, parle en inversant ses phrases ?",
+     "reponse": "Yoda",
+     "revelation": "« Fais-le ou ne le fais pas : il n'y a pas d'essai. »",
+     "variantes": [
+      "Maître Yoda"
+     ]
+    },
+    {
+     "id": "C12-03",
+     "niv": 1,
+     "question": "Dans « Spirit, l'étalon des plaines », quel animal est le héros ?",
+     "reponse": "Un cheval",
+     "revelation": "Il ne dit pas un mot : un narrateur raconte sa vie.",
+     "variantes": [
+      "Un mustang",
+      "un étalon"
+     ]
+    },
+    {
+     "id": "C12-04",
+     "niv": 1,
+     "question": "Comment s'appelle le gendarme de Saint-Tropez joué par Louis de Funès ?",
+     "reponse": "Cruchot",
+     "revelation": "Maréchal des logis-chef Ludovic Cruchot (1964, l'année de Fantômas aussi : de Funès n'a pas chômé).",
+     "variantes": [
+      "Ludovic Cruchot"
+     ]
+    },
+    {
+     "id": "C12-05",
+     "niv": 1,
+     "question": "Quel acteur joue le comte Godefroy de Montmirail dans « Les Visiteurs » ?",
+     "reponse": "Jean Reno",
+     "revelation": "Face à son écuyer Jacquouille la Fripouille (Christian Clavier).",
+     "variantes": [
+      "Reno"
+     ]
+    },
+    {
+     "id": "C12-06",
+     "niv": 1,
+     "question": "Quel acteur britannique joue Harry Potter au cinéma ?",
+     "reponse": "Daniel Radcliffe",
+     "revelation": "8 films de 2001 à 2011, et des hiboux en nombre incalculable.",
+     "variantes": [
+      "Radcliffe"
+     ]
+    },
+    {
+     "id": "C12-07",
+     "niv": 1,
+     "question": "Dans « Shrek », quel animal accompagne Shrek ?",
+     "reponse": "Un âne",
+     "revelation": "Il parle sans arrêt, y compris quand personne ne lui demande rien.",
+     "variantes": [
+      "L'âne"
+     ]
+    },
+    {
+     "id": "C12-08",
+     "niv": 2,
+     "question": "Quel acteur joue Tony Stark, alias Iron Man, dans les films Marvel ?",
+     "reponse": "Robert Downey Jr.",
+     "revelation": "De 2008 (Iron Man) à 2019 (Endgame).",
+     "variantes": [
+      "Downey"
+     ]
+    },
+    {
+     "id": "C12-09",
+     "niv": 2,
+     "question": "Quel film de 1979 envoie la bande du Splendid faire du ski, un an après son premier succès ?",
+     "reponse": "Les Bronzés font du ski",
+     "revelation": "Réalisé par Patrice Leconte, comme « Les Bronzés » (1978).",
+     "variantes": [
+      "Les Bronzés 2"
+     ]
+    },
+    {
+     "id": "C12-10",
+     "niv": 2,
+     "question": "Quel film de Luc Besson (1994) réunit Jean Reno et Natalie Portman ?",
+     "reponse": "Léon",
+     "revelation": "Un tueur à gages et sa petite voisine : on a vu des voisinages plus calmes.",
+     "variantes": [
+      "Léon (The Professional)"
+     ]
+    },
+    {
+     "id": "C12-11",
+     "niv": 2,
+     "question": "Quel film de 2011 réunit Omar Sy et François Cluzet ?",
+     "reponse": "Intouchables",
+     "revelation": "Plus de 19 millions d'entrées en France.",
+     "variantes": [
+      "Les Intouchables"
+     ]
+    },
+    {
+     "id": "C12-12",
+     "niv": 2,
+     "question": "Quel acteur joue Obélix dans « Mission Cléopâtre » ?",
+     "reponse": "Gérard Depardieu",
+     "revelation": "Face à Christian Clavier en Astérix. Obélix est tombé dans la marmite quand il était petit : il n'a donc plus droit à la potion.",
+     "variantes": [
+      "Depardieu"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1.3",
+   "titre": "Duel intergénérationnel",
+   "type": "ouverte",
+   "points": 2,
+   "regle": "4 pouvoirs à usage unique par équipe : l'ancien, le spécialiste, le joker, la transmission. Deux blocs d'époques.",
+   "items": [
+    {
+     "id": "C13-A01",
+     "niv": 1,
+     "epoque": "1975",
+     "bloc": "Années 70-80-90",
+     "question": "Quel film de Spielberg a fait que plus personne n'osait se baigner l'été ?",
+     "reponse": "Les Dents de la mer",
+     "revelation": "Premier grand « blockbuster » de l'été."
+    },
+    {
+     "id": "C13-A10",
+     "niv": 1,
+     "epoque": "1994",
+     "bloc": "Années 70-80-90",
+     "question": "Comment s'appelle le méchant oncle du « Roi Lion » ?",
+     "reponse": "Scar",
+     "revelation": "Il tue son frère Mufasa."
+    },
+    {
+     "id": "C13-A02",
+     "niv": 2,
+     "epoque": "1977",
+     "bloc": "Années 70-80-90",
+     "question": "En quelle année « La Guerre des étoiles » (futur Star Wars) est-elle sortie en France ?",
+     "reponse": "1977",
+     "revelation": "19 octobre 1977 en France (25 mai aux États-Unis). Le titre « Un nouvel espoir » n'arrive qu'en 1997. Source : CNC."
+    },
+    {
+     "id": "C13-A03",
+     "niv": 2,
+     "epoque": "1976",
+     "bloc": "Années 70-80-90",
+     "question": "Avec quel humoriste Louis de Funès joue-t-il dans « L'Aile ou la Cuisse » ?",
+     "reponse": "Coluche",
+     "revelation": "Film de Claude Zidi."
+    },
+    {
+     "id": "C13-A04",
+     "niv": 2,
+     "epoque": "1982",
+     "bloc": "Années 70-80-90",
+     "question": "Qui joue Zézette dans « Le Père Noël est une ordure » ?",
+     "reponse": "Anémone",
+     "revelation": "Film de Jean-Marie Poiré, qui réalisera aussi « Les Visiteurs ». Noël, mais pas pour les enfants."
+    },
+    {
+     "id": "C13-A05",
+     "niv": 2,
+     "epoque": "1985",
+     "bloc": "Années 70-80-90",
+     "question": "En quelle année Marty McFly arrive-t-il dans le passé dans le premier « Retour vers le futur » ?",
+     "reponse": "1955",
+     "revelation": "Il part de 1985 et recule de 30 ans."
+    },
+    {
+     "id": "C13-A06",
+     "niv": 2,
+     "epoque": "1987",
+     "bloc": "Années 70-80-90",
+     "question": "Complétez la réplique de « Dirty Dancing » : « Personne ne met ... dans un coin. »",
+     "reponse": "Bébé",
+     "revelation": "Johnny Castle (Patrick Swayze)."
+    },
+    {
+     "id": "C13-A07",
+     "niv": 2,
+     "epoque": "1988",
+     "bloc": "Années 70-80-90",
+     "question": "Quelle pratique sportive est au cœur du « Grand Bleu » de Luc Besson ?",
+     "reponse": "La plongée en apnée",
+     "revelation": "Avec Jean-Marc Barr et Jean Reno, et des dauphins."
+    },
+    {
+     "id": "C13-A08",
+     "niv": 2,
+     "epoque": "1989",
+     "bloc": "Années 70-80-90",
+     "question": "Quel acteur joue le père d'Indiana Jones dans « La Dernière Croisade » ?",
+     "reponse": "Sean Connery",
+     "revelation": "Il n'a que 12 ans de plus que Harrison Ford, qui joue son fils."
+    },
+    {
+     "id": "C13-A09",
+     "niv": 2,
+     "epoque": "1993",
+     "bloc": "Années 70-80-90",
+     "question": "Dans « Jurassic Park », comment retrouve-t-on l'ADN des dinosaures ?",
+     "reponse": "Dans un moustique conservé dans de l'ambre",
+     "revelation": "Idée du roman de Michael Crichton."
+    },
+    {
+     "id": "C13-A11",
+     "niv": 2,
+     "epoque": "1999",
+     "bloc": "Années 70-80-90",
+     "question": "Dans « Matrix », de quelle couleur est la pilule qui permet à Neo de voir la réalité ?",
+     "reponse": "Rouge",
+     "revelation": "La bleue le ramène dans l'illusion."
+    },
+    {
+     "id": "C13-A12",
+     "niv": 3,
+     "epoque": "1981",
+     "bloc": "Années 70-80-90",
+     "question": "Dans « La Soupe aux choux », comment s'appelle l'extraterrestre joué par Jacques Villeret ?",
+     "reponse": "La Denrée",
+     "revelation": "Il atterrit chez Le Glaude (Louis de Funès), avec Le Bombé (Jean Carmet). Film de Jean Girault. Question « transmission » : très « ancien »."
+    },
+    {
+     "id": "C13-B01",
+     "niv": 1,
+     "epoque": "2001",
+     "bloc": "Années 2000-2010-2020",
+     "question": "Comment s'appelle le porteur de l'Anneau dans « Le Seigneur des anneaux » ?",
+     "reponse": "Frodon",
+     "revelation": "Frodon Sacquet, joué par Elijah Wood."
+    },
+    {
+     "id": "C13-B08",
+     "niv": 1,
+     "epoque": "2013",
+     "bloc": "Années 2000-2010-2020",
+     "question": "Quel est le titre français de la chanson culte de « La Reine des neiges » ?",
+     "reponse": "Libérée, délivrée",
+     "revelation": "En anglais : « Let It Go »."
+    },
+    {
+     "id": "C13-B12",
+     "niv": 1,
+     "epoque": "2021",
+     "bloc": "Années 2000-2010-2020",
+     "question": "Complétez la chanson du film « Encanto » : « On ne parle pas de ... »",
+     "reponse": "Bruno",
+     "revelation": "Dessin animé Disney de 2021."
+    },
+    {
+     "id": "C13-B02",
+     "niv": 2,
+     "epoque": "2001",
+     "bloc": "Années 2000-2010-2020",
+     "question": "Quelle actrice joue « Le Fabuleux Destin d'Amélie Poulain » ?",
+     "reponse": "Audrey Tautou",
+     "revelation": "Film de Jean-Pierre Jeunet."
+    },
+    {
+     "id": "C13-B03",
+     "niv": 2,
+     "epoque": "2003",
+     "bloc": "Années 2000-2010-2020",
+     "question": "Comment s'appelle le bateau de Jack Sparrow dans « Pirates des Caraïbes » ?",
+     "reponse": "La Perle noire",
+     "revelation": "En anglais : Black Pearl."
+    },
+    {
+     "id": "C13-B04",
+     "niv": 2,
+     "epoque": "2002",
+     "bloc": "Années 2000-2010-2020",
+     "question": "Dans « Mission Cléopâtre », quel architecte égyptien doit construire un palais en trois mois ?",
+     "reponse": "Numérobis",
+     "revelation": "Joué par Jamel Debbouze. Alain Chabat, lui, est César et réalisateur."
+    },
+    {
+     "id": "C13-B05",
+     "niv": 2,
+     "epoque": "2008",
+     "bloc": "Années 2000-2010-2020",
+     "question": "Dans « Bienvenue chez les Ch'tis », dans quelle administration travaille Philippe Abrams ?",
+     "reponse": "La Poste",
+     "revelation": "Muté dans le Nord, il a battu le record de « La Grande Vadrouille »."
+    },
+    {
+     "id": "C13-B06",
+     "niv": 2,
+     "epoque": "2009",
+     "bloc": "Années 2000-2010-2020",
+     "question": "Comment s'appelle la planète où se passe « Avatar » ?",
+     "reponse": "Pandora",
+     "revelation": "Film de James Cameron."
+    },
+    {
+     "id": "C13-B07",
+     "niv": 2,
+     "epoque": "2012",
+     "bloc": "Années 2000-2010-2020",
+     "question": "Dans « Avengers », quel dieu malicieux, frère adoptif de Thor, attaque New York ?",
+     "reponse": "Loki",
+     "revelation": "Premier grand rassemblement des héros Marvel, qui clôt la « phase 1 »."
+    },
+    {
+     "id": "C13-B09",
+     "niv": 2,
+     "epoque": "2015",
+     "bloc": "Années 2000-2010-2020",
+     "question": "Combien d'émotions habitent la tête de Riley dans « Vice-Versa » ?",
+     "reponse": "5",
+     "revelation": "Joie, Tristesse, Colère, Peur, Dégoût."
+    },
+    {
+     "id": "C13-B10",
+     "niv": 2,
+     "epoque": "2015",
+     "bloc": "Années 2000-2010-2020",
+     "question": "Comment s'appelle l'héroïne jouée par Daisy Ridley dans « Star Wars : Le Réveil de la Force » ?",
+     "reponse": "Rey",
+     "revelation": "Premier film de la troisième trilogie."
+    },
+    {
+     "id": "C13-B11",
+     "niv": 2,
+     "epoque": "2019",
+     "bloc": "Années 2000-2010-2020",
+     "question": "Quel film Marvel de 2019 voit les Avengers voyager dans le temps pour récupérer les Pierres d'Infinité ?",
+     "reponse": "Avengers : Endgame",
+     "revelation": "Il suit « Infinity War » (2018) et clôt la saga des Pierres."
+    }
+   ]
+  },
+  {
+   "id": "1.4",
+   "titre": "Relais de l'information",
+   "type": "relais",
+   "points": 5,
+   "duree": 90,
+   "regle": "Toute l'équipe en file indienne. Le message se transmet sans aucun son. 90 s au plus.",
+   "items": [
+    {
+     "id": "C14-F1",
+     "niv": 1,
+     "genre": "film ou série",
+     "element": "Star Wars",
+     "indice": "Sabre laser à deux mains, respiration de Dark Vador"
+    },
+    {
+     "id": "C14-F2",
+     "niv": 1,
+     "genre": "film ou série",
+     "element": "Le Roi Lion",
+     "indice": "Mime d'un lion, du lionceau levé en l'air"
+    },
+    {
+     "id": "C14-P1",
+     "niv": 1,
+     "genre": "phrase culte",
+     "element": "« Luke, je suis ton père. » — Star Wars, L'Empire contre-attaque",
+     "revelation": "Réplique de Dark Vador (en version originale, il dit « No, I am your father »)."
+    },
+    {
+     "id": "C14-P2",
+     "niv": 1,
+     "genre": "phrase culte",
+     "element": "« C'est un piège ! » — Star Wars, Le Retour du Jedi",
+     "revelation": "Amiral Ackbar, 1983."
+    },
+    {
+     "id": "C14-F3",
+     "niv": 1,
+     "genre": "film ou série",
+     "element": "Les Dents de la mer",
+     "indice": "Nageoire sur la tête, mime du requin"
+    },
+    {
+     "id": "C14-F4",
+     "niv": 2,
+     "genre": "film ou série",
+     "element": "Les Visiteurs",
+     "indice": "Grimace médiévale, « Okay ! », saut dans le temps"
+    },
+    {
+     "id": "C14-P3",
+     "niv": 2,
+     "genre": "phrase culte",
+     "element": "« Les cons, ça ose tout. C'est même à ça qu'on les reconnaît. » — Les Tontons flingueurs (1963, dialogues de Michel Audiard)",
+     "revelation": "Réplique culte du cinéma français. Source : citations Audiard / L'Internaute."
+    },
+    {
+     "id": "C14-P4",
+     "niv": 2,
+     "genre": "phrase culte",
+     "element": "« Houston, nous avons un problème. » — Apollo 13",
+     "revelation": "Réplique devenue célèbre (version américaine du film : « Houston, we have a problem »)."
+    },
+    {
+     "id": "C14-F5",
+     "niv": 1,
+     "genre": "film ou série",
+     "element": "Titanic",
+     "indice": "« Je suis le roi du monde », bras écartés",
+     "reserve": true
+    },
+    {
+     "id": "C14-F6",
+     "niv": 1,
+     "genre": "film ou série",
+     "element": "Astérix",
+     "indice": "Moustache, tomber dans la marmite, porter un menhir",
+     "reserve": true
+    },
+    {
+     "id": "C14-P5",
+     "niv": 1,
+     "genre": "phrase culte",
+     "element": "« Je suis Iron Man. » — Iron Man (2008)",
+     "revelation": "Dernière phrase du film, reprise dans Endgame.",
+     "reserve": true
+    },
+    {
+     "id": "C14-P6",
+     "niv": 1,
+     "genre": "phrase culte",
+     "element": "« Hasta la vista, baby. » — Terminator 2",
+     "revelation": "Le Terminator (Arnold Schwarzenegger).",
+     "reserve": true
+    }
+   ]
+  }
+ ]
+}

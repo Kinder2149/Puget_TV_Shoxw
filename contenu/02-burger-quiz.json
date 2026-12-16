@@ -1,0 +1,671 @@
+{
+ "id": "burger",
+ "titre": "BURGER QUIZ",
+ "duree_min": 12,
+ "sequences": [
+  {
+   "id": "2.1",
+   "titre": "Maximum de références en 30 s",
+   "type": "liste30",
+   "points": 1,
+   "duree": 30,
+   "regle": "30 s pour citer un maximum de réponses sur le sujet, à tour de rôle, sans répéter. Hésitation de plus de 3 s : la parole passe.",
+   "items": [
+    {
+     "id": "B21-01",
+     "niv": 1,
+     "sujet": "Des choses qu'on trouve dans un sapin de Noël (et qui ne devraient pas y être)",
+     "exemples": [
+      "boules",
+      "guirlande",
+      "étoile",
+      "cadeaux",
+      "bougies",
+      "angelots",
+      "un chat",
+      "une chaussette",
+      "le fil de la rallonge",
+      "la dernière aiguille"
+     ]
+    },
+    {
+     "id": "B21-02",
+     "niv": 1,
+     "sujet": "Des chiens célèbres (cinéma, BD, dessins animés)",
+     "exemples": [
+      "Milou",
+      "Idéfix",
+      "Pluto",
+      "Dingo",
+      "Lassie",
+      "Beethoven",
+      "Scooby-Doo",
+      "Snoopy",
+      "Rox et Rouky",
+      "Belle (Belle et Sébastien)"
+     ]
+    },
+    {
+     "id": "B21-04",
+     "niv": 1,
+     "sujet": "Des animaux qui parlent (films, BD, dessins animés)",
+     "exemples": [
+      "l'âne de Shrek",
+      "Bourriquet",
+      "Tigrou",
+      "Porcinet",
+      "Simba",
+      "Timon",
+      "Mickey",
+      "Donald",
+      "Bugs Bunny",
+      "Garfield"
+     ]
+    },
+    {
+     "id": "B21-05",
+     "niv": 1,
+     "sujet": "Des super-héros (même les moins connus)",
+     "exemples": [
+      "Iron Man",
+      "Thor",
+      "Hulk",
+      "Spider-Man",
+      "Black Panther",
+      "Captain America",
+      "Ant-Man",
+      "Groot",
+      "Batman",
+      "Superman"
+     ]
+    },
+    {
+     "id": "B21-06",
+     "niv": 1,
+     "sujet": "Des choses qu'on perd tout le temps",
+     "exemples": [
+      "clés",
+      "lunettes",
+      "téléphone",
+      "télécommande",
+      "chaussette gauche",
+      "patience",
+      "mot de passe",
+      "le fil de la conversation"
+     ]
+    },
+    {
+     "id": "B21-03",
+     "niv": 2,
+     "sujet": "Des personnages qui portent une moustache",
+     "exemples": [
+      "Astérix",
+      "Dupond et Dupont",
+      "Mario et Luigi",
+      "Hercule Poirot",
+      "Charlot",
+      "Freddie Mercury",
+      "Dalí",
+      "Zorro",
+      "Jack Sparrow"
+     ]
+    },
+    {
+     "id": "B21-07",
+     "niv": 2,
+     "sujet": "Des films avec Louis de Funès",
+     "exemples": [
+      "Le Gendarme de Saint-Tropez",
+      "Fantômas",
+      "Le Corniaud",
+      "La Grande Vadrouille",
+      "La Soupe aux choux",
+      "L'Aile ou la Cuisse",
+      "Rabbi Jacob",
+      "Oscar",
+      "Hibernatus",
+      "La Folie des grandeurs"
+     ]
+    },
+    {
+     "id": "B21-08",
+     "niv": 2,
+     "sujet": "Des personnages qui portent un chapeau",
+     "exemples": [
+      "Indiana Jones",
+      "Sherlock Holmes",
+      "Jack Sparrow",
+      "le Père Noël",
+      "Zorro",
+      "Dupond et Dupont",
+      "Mario",
+      "Charlot",
+      "Gandalf"
+     ]
+    },
+    {
+     "id": "B21-R1",
+     "niv": 1,
+     "reserve": true,
+     "sujet": "Des choses qu'on emporte sur une île déserte",
+     "exemples": [
+      "couteau",
+      "briquet",
+      "un ami",
+      "Wilson le ballon",
+      "de la crème solaire",
+      "une barque",
+      "un livre"
+     ]
+    },
+    {
+     "id": "B21-R2",
+     "niv": 1,
+     "reserve": true,
+     "sujet": "Des cadeaux de Noël qu'on fait semblant d'adorer",
+     "exemples": [
+      "pull moche",
+      "chaussettes",
+      "bonnet",
+      "deuxième pyjama",
+      "livre de cuisine",
+      "bougie",
+      "mug « meilleur papi »"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2.2",
+   "titre": "Duel des questions pièges",
+   "type": "pieges",
+   "points": 2,
+   "regle": "Trois propositions trompeuses : parfois toutes bonnes, parfois aucune. Le présentateur peut contester.",
+   "items": [
+    {
+     "id": "B22-02",
+     "niv": 1,
+     "question": "Lequel de ces animaux est un insecte ?",
+     "propositions": [
+      "Araignée",
+      "Scorpion",
+      "Fourmi"
+     ],
+     "contestation": "« Une bestiole qui rampe, c'est un insecte. »",
+     "reponse": "Fourmi",
+     "revelation": "L'araignée et le scorpion sont des arachnides (8 pattes). Une fourmi en a 6, et ne tombe pas dans les marmites."
+    },
+    {
+     "id": "B22-07",
+     "niv": 1,
+     "question": "Qui est tombé dans la marmite de potion magique quand il était petit ?",
+     "propositions": [
+      "Astérix",
+      "Obélix",
+      "Idéfix"
+     ],
+     "contestation": "« Astérix, c'est le héros, c'est donc lui ! »",
+     "reponse": "Obélix",
+     "revelation": "C'est pour ça qu'il n'a plus droit à la potion : il a déjà la dose pour toute sa vie."
+    },
+    {
+     "id": "B22-09",
+     "niv": 1,
+     "question": "Quel animal est Dingo, l'ami de Mickey ?",
+     "propositions": [
+      "Une vache",
+      "Un chien",
+      "Un âne"
+     ],
+     "contestation": "« Il parle, il s'habille : c'est une personne. »",
+     "reponse": "Un chien",
+     "revelation": "Il parle et porte un gilet, alors que Pluto, un autre chien, aboie : mystère Disney."
+    },
+    {
+     "id": "B22-10",
+     "niv": 1,
+     "question": "Quel animal est Bourriquet, l'ami de Winnie l'ourson ?",
+     "propositions": [
+      "Un cheval",
+      "Un âne",
+      "Un mulet"
+     ],
+     "contestation": "« Une queue pareille, c'est un cheval. »",
+     "reponse": "Un âne",
+     "revelation": "Un petit âne triste du Bois des Rêves Bleus ; sa queue tient avec une ficelle."
+    },
+    {
+     "id": "B22-12",
+     "niv": 1,
+     "question": "Quel animal est Franklin, héros d'albums puis de dessin animé ?",
+     "propositions": [
+      "Un escargot",
+      "Une tortue",
+      "Un crabe"
+     ],
+     "contestation": "« Il se cache dans sa coquille : c'est un escargot. »",
+     "reponse": "Une tortue",
+     "revelation": "Créé au Canada (Paulette Bourgeois et Brenda Clark, premier album en 1986)."
+    },
+    {
+     "id": "B22-13",
+     "niv": 1,
+     "question": "Un kilo de plumes ou un kilo de plomb : lequel pèse le plus ?",
+     "propositions": [
+      "Les plumes",
+      "Le plomb",
+      "Aucun (égalité)"
+     ],
+     "contestation": "« Le plomb est plus dense, donc plus lourd. »",
+     "reponse": "Aucun, un kilo c'est un kilo",
+     "revelation": "Piège classique."
+    },
+    {
+     "id": "B22-14",
+     "niv": 1,
+     "question": "Quel mois compte 28 jours ?",
+     "propositions": [
+      "Février seulement",
+      "Aucun",
+      "Tous"
+     ],
+     "contestation": "« Un seul mois est court, enfin ! »",
+     "reponse": "Tous",
+     "revelation": "Tous les mois ont au moins 28 jours."
+    },
+    {
+     "id": "B22-16",
+     "niv": 1,
+     "question": "Quel est le vrai nom d'Iron Man ?",
+     "propositions": [
+      "Bruce Banner",
+      "Tony Stark",
+      "Steve Rogers"
+     ],
+     "contestation": "« Banner, c'est l'ingénieur, non ? »",
+     "reponse": "Tony Stark",
+     "revelation": "Banner, c'est Hulk ; Rogers, c'est Captain America."
+    },
+    {
+     "id": "B22-20",
+     "niv": 1,
+     "question": "Lequel de ces films est avec Louis de Funès ?",
+     "propositions": [
+      "Le Gendarme de Saint-Tropez",
+      "Fantômas",
+      "La Soupe aux choux"
+     ],
+     "contestation": "« Un seul par carrière, c'est déjà beaucoup : il s'énerve trop. »",
+     "reponse": "Tous",
+     "bonne": "plusieurs"
+    },
+    {
+     "id": "B22-22",
+     "niv": 1,
+     "question": "Lequel de ces oiseaux sait voler ?",
+     "propositions": [
+      "L'autruche",
+      "Le manchot",
+      "Le kiwi"
+     ],
+     "reponse": "Aucun",
+     "revelation": "Tous trois ne volent pas.",
+     "bonne": "aucune"
+    },
+    {
+     "id": "B22-23",
+     "niv": 1,
+     "question": "Qui est le père de Luke Skywalker ?",
+     "propositions": [
+      "Obi-Wan Kenobi",
+      "Yoda",
+      "Han Solo"
+     ],
+     "reponse": "Aucun : Dark Vador",
+     "revelation": "L'Empire contre-attaque, 1980. Obi-Wan avait « un peu » menti.",
+     "bonne": "aucune"
+    },
+    {
+     "id": "B22-24",
+     "niv": 1,
+     "question": "De quelle couleur est Hulk ?",
+     "propositions": [
+      "Rouge",
+      "Bleu",
+      "Orange"
+     ],
+     "reponse": "Aucune : verte",
+     "revelation": "Orange, c'est La Chose des Quatre Fantastiques.",
+     "bonne": "aucune"
+    },
+    {
+     "id": "B22-01",
+     "niv": 2,
+     "question": "Quel est le plus grand désert du monde ?",
+     "propositions": [
+      "Sahara",
+      "Gobi",
+      "Antarctique"
+     ],
+     "contestation": "« Le Sahara, quand même : il y a des chameaux ! »",
+     "reponse": "Antarctique",
+     "revelation": "Un désert se mesure aux précipitations, pas au sable. Le pingouin n'a pas de chameau."
+    },
+    {
+     "id": "B22-03",
+     "niv": 2,
+     "question": "De quelle couleur est la « boîte noire » d'un avion ?",
+     "propositions": [
+      "Noire",
+      "Rouge",
+      "Orange"
+     ],
+     "contestation": "« Elle s'appelle noire, hein ! »",
+     "reponse": "Orange",
+     "revelation": "Pour être retrouvée plus facilement."
+    },
+    {
+     "id": "B22-04",
+     "niv": 2,
+     "question": "Quelle planète est la plus chaude du système solaire ?",
+     "propositions": [
+      "Mercure",
+      "Vénus",
+      "Mars"
+     ],
+     "contestation": "« Plus près du Soleil, plus chaud : même Obélix comprend. »",
+     "reponse": "Vénus",
+     "revelation": "Son atmosphère épaisse retient la chaleur ; Mercure est plus proche du Soleil mais moins chaude."
+    },
+    {
+     "id": "B22-05",
+     "niv": 2,
+     "question": "Qui est Dark Vador avant de passer du côté obscur ?",
+     "propositions": [
+      "Luke Skywalker",
+      "Obi-Wan Kenobi",
+      "Anakin Skywalker"
+     ],
+     "contestation": "« Un Skywalker, c'est un Skywalker : Luke, forcément. »",
+     "reponse": "Anakin Skywalker",
+     "revelation": "Et il est le père de Luke (L'Empire contre-attaque, 1980)."
+    },
+    {
+     "id": "B22-06",
+     "niv": 2,
+     "question": "Quel est le métier de Tintin ?",
+     "propositions": [
+      "Détective",
+      "Reporter",
+      "Capitaine"
+     ],
+     "contestation": "« Il résout des enquêtes tout le temps : c'est un détective ! »",
+     "reponse": "Reporter",
+     "revelation": "Il travaille au Petit Vingtième… mais on le voit presque toujours enquêter, rarement écrire. Le capitaine, c'est Haddock."
+    },
+    {
+     "id": "B22-08",
+     "niv": 2,
+     "question": "Dans « La Grande Vadrouille », qui joue le peintre en bâtiment ?",
+     "propositions": [
+      "Louis de Funès",
+      "Bourvil",
+      "Terry-Thomas"
+     ],
+     "contestation": "« Un type qui s'énerve avec un pinceau, c'est de Funès, voyons ! »",
+     "reponse": "Bourvil",
+     "revelation": "De Funès joue le chef d'orchestre ; Terry-Thomas est l'aviateur britannique."
+    },
+    {
+     "id": "B22-11",
+     "niv": 2,
+     "question": "Quelle société de cinéma a produit « Spirit, l'étalon des plaines » (2002) ?",
+     "propositions": [
+      "Disney",
+      "DreamWorks",
+      "Pixar"
+     ],
+     "contestation": "« Un cheval animé, c'est Disney, voyons ! »",
+     "reponse": "DreamWorks",
+     "revelation": "Tout le monde croit à un Disney : c'est un western animé des créateurs de Shrek."
+    },
+    {
+     "id": "B22-15",
+     "niv": 2,
+     "question": "Qui a créé Tintin ?",
+     "propositions": [
+      "Goscinny",
+      "Hergé",
+      "Uderzo"
+     ],
+     "contestation": "« Goscinny a tout créé, c'est connu. »",
+     "reponse": "Hergé",
+     "revelation": "De son vrai nom Georges Remi : « Hergé », c'est ses initiales à l'envers (R.G.). Première aventure en 1929."
+    },
+    {
+     "id": "B22-17",
+     "niv": 2,
+     "question": "Laquelle de ces œuvres est de Léonard de Vinci ?",
+     "propositions": [
+      "La Joconde",
+      "La Cène",
+      "L'Homme de Vitruve"
+     ],
+     "contestation": "« Une seule, tout de même, non ? »",
+     "reponse": "Toutes",
+     "bonne": "plusieurs"
+    },
+    {
+     "id": "B22-19",
+     "niv": 2,
+     "question": "Lequel de ces animaux est un mammifère ?",
+     "propositions": [
+      "La chauve-souris",
+      "Le dauphin",
+      "L'ornithorynque"
+     ],
+     "contestation": "« Une chauve-souris, ça vole : c'est un oiseau. »",
+     "reponse": "Tous",
+     "bonne": "plusieurs"
+    },
+    {
+     "id": "B22-18",
+     "niv": 3,
+     "question": "Lequel de ces fromages vient de Bourgogne ?",
+     "propositions": [
+      "Époisses",
+      "Soumaintrain",
+      "Cîteaux"
+     ],
+     "contestation": "« Soumaintrain, ça ne sonne pas bourguignon. »",
+     "reponse": "Tous",
+     "bonne": "plusieurs",
+     "revelation": "Soumaintrain : IGP, nom d'un village de l'Yonne ; Cîteaux : fromage de l'abbaye du même nom"
+    },
+    {
+     "id": "B22-21",
+     "niv": 3,
+     "question": "Quel est le prénom du professeur Tournesol ?",
+     "propositions": [
+      "Archibald",
+      "Cuthbert",
+      "Hippolyte"
+     ],
+     "reponse": "Aucune : Tryphon",
+     "revelation": "Cuthbert, c'est son prénom dans la version anglaise.",
+     "bonne": "aucune"
+    }
+   ]
+  },
+  {
+   "id": "2.3",
+   "titre": "Ouvrez bien les yeux !",
+   "type": "images",
+   "points": 1,
+   "duree": 10,
+   "regle": "Une image très chargée s'affiche 10 s, puis disparaît. 3 questions de détail ; un seul joueur répond.",
+   "items": [
+    {
+     "id": "B23-01",
+     "niv": 1,
+     "image": "images/2.3-marche-de-noel.png",
+     "brief": "Marché de Noël bondé : 6 chalets, un manège, un père Noël, un chien en laisse rouge",
+     "questions": [
+      {
+       "question": "Combien de chalets ?",
+       "reponse": "6"
+      },
+      {
+       "question": "De quelle couleur est la laisse du chien ?",
+       "reponse": "rouge"
+      },
+      {
+       "question": "Y a-t-il un manège ?",
+       "reponse": "oui"
+      }
+     ]
+    },
+    {
+     "id": "B23-02",
+     "niv": 1,
+     "image": "images/2.3-salon-de-noel.png",
+     "brief": "Salon de Noël chaotique : sapin, 3 chaussettes accrochées, un chat sur le canapé, un cadeau jaune",
+     "questions": [
+      {
+       "question": "Combien de chaussettes ?",
+       "reponse": "3"
+      },
+      {
+       "question": "Où est le chat ?",
+       "reponse": "sur le canapé"
+      },
+      {
+       "question": "De quelle couleur est le cadeau ?",
+       "reponse": "jaune"
+      }
+     ]
+    },
+    {
+     "id": "B23-03",
+     "niv": 1,
+     "image": "images/2.3-banquet-gaulois.png",
+     "brief": "Banquet de village gaulois (pastiche) : 5 sangliers rôtis, un barde bâillonné attaché à un arbre, un menhir sur le dos d'un gros bonhomme à tresses rousses",
+     "questions": [
+      {
+       "question": "Combien de sangliers ?",
+       "reponse": "5"
+      },
+      {
+       "question": "Que fait le barde ?",
+       "reponse": "il est attaché à un arbre"
+      },
+      {
+       "question": "Que porte le gros bonhomme ?",
+       "reponse": "un menhir"
+      }
+     ]
+    },
+    {
+     "id": "B23-04",
+     "niv": 2,
+     "image": "images/2.3-cantina-espace.png",
+     "brief": "Cantina de l'espace (pastiche Star Wars) : 4 aliens, un droïde doré, un sabre laser vert posé sur le comptoir",
+     "questions": [
+      {
+       "question": "Combien d'aliens ?",
+       "reponse": "4"
+      },
+      {
+       "question": "De quelle couleur est le droïde ?",
+       "reponse": "doré"
+      },
+      {
+       "question": "De quelle couleur est le sabre laser ?",
+       "reponse": "vert"
+      }
+     ]
+    },
+    {
+     "id": "B23-05",
+     "niv": 2,
+     "image": "images/2.3-qg-super-heros.png",
+     "brief": "Quartier général de super-héros (pastiche Marvel) : 6 capes accrochées, un bouclier rond, un marteau posé sur la table, un casque rouge et or",
+     "questions": [
+      {
+       "question": "Combien de capes ?",
+       "reponse": "6"
+      },
+      {
+       "question": "Quelle forme a le bouclier ?",
+       "reponse": "rond"
+      },
+      {
+       "question": "Que pose-t-on sur la table ?",
+       "reponse": "un marteau"
+      }
+     ]
+    },
+    {
+     "id": "B23-06",
+     "niv": 2,
+     "image": "images/2.3-port-saint-tropez.png",
+     "brief": "Port de Saint-Tropez (pastiche gendarme) : 3 gendarmes en képi, 5 parasols, un voilier, un chien qui vole une saucisse",
+     "questions": [
+      {
+       "question": "Combien de gendarmes ?",
+       "reponse": "3"
+      },
+      {
+       "question": "Combien de parasols ?",
+       "reponse": "5"
+      },
+      {
+       "question": "Qui vole une saucisse ?",
+       "reponse": "le chien"
+      }
+     ]
+    },
+    {
+     "id": "B23-07",
+     "niv": 2,
+     "image": "images/2.3-foret-reves-bleus.png",
+     "brief": "Forêt des rêves bleus (pastiche Winnie) : un pot de miel, un âne triste, un tigre qui bondit, 3 ballons",
+     "questions": [
+      {
+       "question": "Que contient le pot ?",
+       "reponse": "du miel"
+      },
+      {
+       "question": "Quel animal est triste ?",
+       "reponse": "l'âne"
+      },
+      {
+       "question": "Combien de ballons ?",
+       "reponse": "3"
+      }
+     ]
+    },
+    {
+     "id": "B23-08",
+     "niv": 3,
+     "image": "images/2.3-rue-de-dijon.png",
+     "brief": "Rue de Dijon (pastiche) : un pot de moutarde géant, 5 passants, un tramway, une chouette sculptée",
+     "questions": [
+      {
+       "question": "Qu'y a-t-il de géant ?",
+       "reponse": "un pot de moutarde"
+      },
+      {
+       "question": "Combien de passants ?",
+       "reponse": "5"
+      },
+      {
+       "question": "Quel animal sculpté ?",
+       "reponse": "la chouette"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
