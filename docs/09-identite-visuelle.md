@@ -48,6 +48,14 @@ Modèle fin `gemini-3.1-flash-image` 2K ; prompts dans `assets/visuels/essais/` 
 | `assets/visuels/04-motif-musique.png` | Motif Musique (note et disque) | ✅ validé le 2026-12-16 |
 | `assets/visuels/04-motif-finale.png` | Motif Grande Finale (étoile et billets) | ✅ validé le 2026-12-16 |
 | `assets/finale/gains.png` | Image des gains de la finale | ✅ validé le 2026-12-16 |
+| `assets/images/2.3-marche-de-noel.png` | « Ouvrez bien les yeux » : marché de Noël | 🟡 proposé, à valider par Kinder |
+| `assets/images/2.3-salon-de-noel.png` | « Ouvrez bien les yeux » : salon de Noël | 🟡 proposé, à valider par Kinder |
+| `assets/images/2.3-banquet-gaulois.png` | « Ouvrez bien les yeux » : banquet gaulois | 🟡 proposé, à valider par Kinder |
+| `assets/images/2.3-cantina-espace.png` | « Ouvrez bien les yeux » : cantina de l'espace | 🟡 proposé, à valider par Kinder |
+| `assets/images/2.3-qg-super-heros.png` | « Ouvrez bien les yeux » : QG des super-héros | 🟡 proposé, à valider par Kinder |
+| `assets/images/2.3-port-saint-tropez.png` | « Ouvrez bien les yeux » : port de Saint-Tropez | 🟡 proposé, à valider par Kinder |
+| `assets/images/2.3-foret-reves-bleus.png` | « Ouvrez bien les yeux » : forêt des rêves bleus | 🟡 proposé, à valider par Kinder |
+| `assets/images/2.3-rue-de-dijon.png` | « Ouvrez bien les yeux » : rue de Dijon | 🟡 proposé, à valider par Kinder |
 
 ## Kit joueur (piste acceptée, contenu non figé)
 1. Présentation officielle · 2. Carte de joueur · 3. Fiche humoristique · 4. Identité de classement · 5. Badge personnel.

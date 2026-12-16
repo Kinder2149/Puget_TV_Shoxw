@@ -15,7 +15,7 @@
 STATUT DU PROJET : Actif
 MISSION : Application de régie et contenu — En attente de ton test
 MISSION : Visuels de l'émission (Hermès Image) — Plan prêt
-ÉTAPE : 4/6 — 8 images chargées (2.3) — S — étape 3 close (7 images ✅) ; en cours
+ÉTAPE : 4/6 — 8 images chargées (2.3) — S — images faites, en attente de validation de Kinder
 CAPTURE : sur le PC branché à la TV en HDMI, lancer app\lancer_regie.bat, ouvrir la télécommande sur le téléphone, dérouler la vraie émission — regarder : écrans, scores, chronos, sons, finale, classement final, reprise après rechargement de la TV (émission d'exemple : app\lancer_exemple.bat)
 PHASE : Plan prêt (visuels) · Clôture (régie)
 REPRISE
@@ -28,8 +28,7 @@ REPRISE
    5. Contrôler les ⚠ restants (D90) ; relire les textes d'animation ; deux éléments « égal » de Plus ou moins (K41P-19, K41P-20) non convertis car le validateur n'accepte que plus/moins
    6. Finitions mineures de la vérification : « Victoire de l'équipe rouge », point de connexion turquoise (pas vert), barre des scores absente des écrans de lancement, de présentation de la finale et de 4.2
    7. Répétition générale le 23/12 sur la vraie TV (chrono des textes lus, ouverture de 5 min)
-  Étape 4 en pause (plafond clé 1-2 $/jour atteint le 2026-12-16, retour le 17/12 00h00 UTC). Copiées en assets/images/2.3-<nom>.png : marche-de-noel, salon-de-noel, cantina-espace, qg-super-heros (essai 1). En attente : rue-de-dijon-1 (compter les passants). À refaire : banquet-gaulois (essai 2 : 4 sangliers, texte parasite « Ouvrez bien les yeux » dans l'image, casques ailés ; prompt-banquet-gaulois-2.txt), foret-reves-bleus (prompt -2 prêt, non généré), port-saint-tropez (prompt -2 prêt, non généré). Récap dans docs/propositions-questions-2.3.md.
-  Prochaine action (le 17/12) : générer foret-reves-bleus-2, port-saint-tropez-2, banquet-gaulois-3 (ajouter « aucun texte » en tête du prompt) via `python outils-visuels/generer_visuel.py assets/visuels/essais/images/prompt-<nom>-N.txt <sortie>.png`, max 3 essais par image ; copier en assets/images/2.3-<nom>.png ; compléter docs/propositions-questions-2.3.md ; marquer 🟡 dans docs/09-identite-visuelle.md ; puis un seul rapport à Kinder (sans passer à l'étape 5).
+  Étape 4 : les 8 images 2.3 sont faites (assets/images/2.3-<nom>.png, 🟡 proposées) ; ajustements de questions proposés dans docs/propositions-questions-2.3.md (rien changé dans contenu/*.json). Prochaine action : rapport à Kinder, sa validation des 8 images et des questions, puis étape 5 (19 références) seulement après son feu vert.
   Branche : main — Kinder2149/Puget_TV_Shoxw
   Date : 2026-12-16
 SERVICES : section 2
