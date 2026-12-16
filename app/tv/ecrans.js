@@ -75,3 +75,49 @@ RENDUS.images = (e, ph, vue) => {
     <div class="question-grande" data-testid="question">${esc(q.question)}</div>
     ${reponse ? `<div class="reponse" data-testid="reponse">${esc(q.reponse)}</div>` : ''}`;
 };
+
+// ---------------------------------------------------------------- écrans Culture (étape 6)
+const nombreFr = (n) => n == null ? '—' : Number(n).toLocaleString('fr-FR');
+
+RENDUS.estimation = (e, ph, vue) => {
+  const d = e.data, v = (vue.etat.estimations && vue.etat.estimations[e.id]) || {};
+  const ecart = (eq) => Math.abs(v[eq] - d.reponse);
+  const pret = v.rouge != null && v.turquoise != null;
+  const mini = pret ? Math.min(ecart('rouge'), ecart('turquoise')) : null;
+  const carte = (eq) => {
+    const gagne = ph === 1 && pret && ecart(eq) === mini;
+    return `<div class="estim ${eq} ${gagne ? 'gagnant' : ''} ${ph === 1 && pret && !gagne ? 'perdant' : ''}" data-testid="estim-${eq}">
+      <div class="nom">${esc(vue.equipes[eq])}</div>
+      <div class="val">${ph === 1 || v[eq] == null ? (v[eq] == null ? '…' : nombreFr(v[eq])) : '✔'}</div>
+      ${ph === 1 && pret ? `<div class="ecart">${ecart(eq) === 0 ? 'EXACT !' : 'à ' + nombreFr(ecart(eq)) + ' ' + esc(d.unite || '')}</div>` : '<div class="ecart"></div>'}</div>`;
+  };
+  return `<div class="surtitre">Estimation</div>
+    <div class="question-grande" data-testid="question">${esc(d.question)}</div>
+    <div class="estims">${carte('rouge')}${carte('turquoise')}</div>
+    ${ph === 1 ? `<div class="reponse" data-testid="reponse">${nombreFr(d.reponse)} ${esc(d.unite || '')}</div>` : ''}`;
+};
+
+RENDUS.plusmoins = (e, ph, vue) => {
+  const d = e.data;
+  return `<div class="surtitre">Plus ou moins</div>
+    <div class="question-grande" data-testid="question">${esc(d.question)}</div>
+    <div class="chiffre-annonce" data-testid="chiffre">${nombreFr(d.chiffre)} ${esc(d.unite || '')}</div>
+    ${ph === 1 ? `<div class="verdict ${d.reponse}" data-testid="verdict">${d.reponse === 'plus' ? '▲ PLUS' : '▼ MOINS'}</div>
+      <div class="reponse petite">${nombreFr(d.valeur)} ${esc(d.unite || '')}</div>`
+      : '<div class="surtitre" style="margin-top:50px">Plus ou moins ?</div>'}`;
+};
+
+const ORDRE_MELANGE = [2, 4, 1, 3, 0];   // ordre d'affichage avant correction (jamais l'ordre juste)
+
+RENDUS.timeline = (e, ph, vue) => {
+  const d = e.data;
+  if (ph === 0) {
+    return `<div class="surtitre">Timeline — ${esc(d.titre)}</div><h1 class="titre-grand">Remettez dans l'ordre chronologique</h1>
+      <div class="cartes-tl">${ORDRE_MELANGE.map((i) => `<div class="carte-tl" data-testid="carte-melangee">${esc(d.cartes[i].texte)}</div>`).join('')}</div>
+      ${chronoHTML(e, 'principal', vue, 'petit')}`;
+  }
+  return `<div class="surtitre">Timeline — correction</div>
+    <div class="cartes-tl ordre" data-testid="timeline">${d.cartes.map((c, i) => i < ph
+      ? `<div class="carte-tl revelee" data-testid="carte-revelee"><div class="annee">${esc(c.annee)}</div>${esc(c.texte)}</div>`
+      : `<div class="carte-tl cachee" data-testid="carte-cachee">?</div>`).join('')}</div>`;
+};

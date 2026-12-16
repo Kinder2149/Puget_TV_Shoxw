@@ -1,6 +1,6 @@
 """Conducteur : la liste ordonnée des écrans de l'émission, construite depuis le contenu."""
 
-DUREES = {"liste30": 30, "relais": 90, "mime": 60, "quiz_musical": 60, "compteur": 60, "images": 10, "blindtest": 30}
+DUREES = {"liste30": 30, "relais": 90, "mime": 60, "quiz_musical": 60, "compteur": 60, "images": 10, "blindtest": 30, "timeline": 60}
 
 
 def conducteur_de_base():

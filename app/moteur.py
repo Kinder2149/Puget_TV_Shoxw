@@ -148,6 +148,33 @@ def _donner_main(q, chr_, equipe, now):
             _arreter(c, now)
 
 
+# ---------------------------------------------------------------- estimation (4.1)
+
+def gagnants_estimation(reponse, valeurs):
+    """Équipes les plus proches de la réponse ; `exact` si une valeur tombe juste."""
+    if any(valeurs.get(eq) is None for eq in EQUIPES):
+        raise ValueError("les réponses des deux équipes doivent être saisies")
+    ecart = {eq: abs(valeurs[eq] - reponse) for eq in EQUIPES}
+    mini = min(ecart.values())
+    return [eq for eq in EQUIPES if ecart[eq] == mini], mini == 0
+
+
+def _action_estimation(etat, action, conducteur, t):
+    e = _etape(conducteur, etat)
+    if e["kind"] != "estimation":
+        raise ValueError("pas une question d'estimation")
+    vals = etat.setdefault("estimations", {}).setdefault(e["id"], {eq: None for eq in EQUIPES})
+    if t == "estimation_saisir":
+        if action["equipe"] not in EQUIPES:
+            raise ValueError("équipe inconnue")
+        v = action.get("valeur")
+        vals[action["equipe"]] = None if v in (None, "") else float(v)
+    else:   # estimation_attribuer : 2 points à la plus proche, 4 si exacte (barème D85)
+        gagnants, exact = gagnants_estimation(e["data"]["reponse"], vals)
+        for eq in gagnants:
+            _ajouter_points(etat, conducteur, {"equipe": eq, "delta": 4 if exact else 2}, "points")
+
+
 CHRONO_ACTIONS = ("chrono_regler", "chrono_demarrer", "chrono_arreter", "chrono_raz", "compteur",
                   "q43_main", "q43_valider", "q43_passer", "q43_pause")
 
@@ -180,6 +207,8 @@ def appliquer(etat, action, conducteur, maintenant_ms=0):
         suivant(etat, conducteur)
     elif t == "precedent":
         precedent(etat, conducteur)
+    elif t in ("estimation_saisir", "estimation_attribuer"):
+        _action_estimation(etat, action, conducteur, t)
     elif t in CHRONO_ACTIONS:
         _action_chrono(etat, action, conducteur, t, maintenant_ms)
     elif t == "points":

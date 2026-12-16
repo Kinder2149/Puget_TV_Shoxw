@@ -86,6 +86,25 @@ PANNEAUX.images = (e, ph, vue) => {
   return bloc('Ouvrez bien les yeux — ' + (d.equipe || ''), `<div class="liste" data-testid="images-mj">${txt}</div>`);
 };
 
+// --- écrans Culture (étape 6)
+PANNEAUX.estimation = (e, ph, vue) => {
+  const v = (vue.etat.estimations && vue.etat.estimations[e.id]) || {};
+  const champ = (eq) => `<label class="saisie ${eq}">${esc(vue.equipes[eq])}
+    <input type="number" inputmode="decimal" step="any" data-testid="saisie-${eq}" value="${v[eq] ?? ''}"
+      onchange="Regie.agir({type:'estimation_saisir',equipe:'${eq}',valeur:this.value})"></label>`;
+  return bloc('Estimation', `<div class="liste">${esc(e.data.question)}</div>
+    <div class="liste fort" data-testid="reponse-mj">→ ${esc(e.data.reponse)} ${esc(e.data.unite || '')}</div>
+    <div class="rangee">${champ('rouge')}${champ('turquoise')}</div>
+    <div class="liste">${ph === 0 ? 'Saisir les deux réponses, puis Suivant ▶ pour révéler' : 'Révélé à la TV'}</div>
+    <button class="fort big" ${act({ type: 'estimation_attribuer' })} data-testid="estim-attribuer">🏆 Donner les points (2, ou 4 si exact)</button>`);
+};
+PANNEAUX.plusmoins = (e, ph) => bloc('Plus ou moins',
+  `<div class="liste">${esc(e.data.question)}</div><div class="liste fort" data-testid="reponse-mj">→ ${e.data.reponse.toUpperCase()} (${esc(e.data.valeur)} ${esc(e.data.unite || '')})</div><div class="liste">${indice(ph, e)}</div>`);
+PANNEAUX.timeline = (e, ph, vue) => bloc('Timeline — ' + esc(e.data.titre),
+  `<div class="liste">${e.data.cartes.map((c, i) => `${i + 1}. ${esc(c.texte)} (${esc(c.annee)})`).join('<br>')}</div>
+   <div class="liste">${ph === 0 ? 'Les équipes ont 60 s. Suivant ▶ révèle les cartes une à une.' : `${ph}/5 cartes révélées`}</div>`) +
+  (ph === 0 ? panneauChrono(e, vue, false) : '');
+
 function panneauScores(e, vue) {
   const pts = e.points || 1;
   const ligne = (eq) => {
@@ -104,7 +123,12 @@ function panneauScores(e, vue) {
     <button class="discret" ${act({ type: 'annuler_points' })} data-testid="annuler-points">↶ Annuler le dernier point</button></section>`;
 }
 
+let enAttente = null;
+document.addEventListener('focusout', () => { if (enAttente) { const v = enAttente; enAttente = null; setTimeout(() => rendre(v), 50); } });
+
 function rendre(vue) {
+  const a = document.activeElement;
+  if (a && a.tagName === 'INPUT' && $cmd.contains(a)) { enAttente = vue; return; }   // pas d'écrasement pendant la saisie
   const p = vue.etat.pos, e = vue.conducteur[p.etape];
   $pos.textContent = `${p.etape + 1}/${vue.conducteur.length} — ${e.titre}`;
   const f = PANNEAUX[e.kind];
