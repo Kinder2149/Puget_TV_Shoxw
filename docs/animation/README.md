@@ -23,27 +23,23 @@
 - Les points cités reprennent le barème (`11-bareme.md`) ; en cas d'écart, le barème fait foi.
 - Version minimale jour J : l'ouverture, les fiches de règles, la finale/clôture ; **2 ou 3 séquences humoristiques suffisent**.
 
-## Points à trancher par Kinder
+## Réponses de Kinder (16/12) et ce qui reste
+✅ **Décidé** (à reporter dans `02-decisions.md` par la conversation centrale) :
+- Équipes constituées **sur place**, selon les règles données et l'effectif réel ; le présentateur s'adapte (Q21 couvert).
+- Noms d'équipes : **à proposer** → paires proposées dans `01-ouverture.md` (reste à choisir, Q20).
+- Joker intergénérationnel : permet de **faire intervenir quelqu'un d'autre pour répondre**, pour ne pas laisser un joueur seul sans la réponse. Texte de `02` mis à jour.
+- Finale : aucun détail de manche à écrire (Kinder connaît le jeu) ; il affiche les gains potentiels et le suivi des euros par équipe à chaque manche.
+- Égalité finale peu probable ; départage adapté sur place.
+- Les **6 séquences humoristiques sont gardées**, Kinder choisit sur place ; la **fausse pub** est retenue avant la finale.
+- **Pas de pause** avant la finale : on enchaîne.
 
-**Ouverture et équipes**
-1. Constitution des équipes sur place : papiers de couleur préparés par tranche d'âge (A), capitaines (B) ou composition à la main (C) ? Règle d'équilibrage des âges (Q21).
-2. Noms d'équipes : choisis par les équipes ou imposés ? Noms des 4 demi-équipes (Q20).
-3. Ouverture (Q13) : le script proposé convient-il (générique → accueil → équipes → règles d'or → premier univers) ? Cartes personnages montrées à ce moment-là ?
-
-**Règles non figées qui apparaissent dans les textes**
-4. **4.2 Référence de Dijon** (Q17) : la fiche suit la piste 💡 ; à valider ou remplacer. Sinon on saute 4.2.
-5. **1.3 Joker intergénérationnel** : l'avantage donné à l'équipe qui consulte n'est pas défini (« si juste, l'équipe consultée gagne 1 » au barème) — le texte reste volontairement vague (« ça aura un prix »).
-6. **Finale : les 10 manches internes** ne sont pas détaillées dans les docs ; le script est générique. Kinder fournit le détail de son jeu, ou une session dédiée le rédige.
-7. **Départage** en cas d'égalité finale : mini-épreuve, tirage, ou égalité assumée ?
-8. **Récompense** de l'équipe gagnante, et cérémonie de **prix spéciaux** (oui/non, titres, qui les remet).
-
-**Humour (Q51)**
-9. Lesquelles des 6 séquences retenir (il suffit de 2 ou 3) : fausse pub, météo, faux expert, journal des résultats, interview exclusive, faux générique de fin ? Qui les joue (présentateur seul, voix off, un joueur) ?
-10. Faut-il une **voix off** distincte du présentateur (utile pour la fausse pub et l'ouverture) ? Qui la fait, ou est-elle enregistrée à l'avance ?
-
-**Calage**
-11. **Pause avant la finale** (10 min) : on la garde (le temps de couper les équipes en deux) ou on l'intègre à la fausse pub ?
-12. Le minutage des textes lus (≈ 30 à 45 s par fiche) est une estimation : à vérifier en répétition générale le 23/12, en particulier les 5 min d'ouverture.
+❓ **Reste à trancher**
+1. **Noms d'équipes** : choisir une paire parmi celles de `01-ouverture.md` (ou autre).
+2. **Joker intergénérationnel** : la règle 1.3 (`sequences/1-cinema.md`) et le barème parlent de **consulter l'équipe adverse** (« si juste, l'équipe consultée gagne 1 »). La précision de Kinder (faire intervenir quelqu'un d'autre) est-elle un remplacement, ou le joueur de **l'autre équipe** qui répond ? À mettre à jour dans la règle et le barème si besoin.
+3. **4.2 Référence de Dijon** (Q17) : fiche conditionnelle, calée sur la piste 💡 ; sinon on saute 4.2.
+4. Récompense de l'équipe gagnante et cérémonie de prix spéciaux (oui/non, titres).
+5. **Voix off** distincte du présentateur (fausse pub, ouverture) : qui la fait, ou enregistrée à l'avance ?
+6. Minutage des textes lus (≈ 30 à 45 s par fiche), à vérifier en répétition le 23/12, surtout les 5 min d'ouverture.
 
 ## Suite possible
 - Reporter dans `docs/02-decisions.md` ce que Kinder valide ; clore Q13 et Q51 dans `03-questions-ouvertes.md` si c'est le cas.

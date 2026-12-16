@@ -1,6 +1,7 @@
 # Séquences humoristiques : sélection proposée (Q51)
 
-> 💡 **Proposé** — aucune n'est retenue. Q51 reste ouverte ; **on ne retire aucune idée du catalogue** ([../06-sequences-animations.md](../06-sequences-animations.md) §2 reste entier, D65). Ces 6 sont un choix de départ parmi les 💡 du catalogue, pas un tri.
+> ✅ **Kinder (16/12) : les 6 sont gardées**, il choisira sur place celles qu'il utilise. ✅ La **fausse pub** est retenue, placée juste avant la finale. Le détail de chaque texte reste 💡.
+> Avant : 💡 **Proposé** — aucune n'est retenue. Q51 reste ouverte ; **on ne retire aucune idée du catalogue** ([../06-sequences-animations.md](../06-sequences-animations.md) §2 reste entier, D65). Ces 6 sont un choix de départ parmi les 💡 du catalogue, pas un tri.
 > Principe : des **respirations** de 30 à 60 s, pas des interruptions (⚠️ du catalogue). Version minimale du jour J : **2 ou 3 suffisent** (roadmap, axe 4).
 > Ton : humour bon enfant, jamais sarcastique (concept). Elles se glissent dans le temps des classements ou des transitions, sans rallonger l'émission.
 > Pour chacune : qui la dit, où la placer, le texte. Toutes sont facultatives et déplaçables (D12).
@@ -9,7 +10,7 @@
 
 | # | Séquence | Qui | Où la placer | Durée |
 |---|---|---|---|---|
-| 1 | **Fausse pub** : le dentifrice spécial lendemain de réveillon | Voix off ou présentateur | Après l'univers 1 ou 3, ou pendant la pause avant la finale | 30-45 s |
+| 1 | **Fausse pub** : le dentifrice spécial lendemain de réveillon | Voix off ou présentateur | **Juste avant la finale** (✅ Kinder), pendant que les équipes se coupent en deux ; sinon après l'univers 1 ou 3 | 30-45 s |
 | 2 | **La météo des équipes** | Présentateur en météorologue | Pendant un classement (après l'univers 2 ou 4) | 45 s |
 | 3 | **Le faux expert** | Présentateur, ou un joueur volontaire | Avant une séquence de questions (par ex. avant 4.1) | 45 s |
 | 4 | **Le journal des résultats** | Présentateur, sérieux exagéré | Classement final avant la finale | 45 s |

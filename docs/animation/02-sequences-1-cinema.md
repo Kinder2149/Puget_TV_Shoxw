@@ -28,7 +28,7 @@
 ## 1.3 Duel intergénérationnel
 **À lire :**
 > « Troisième épreuve : le **Duel intergénérationnel**. Douze questions en deux blocs : d'abord les années **70-80-90**, puis les années **2000-2010-2020**. Chaque équipe va recevoir **quatre pouvoirs**, à usage **unique**, et les confier à des joueurs. Désignez vos porteurs maintenant ! »
-> « Les quatre pouvoirs : **L'appel à l'ancien** — un joueur de 60 ans ou plus vient à la rescousse. **Le spécialiste** — l'expert d'une décennie devient votre référent. **Le joker intergénérationnel** — vous consultez l'équipe adverse, et ça aura un prix. **La transmission** — le joueur le plus âgé répond **seul**, avec des points bonus. »
+> « Les quatre pouvoirs : **L'appel à l'ancien** — un joueur de 60 ans ou plus vient à la rescousse. **Le spécialiste** — l'expert d'une décennie devient votre référent. **Le joker intergénérationnel** — vous faites intervenir **quelqu'un d'autre** pour répondre à la place : on ne laisse jamais un joueur qui ne sait pas se débrouiller tout seul. **La transmission** — le joueur le plus âgé répond **seul**, avec des points bonus. »
 > « Un pouvoir, **un seul usage**. Choisissez bien votre moment. Deux points la bonne réponse, quatre pour une transmission réussie. »
 
 **Pendant :** « Quelle équipe utilise un pouvoir ? » / « Le spécialiste des années 90, avancez. Voilà, vous êtes officiellement un **expert**. »

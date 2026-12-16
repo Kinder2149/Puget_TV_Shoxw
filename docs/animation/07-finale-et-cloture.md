@@ -1,7 +1,7 @@
 # Finale et clôture : scripts du présentateur
 
 > 💡 **Proposé**. Règles de référence ✅ : [../07-finale.md](../07-finale.md) (D50 à D59) et [../11-bareme.md](../11-bareme.md) (1 point pour 1 000 €, sans plafond). Rien n'est changé aux règles.
-> ⚠️ Le détail des **10 manches internes** n'est pas figé dans les docs (seule une idée 💡 de 10 situations existe) : ce script est donc **générique**, un modèle de phrase par manche, à compléter avec Kinder, qui connaît son jeu.
+> ✅ Kinder (16/12) : il connaît ce jeu par cœur, **aucun détail de manche à écrire**. Il affiche les valeurs de gain potentielles et, à chaque manche, le suivi des euros de chaque équipe. Ce script reste donc **générique** : modèle de phrases par manche, à piocher si utile.
 > Durées : finale **18 min**, clôture **5 min** (D09c).
 
 ---
@@ -79,7 +79,7 @@ Quatre temps répétés à chaque manche :
 > « En deuxième position, avec [N] points… l'équipe **[perdante]** ! Applaudissements ! »
 > « Et la grande gagnante de la soirée, avec [N] points… » [silence] « … l'équipe **[gagnante]** ! »
 
-*Égalité :* « Égalité parfaite ! Le règlement ne le prévoit pas. Le présentateur improvise : [mini-épreuve de départage — ❓ à trancher]. »
+*Égalité :* « Égalité parfaite ! Le règlement ne le prévoit pas. Le présentateur improvise : [départage : ✅ Kinder trouvera un jeu sur place ; égalité jugée très improbable]. »
 
 ## B2. Remise des prix (≈ 2 min)
 
@@ -105,7 +105,5 @@ Exemples de titres 💡 (aucun décidé) :
 > [Générique de fin, jingle, applaudissements. 💡 Option : faux générique de fin, puis retour surprise — voir `08-sequences-humoristiques.md`, séquence 6.]
 
 ## Points à trancher (repris dans le README)
-- Détail des 10 manches internes de la finale : thèmes, situations (Kinder connaît son jeu).
 - Récompense réelle pour l'équipe gagnante.
-- Mini-épreuve de départage en cas d'égalité.
 - Cérémonie des prix spéciaux : oui/non, quels titres, remis à qui.

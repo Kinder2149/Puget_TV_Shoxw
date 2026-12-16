@@ -39,5 +39,5 @@
 > « Fin de la Musique, et fin des **jeux** de classement ! »
 > « **Classement.** » [classement — le dernier avant la finale ; suspense maximum]
 > « [A] [N], [B] [N]. »
-> « Mais attention, mesdames et messieurs : **rien n'est joué**. Tout ce que vous avez construit en 70 minutes peut être **balayé en 18**. Un petit moment de pause pour couper les équipes en deux — oui, **en deux** — et nous revenons pour la **GRANDE FINALE** : *Qui veut gagner de l'argent en masse ?* »
-> [Pause éventuelle (10 min), jingle « publicité » : voir `08-sequences-humoristiques.md`.]
+> « Mais attention, mesdames et messieurs : **rien n'est joué**. Tout ce que vous avez construit en 70 minutes peut être **balayé en 18**. On enchaîne, sans pause : chaque équipe va se couper **en deux** — oui, **en deux** — pour la **GRANDE FINALE** : *Qui veut gagner de l'argent en masse ?* »
+> [Pas de pause (✅ Kinder, 16/12). Option : la **fausse pub** (08, n°1) sert de respiration pendant que les équipes se coupent en deux.]

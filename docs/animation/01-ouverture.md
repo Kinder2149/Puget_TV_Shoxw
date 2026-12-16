@@ -38,14 +38,20 @@ Le générique tourne. Le présentateur fait son entrée **pendant** les derniè
 
 > « Pour jouer, il faut des équipes. Deux équipes, pas une de plus. Et il y a une règle : **les générations se mélangent**. Chaque équipe aura un ancien, un moins ancien, un jeune. Ne me regardez pas comme ça : ce n'est pas du favoritisme, c'est de la **science**. »
 
-Méthode 💡 (au choix du présentateur, à trancher — voir README) :
-- **A. Appel par couleurs** : le présentateur distribue des papiers pliés (une couleur par joueur) ; on se regroupe par couleur. Les papiers sont préparés **à l'avance par tranche d'âge** pour garantir l'équilibre (Q21).
-- **B. Capitaines tirés au sort** : deux volontaires (ou deux tirés au sort) choisissent à tour de rôle, comme à l'école — mais le présentateur impose « un plus de 60 ans, un moins de 25 par équipe » avant de laisser faire.
-- **C. À la main** : le présentateur compose lui-même, avec un sérieux comique (« Vous, à gauche. Vous, vous êtes à droite. Non, pas vous, vous restez. »).
+✅ **Décidé par Kinder (16/12)** : les équipes sont définies **sur place**, selon les règles données (2 équipes, générations mélangées) et l'effectif réel du jour J ; le présentateur s'adapte. Aucune méthode imposée : il compose à la main, avec un sérieux comique (« Vous, à gauche. Vous, à droite. Non, pas vous, vous restez. »), ou tire au sort si l'ambiance s'y prête.
 
-> « Parfait ! Place aux noms. Chaque équipe a **une minute** pour trouver son nom. Un nom, pas un roman. »
+> « Parfait ! Place aux noms. Ce soir, la production vous en offre un, tout chaud. »
 
-[Minuterie 60 s affichée à la TV. Si les équipes ne trouvent pas : le présentateur impose un nom d'office — voir ❓ Q20.]
+**Noms d'équipes proposés 💡** (Kinder a demandé une proposition ; rien n'est choisi). Le présentateur pioche une paire, ou la laisse choisir parmi deux :
+| Paire | Clin d'œil |
+|---|---|
+| **Les Moutardes** / **Les Cassis** | Dijon : moutarde (jaune/or) et cassis (rouge) ; collent à la palette |
+| **Les Gougères** / **Les Pains d'épices** | Bourgogne gourmande |
+| **Les Papillotes** / **Les Bûches** | Noël |
+| **Les Escargots** / **Les Cornichons** | Bourgogne et apéro, nom qui fait rire à perdre |
+| **Les Vieux Briscards** / **Les Jeunes Pousses** | ❌ déconseillé : oppose les générations alors qu'elles sont mélangées |
+
+*Option :* les équipes proposent leur propre nom en 60 s (chrono à la TV) ; le présentateur impose une paire du tableau si elles hésitent. Pour la finale, les demi-équipes reprennent le nom avec « 1 » et « 2 » (ex. Moutardes 1 / Moutardes 2).
 
 > « Et voici, sous vos applaudissements… l'équipe **[NOM A]** ! … Et en face, l'équipe **[NOM B]** ! »
 
@@ -73,7 +79,6 @@ Méthode 💡 (au choix du présentateur, à trancher — voir README) :
 - **Version « très pressé »** : générique, « Bonsoir, joyeux Noël, deux équipes, c'est parti ! », équipes tirées par couleurs, premier univers.
 
 ## Points à trancher (repris dans le README)
-- Méthode de constitution des équipes (A, B ou C) et règle d'équilibrage des âges — Q21.
-- Noms d'équipes : donnés par les équipes, ou imposés ? — Q20.
+- Noms d'équipes : choisir une paire parmi les propositions (Q20).
 - Les cartes personnages sont-elles prêtes pour être montrées ici ? (D61, axe visuels)
 - Ce texte dit « une heure et demie » : à retirer si la soirée dérape, bien sûr.
