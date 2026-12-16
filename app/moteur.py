@@ -329,6 +329,8 @@ def appliquer(etat, action, conducteur, maintenant_ms=0):
     elif t == "annuler_points":
         if etat["journal"]:
             etat["journal"].pop()
+    elif t == "raz":   # nouvelle émission : scores, chronos, finale, tout repart de zéro
+        etat = etat_initial()
     elif t == "aller":
         etat["pos"] = {"etape": int(action["etape"]), "phase": int(action.get("phase", 0))}
     else:

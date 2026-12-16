@@ -156,6 +156,26 @@ PANNEAUX.finale_fin = (e, ph, vue) => bloc('Résultat de la finale', `<div class
   <button class="big" ${act({ type: 'finale_appliquer' })} data-testid="finale-appliquer">${vue.etat.finale && vue.etat.finale.appliquee ? '✔ Points ajoutés (recalculer)' : '🏆 Ajouter les points au classement'}</button>`);
 PANNEAUX.cloture = () => bloc('Clôture', '<div class="liste">Classement final à la TV. Remise des prix, générique de fin.</div>');
 
+// --- conducteur : sauter ou revenir à n'importe quelle séquence (D12)
+let conducteurOuvert = false;
+function panneauConducteur(vue) {
+  const cur = vue.etat.pos.etape;
+  const groupes = [];   // regroupés par univers, dans l'ordre
+  vue.conducteur.forEach((x, i) => {
+    const g = x.kind === 'lancement' ? 'Lancement' : x.kind === 'univers' ? x.data.titre : null;
+    if (g || !groupes.length) groupes.push({ nom: g || 'Début', items: [] });
+    groupes[groupes.length - 1].items.push([i, x]);
+  });
+  const courant = groupes.findIndex((g) => g.items.some(([i]) => i === cur));
+  return `<details class="bloc conducteur" id="conducteur" ${conducteurOuvert ? 'open' : ''}><summary>Conducteur — aller à…</summary>
+    ${groupes.map((g, gi) => `<div class="groupe-cond ${gi === courant ? 'cour' : ''}"><div class="titre-g">${esc(g.nom)}</div>
+      ${g.items.map(([i, x]) => `<button class="cond ${i === cur ? 'ici' : ''} k-${x.kind}" ${act({ type: 'aller', etape: i })} data-testid="aller-${esc(x.id)}">${esc(x.titre)}</button>`).join('')}</div>`).join('')}
+    <div class="rangee" style="margin-top:14px">
+      <button class="discret" ${act({ type: 'recharger_contenu' })} data-testid="recharger">↻ Recharger le contenu</button>
+      <button class="discret danger" onclick="if(confirm('Tout remettre à zéro (scores, position, finale) ?')) Regie.agir({type:'raz'})" data-testid="raz">⟲ Nouvelle émission (tout à zéro)</button></div></details>`;
+}
+document.addEventListener('toggle', (ev) => { if (ev.target.id === 'conducteur') conducteurOuvert = ev.target.open; }, true);
+
 function panneauScores(e, vue) {
   const pts = e.points || 1;
   const ligne = (eq) => {
@@ -184,7 +204,7 @@ function rendre(vue) {
   $pos.textContent = `${p.etape + 1}/${vue.conducteur.length} — ${e.titre}`;
   const f = PANNEAUX[e.kind];
   const sansScores = ['lancement', 'essai'].includes(e.kind);
-  $cmd.innerHTML = (f ? f(e, p.phase, vue) : '') + (sansScores ? '' : panneauScores(e, vue)) + (e.kind === 'essai' ? '' : PANNEAU_SONS);
+  $cmd.innerHTML = (f ? f(e, p.phase, vue) : '') + (sansScores ? '' : panneauScores(e, vue)) + (e.kind === 'essai' ? '' : PANNEAU_SONS) + panneauConducteur(vue);
 }
 Regie.surChangement(rendre);
 setInterval(() => { // le chrono du téléphone avance sans nouvelle donnée du serveur

@@ -12,10 +12,19 @@ function ajuster() {
 addEventListener('resize', ajuster); ajuster();
 
 // Chaque type d'écran a son rendu : (étape, phase, vue) -> HTML
+const ICONES = { cinema: '🎬', burger: '🍔', references: '📺', culture: '🧠', musique: '🎵', finale: '🏆' };
+let INFO = null;
+fetch('/api/info').then((r) => r.json()).then((i) => { INFO = i; if (Regie.vue) rendre(Regie.vue); }).catch(() => {});
+
 const RENDUS = {
-  lancement: (e) => `<h1 class="titre-geant">${esc(e.data?.titre || 'PUGET TV SHOW')}</h1><div class="sous-titre">Bienvenue !</div>`,
-  univers: (e) => `<div class="surtitre">Univers</div><h1 class="titre-geant" data-testid="titre">${esc(e.data.titre)}</h1>` +
-    (e.data.duree_min ? `<div class="sous-titre">${e.data.duree_min} min</div>` : ''),
+  lancement: (e, ph, vue) => `<div class="etoiles">★ ★ ★</div><h1 class="titre-geant logo" data-testid="titre">${esc(e.data?.titre || 'PUGET TV SHOW')}</h1>
+    <div class="sous-titre">Le grand jeu télévisé de la famille</div>
+    ${INFO ? `<div class="adresse" data-testid="adresse">Télécommande : <b>${esc(INFO.telecommande)}</b></div>` : ''}`,
+  univers: (e, ph, vue) => {
+    const nums = vue.conducteur.filter((x) => x.kind === 'univers'), n = nums.findIndex((x) => x.id === e.id) + 1;
+    return `<div class="univers-num">Univers ${n} / ${nums.length}</div><div class="icone-univers">${ICONES[e.univers] || '★'}</div>
+      <h1 class="titre-geant" data-testid="titre">${esc(e.data.titre)}</h1>` + (e.data.duree_min ? `<div class="sous-titre">${e.data.duree_min} minutes</div>` : '');
+  },
   sequence: (e) => `<div class="surtitre">Séquence ${esc(e.data.id)}</div><h1 class="titre-grand" data-testid="titre">${esc(e.data.titre)}</h1>` +
     (e.data.a_definir ? '<div class="sous-titre">Bientôt…</div>' : ''),
 };
@@ -58,6 +67,10 @@ function annoncer(vue) {
 
 function rendre(vue) {
   const p = vue.etat.pos, e = vue.conducteur[p.etape];
+  if ($ecran.dataset.etape !== e.id) {   // nouvel écran : petite transition d'entrée
+    $ecran.classList.remove('entree'); void $ecran.offsetWidth; $ecran.classList.add('entree');
+  }
+  $ecran.dataset.univers = e.univers || '';
   $ecran.dataset.kind = e.kind;
   $ecran.dataset.etape = e.id;
   $ecran.dataset.phase = p.phase;

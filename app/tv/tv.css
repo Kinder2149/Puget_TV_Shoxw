@@ -1,10 +1,20 @@
 /* Scène 16:9 de 1920x1080, mise à l'échelle pour remplir l'écran */
 html, body { overflow: hidden; }
-#scene { position: fixed; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 0 0; background: var(--nuit); }
+#scene { position: fixed; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 0 0;
+  background: radial-gradient(ellipse at 50% 35%, #1d3066 0%, var(--nuit) 62%, #0a1330 100%); overflow: hidden; }
+/* Noël très discret : une guirlande de petites lumières chaudes en haut de l'écran */
+#scene::before { content: ""; position: absolute; left: 0; right: 0; top: 14px; height: 16px; z-index: 1; opacity: .8;
+  background: radial-gradient(circle, #ffd27a 0 5px, transparent 6px) 0 0 / 96px 16px repeat-x; animation: scintille 4s infinite alternate; }
+@keyframes scintille { from { opacity: .45; } to { opacity: .9; } }
+#ecran { --accent: var(--or); }
+#ecran[data-univers=cinema] { --accent: #F5B82E; } #ecran[data-univers=burger] { --accent: #F2808E; } #ecran[data-univers=references] { --accent: #23B8B0; }
+#ecran[data-univers=culture] { --accent: #F4F0E7; } #ecran[data-univers=musique] { --accent: #7fd6ff; } #ecran[data-univers=finale] { --accent: #F5B82E; }
+#ecran.entree { animation: entree .55s ease-out; }
+@keyframes entree { from { opacity: 0; transform: translateY(26px) scale(.97); } }
 #ecran { position: absolute; inset: 0; padding: 50px 96px 150px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
 .titre-geant { font-size: 120px; font-weight: 800; color: var(--or); letter-spacing: 4px; margin: 0; }
 .sous-titre { font-size: 48px; margin-top: 24px; }
-.surtitre { font-size: 40px; letter-spacing: 8px; text-transform: uppercase; color: var(--turq); margin-bottom: 20px; }
+.surtitre { font-size: 40px; letter-spacing: 8px; text-transform: uppercase; color: var(--accent); margin-bottom: 20px; }
 .titre-grand { font-size: 88px; font-weight: 800; color: var(--ivoire); margin: 0; }
 /* Barre des scores */
 .barre-scores { position: absolute; left: 0; right: 0; bottom: 0; height: 110px; display: flex; font-size: 48px; font-weight: 700; }
@@ -113,3 +123,12 @@ html, body { overflow: hidden; }
 .fin { width: 640px; padding: 30px; border-radius: 28px; background: var(--nuit2); } .fin .nom { font-size: 56px; font-weight: 700; }
 .fin.rouge .nom { color: var(--rouge); } .fin.turquoise .nom { color: var(--turq); }
 .fin .total { font-size: 88px; font-weight: 800; } .fin .pts-fin { font-size: 80px; font-weight: 800; color: var(--or); }
+
+/* Lancement et univers */
+.etoiles { font-size: 70px; color: var(--or); letter-spacing: 30px; margin-bottom: 10px; }
+.titre-geant.logo { font-size: 170px; line-height: 1; text-shadow: 0 8px 0 rgba(0,0,0,.35), 0 0 60px rgba(245,184,46,.35); }
+.adresse { position: absolute; bottom: 150px; font-size: 34px; color: rgba(244,240,231,.7); } .adresse b { color: var(--ivoire); }
+.univers-num { font-size: 40px; letter-spacing: 10px; text-transform: uppercase; color: var(--accent); }
+.icone-univers { font-size: 190px; line-height: 1.1; animation: puls 2.4s infinite; }
+#ecran[data-kind=univers] .titre-geant { color: var(--accent); }
+#ecran[data-kind=sequence] .titre-grand { border-bottom: 6px solid var(--accent); padding-bottom: 14px; }

@@ -69,3 +69,12 @@ class TestSauvegarde(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestRaz(unittest.TestCase):
+    def test_nouvelle_emission_remet_tout_a_zero(self):
+        c = cond()
+        e = moteur.appliquer(moteur.etat_initial(), {"type": "aller", "etape": 7}, c)
+        e = moteur.appliquer(e, {"type": "points", "equipe": "rouge", "delta": 3}, c)
+        e = moteur.appliquer(e, {"type": "raz"}, c)
+        self.assertEqual(e, moteur.etat_initial())

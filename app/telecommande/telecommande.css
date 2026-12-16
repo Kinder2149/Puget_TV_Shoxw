@@ -31,3 +31,10 @@ button.petit { border: 0; border-radius: 8px; padding: 6px 12px; font-size: 16px
 .demi-ligne.rouge1 { background: var(--rouge); } .demi-ligne.rouge2 { background: #a82738; } .demi-ligne.turquoise1 { background: #178079; } .demi-ligne.turquoise2 { background: #115a56; }
 button.xy { border: 2px solid var(--ivoire); background: transparent; color: var(--ivoire); font-size: 22px; font-weight: 800; width: 52px; height: 46px; border-radius: 10px; }
 button.xy.on { background: var(--or); color: var(--nuit); border-color: var(--or); }
+details.conducteur summary { cursor: pointer; font-size: 16px; font-weight: 700; color: var(--or); }
+.groupe-cond { margin-top: 10px; } .groupe-cond .titre-g { font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: var(--turq); margin-bottom: 4px; }
+.groupe-cond.cour .titre-g { color: var(--or); }
+button.cond { display: block; width: 100%; text-align: left; padding: 9px 10px; margin-bottom: 3px; border: 0; border-radius: 8px; background: rgba(255,255,255,.07); color: var(--ivoire); font-size: 14px; }
+button.cond.k-sequence, button.cond.k-univers, button.cond.k-classement { font-weight: 700; background: rgba(255,255,255,.14); }
+button.cond.ici { background: var(--or); color: var(--nuit); }
+button.discret.danger { color: #ff9aa6; border: 1px solid #ff9aa6; }
