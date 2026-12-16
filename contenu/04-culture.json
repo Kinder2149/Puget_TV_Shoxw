@@ -1,0 +1,44 @@
+{
+  "id": "culture",
+  "titre": "CULTURE",
+  "duree_min": 12,
+  "sequences": [
+    {
+      "id": "4.1", "titre": "Estimation · Plus ou moins · Timeline", "type": "estimation", "points": 2,
+      "regle": "Estimation (la plus proche gagne), Plus ou moins (réponse simultanée), Timeline (5 cartes à remettre dans l'ordre en 60 s).",
+      "items": [
+        { "type": "estimation", "question": "Quelle est la hauteur de la tour Eiffel, en mètres ?", "reponse": 330, "unite": "m" },
+        { "type": "estimation", "question": "Combien de kilos de moutarde un Français mange-t-il par an ?", "reponse": 1, "unite": "kg" },
+        { "type": "plusmoins", "question": "Le Mont Blanc culmine à 4 000 m. Le mont Everest est…", "chiffre": 4000, "valeur": 8849, "reponse": "plus", "unite": "m", "points": 1 },
+        { "type": "plusmoins", "question": "La Seine mesure 500 km. Le Rhône est…", "chiffre": 500, "valeur": 812, "reponse": "plus", "unite": "km", "points": 1 },
+        { "type": "timeline", "titre": "Inventions", "points": 1, "cartes": [
+            { "texte": "L'imprimerie", "annee": "1450" },
+            { "texte": "Le téléphone", "annee": "1876" },
+            { "texte": "La télévision", "annee": "1926" },
+            { "texte": "Le premier ordinateur personnel", "annee": "1975" },
+            { "texte": "Le smartphone tactile", "annee": "2007" } ] },
+        { "type": "timeline", "titre": "Films", "points": 1, "cartes": [
+            { "texte": "Les Temps modernes", "annee": "1936" },
+            { "texte": "La Grande Vadrouille", "annee": "1966" },
+            { "texte": "Le Roi Lion", "annee": "1994" },
+            { "texte": "Intouchables", "annee": "2011" },
+            { "texte": "Barbie", "annee": "2023" } ] }
+      ]
+    },
+    {
+      "id": "4.2", "titre": "Référence de Dijon", "type": "a_definir",
+      "regle": "Règle à définir plus tard.",
+      "items": []
+    },
+    {
+      "id": "4.3", "titre": "Quiz à compteur", "type": "compteur", "points": 10, "duree": 60,
+      "regle": "Deux chronos de 60 s : seul celui de l'équipe qui a la main tourne. Bonne réponse : la main passe. L'équipe qui garde du temps gagne.",
+      "items": [
+        { "question": "Quelle est la capitale de l'Italie ?", "reponse": "Rome" },
+        { "question": "Combien y a-t-il de joueurs dans une équipe de football ?", "reponse": "11" },
+        { "question": "Quel est le plus grand océan ?", "reponse": "Le Pacifique" },
+        { "question": "Qui a peint la Joconde ?", "reponse": "Léonard de Vinci" }
+      ]
+    }
+  ]
+}

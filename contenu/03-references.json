@@ -1,0 +1,24 @@
+{
+  "id": "references",
+  "titre": "RÉFÉRENCES",
+  "duree_min": 10,
+  "sequences": [
+    {
+      "id": "3.1", "titre": "Références au buzzer", "type": "reference", "points": 2,
+      "regle": "Trois modes : solo, duo, génération opposée (4 points). Buzzer-objet ; mauvaise réponse : l'adversaire répond.",
+      "items": [
+        { "mode": "Solo", "forme": "slogan", "slogan": "« Il n'y a pas de petites économies… » (complétez)", "reponse": "… il n'y a que de grandes réductions" },
+        { "mode": "Duo", "forme": "image", "image": "exemples/reference-1.svg", "reponse": "Mario" },
+        { "mode": "Génération opposée", "forme": "image", "image": "exemples/reference-2.svg", "epoque": "Années 80", "points": 4, "reponse": "Les Schtroumpfs" }
+      ]
+    },
+    {
+      "id": "3.2", "titre": "Mime-dessin", "type": "mime", "points": 1, "duree": 60,
+      "regle": "Un représentant fait deviner un maximum de cartes en 60 s : un passage en mime, un en dessin. Une carte peut être passée.",
+      "items": [
+        { "mode": "Mime", "cartes": ["Le Roi Lion", "Pikachu", "Le Père Noël", "Titanic", "Harry Potter"] },
+        { "mode": "Dessin", "cartes": ["Les Minions", "Tintin", "La tour Eiffel", "Shrek", "Astérix"] }
+      ]
+    }
+  ]
+}

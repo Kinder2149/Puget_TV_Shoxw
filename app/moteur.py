@@ -25,6 +25,11 @@ def _clamp_pos(etat, conducteur):
     p["phase"] = max(0, min(ph - 1, int(p["phase"])))
 
 
+def recaler(etat, conducteur):
+    """Remet la position dans les bornes (après un rechargement du contenu)."""
+    _clamp_pos(etat, conducteur)
+
+
 def suivant(etat, conducteur):
     p = etat["pos"]
     e = _etape(conducteur, etat)

@@ -1,0 +1,37 @@
+{
+  "id": "burger",
+  "titre": "BURGER QUIZ",
+  "duree_min": 12,
+  "sequences": [
+    {
+      "id": "2.1", "titre": "Maximum de références en 30 s", "type": "liste30", "points": 1, "duree": 30,
+      "regle": "30 s pour citer un maximum de réponses sur le sujet, à tour de rôle, sans répéter. Hésitation de plus de 3 s : la parole passe.",
+      "items": [
+        { "sujet": "Des choses qu'on trouve dans un sapin de Noël" },
+        { "sujet": "Des films avec un chien" }
+      ]
+    },
+    {
+      "id": "2.2", "titre": "Duel des questions pièges", "type": "pieges", "points": 2,
+      "regle": "Trois propositions trompeuses : parfois toutes bonnes, parfois aucune. Le présentateur peut contester.",
+      "items": [
+        { "question": "Quel animal pond des œufs ?", "propositions": ["L'ornithorynque", "Le poulpe", "Le dauphin"], "bonne": "plusieurs", "reponse": "L'ornithorynque et le poulpe" },
+        { "question": "Quelle est la capitale de la Suisse ?", "propositions": ["Zurich", "Genève", "Lausanne"], "bonne": "aucune", "reponse": "Aucune : c'est Berne" }
+      ]
+    },
+    {
+      "id": "2.3", "titre": "Ouvrez bien les yeux !", "type": "images", "points": 1, "duree": 10,
+      "regle": "Une image très chargée s'affiche 10 s, puis disparaît. 3 questions de détail ; un seul joueur répond.",
+      "items": [
+        { "image": "exemples/chargee-1.svg", "questions": [
+          { "question": "Combien y avait-il de ballons ?", "reponse": "5" },
+          { "question": "De quelle couleur était le chapeau ?", "reponse": "Rouge" },
+          { "question": "Quel animal se cachait derrière l'arbre ?", "reponse": "Un renard" } ] },
+        { "image": "exemples/chargee-2.svg", "questions": [
+          { "question": "Combien y avait-il de cadeaux ?", "reponse": "4" },
+          { "question": "Quelle forme avait la lune ?", "reponse": "Un croissant" },
+          { "question": "Quelle était la couleur de la maison ?", "reponse": "Bleue" } ] }
+      ]
+    }
+  ]
+}

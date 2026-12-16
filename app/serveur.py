@@ -19,6 +19,7 @@ from urllib.parse import unquote, urlparse
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import conducteur as cond  # noqa: E402
+import contenu as cont  # noqa: E402
 import moteur  # noqa: E402
 
 RACINE_APP = os.path.dirname(os.path.abspath(__file__))
@@ -50,8 +51,18 @@ class Regie:
         self.verrou = threading.Condition()
         self.version = 0
         self.conducteur = cond.conducteur_de_base()
+        self.equipes = {"rouge": "Équipe rouge", "turquoise": "Équipe turquoise"}
+        if dossier_contenu:
+            self._charger_contenu()
         self.fichier_etat = os.path.join(dossier_donnees, "etat.json")
         self.etat = self._charger()
+        moteur.recaler(self.etat, self.conducteur)
+
+    def _charger_contenu(self):
+        """Lit contenu/*.json ; lève ContenuErreur si le contenu est invalide."""
+        c = cont.charger(self.dossier_contenu)
+        self.conducteur = cond.construire(c)
+        self.equipes = c["emission"]["equipes"]
 
     def _charger(self):
         try:
@@ -75,12 +86,20 @@ class Regie:
         return {
             "etat": self.etat,
             "conducteur": self.conducteur,
+            "equipes": self.equipes,
             "serveur_ms": maintenant_ms(),
             "version": self.version,
         }
 
     def agir(self, action):
         with self.verrou:
+            if action.get("type") == "recharger_contenu":
+                self._charger_contenu()   # contenu invalide : l'erreur remonte, rien ne change
+                moteur.recaler(self.etat, self.conducteur)
+                self._sauver()
+                self.version += 1
+                self.verrou.notify_all()
+                return self.vue()
             self.etat = moteur.appliquer(self.etat, action, self.conducteur, maintenant_ms())
             self._sauver()
             self.version += 1
@@ -155,7 +174,7 @@ def fabrique_handler(regie, port):
             try:
                 action = json.loads(self.rfile.read(n) or b"{}")
                 self._json(regie.agir(action))
-            except (ValueError, KeyError, TypeError) as e:
+            except (ValueError, KeyError, TypeError, cont.ContenuErreur) as e:
                 self._json({"erreur": str(e)}, 400)
 
         def _flux(self):
@@ -184,6 +203,9 @@ def fabrique_handler(regie, port):
     return Handler
 
 
+DOSSIER_CONTENU = os.path.join(RACINE_PROJET, "contenu")
+
+
 def creer_serveur(port=8080, dossier_donnees=None, dossier_contenu=None, hote="0.0.0.0"):
     dossier_donnees = dossier_donnees or os.path.join(RACINE_APP, "donnees")
     regie = Regie(dossier_donnees, dossier_contenu)
@@ -199,7 +221,13 @@ def main():
     ap.add_argument("--contenu", help="dossier du contenu (défaut : contenu/)")
     ap.add_argument("--repartir-de-zero", action="store_true", help="oublie l'état sauvegardé")
     a = ap.parse_args()
-    srv, regie = creer_serveur(a.port, a.donnees, a.contenu)
+    try:
+        srv, regie = creer_serveur(a.port, a.donnees, a.contenu or DOSSIER_CONTENU)
+    except cont.ContenuErreur as e:
+        print("Le contenu n'est pas valide :")
+        for m in e.messages:
+            print("  -", m)
+        sys.exit(1)
     if a.repartir_de_zero:
         regie.etat = moteur.etat_initial()
         regie._sauver()

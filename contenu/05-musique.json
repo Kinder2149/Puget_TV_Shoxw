@@ -1,0 +1,45 @@
+{
+  "id": "musique",
+  "titre": "MUSIQUE",
+  "duree_min": 12,
+  "sequences": [
+    {
+      "id": "5.1", "titre": "Quiz musical", "type": "quiz_musical", "points": 1, "duree": 60,
+      "regle": "60 s par équipe : extraits de 5 à 10 s enchaînés, trouver le titre ou l'interprète. Toute l'équipe peut répondre.",
+      "items": [
+        { "equipe": "rouge", "extraits": [
+          { "src": "exemples/extrait-1.wav", "interprete": "Interprète A", "titre": "Chanson A" },
+          { "src": "exemples/extrait-2.wav", "interprete": "Interprète B", "titre": "Chanson B" },
+          { "src": "exemples/extrait-3.wav", "interprete": "Interprète C", "titre": "Chanson C" } ] },
+        { "equipe": "turquoise", "extraits": [
+          { "src": "exemples/extrait-4.wav", "interprete": "Interprète D", "titre": "Chanson D" },
+          { "src": "exemples/extrait-5.wav", "interprete": "Interprète E", "titre": "Chanson E" },
+          { "src": "exemples/extrait-1.wav", "interprete": "Interprète A", "titre": "Chanson A" } ] }
+      ]
+    },
+    {
+      "id": "5.2", "titre": "Maximum de références musicales en 30 s", "type": "liste30", "points": 1, "duree": 30,
+      "regle": "Comme 2.1, avec des chansons. Titre douteux : « Chantez-le ! ».",
+      "items": [
+        { "sujet": "Des chansons avec une couleur dans le titre" },
+        { "sujet": "Des chansons de Noël" }
+      ]
+    },
+    {
+      "id": "5.3", "titre": "Blind-test mémoire", "type": "blindtest", "points": 1, "duree_extrait": 5,
+      "regle": "Une dizaine de chansons passent d'affilée. Les deux équipes écrivent les titres dans l'ordre. Correction titre par titre.",
+      "items": [
+        { "src": "exemples/extrait-1.wav", "interprete": "Interprète A", "titre": "Chanson A" },
+        { "src": "exemples/extrait-2.wav", "interprete": "Interprète B", "titre": "Chanson B" },
+        { "src": "exemples/extrait-3.wav", "interprete": "Interprète C", "titre": "Chanson C" },
+        { "src": "exemples/extrait-4.wav", "interprete": "Interprète D", "titre": "Chanson D" },
+        { "src": "exemples/extrait-5.wav", "interprete": "Interprète E", "titre": "Chanson E" },
+        { "src": "exemples/extrait-3.wav", "interprete": "Interprète C", "titre": "Chanson C (bis)" },
+        { "src": "exemples/extrait-1.wav", "interprete": "Interprète A", "titre": "Chanson A (bis)" },
+        { "src": "exemples/extrait-5.wav", "interprete": "Interprète E", "titre": "Chanson E (bis)" },
+        { "src": "exemples/extrait-2.wav", "interprete": "Interprète B", "titre": "Chanson B (bis)" },
+        { "src": "exemples/extrait-4.wav", "interprete": "Interprète D", "titre": "Chanson D (bis)" }
+      ]
+    }
+  ]
+}

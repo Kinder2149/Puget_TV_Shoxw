@@ -4,3 +4,5 @@ html, body { overflow: hidden; }
 #ecran { position: absolute; inset: 0; padding: 70px 96px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
 .titre-geant { font-size: 120px; font-weight: 800; color: var(--or); letter-spacing: 4px; margin: 0; }
 .sous-titre { font-size: 48px; margin-top: 24px; }
+.surtitre { font-size: 40px; letter-spacing: 8px; text-transform: uppercase; color: var(--turq); margin-bottom: 20px; }
+.titre-grand { font-size: 88px; font-weight: 800; color: var(--ivoire); margin: 0; }

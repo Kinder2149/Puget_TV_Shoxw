@@ -1,0 +1,39 @@
+{
+  "id": "cinema",
+  "titre": "CINÉMA",
+  "duree_min": 15,
+  "sequences": [
+    {
+      "id": "1.1", "titre": "Grand quiz cinéma", "type": "qcm", "points": 2,
+      "regle": "4 réponses proposées. L'équipe se concerte 15 s, un seul joueur répond. Mauvaise réponse : l'autre équipe peut voler la question (1 point).",
+      "items": [
+        { "question": "Quel film met en scène un petit extraterrestre qui veut téléphoner maison ?", "reponses": ["E.T.", "Alien", "Mars Attacks!", "Men in Black"], "bonne": 0 },
+        { "question": "Qui joue le rôle de Bruce dans « Bienvenue chez les Ch'tis » ?", "reponses": ["Dany Boon", "Kad Merad", "Gad Elmaleh", "Jamel Debbouze"], "bonne": 1 }
+      ]
+    },
+    {
+      "id": "1.2", "titre": "Question commune au buzzer", "type": "ouverte", "points": 2,
+      "regle": "Un représentant par équipe. Première main sur l'objet = la parole. Mauvaise réponse : seul le représentant adverse répond.",
+      "items": [
+        { "question": "Quel est le prénom du héros de « Forrest Gump » ?", "reponse": "Forrest" },
+        { "question": "Dans quel film entend-on « Je suis ton père » ?", "reponse": "Star Wars, L'Empire contre-attaque" }
+      ]
+    },
+    {
+      "id": "1.3", "titre": "Duel intergénérationnel", "type": "ouverte", "points": 2,
+      "regle": "4 pouvoirs à usage unique par équipe : l'ancien, le spécialiste, le joker, la transmission. Deux blocs d'époques.",
+      "items": [
+        { "epoque": "Années 70-80-90", "pouvoir": "L'appel à l'ancien", "question": "Quel film de 1984 met en scène quatre chasseurs de fantômes à New York ?", "reponse": "SOS Fantômes" },
+        { "epoque": "Années 2000-2010-2020", "pouvoir": "Sans pouvoir", "question": "Quel film d'animation de 2013 est porté par la chanson « Libérée, délivrée » ?", "reponse": "La Reine des neiges" }
+      ]
+    },
+    {
+      "id": "1.4", "titre": "Relais de l'information", "type": "relais", "points": 5, "duree": 90,
+      "regle": "Toute l'équipe en file indienne. Le message se transmet sans aucun son. 90 s au plus.",
+      "items": [
+        { "genre": "film", "element": "Les Visiteurs" },
+        { "genre": "phrase culte", "element": "« Ça c'est pas faux. » (Kaamelott)" }
+      ]
+    }
+  ]
+}
