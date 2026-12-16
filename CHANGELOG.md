@@ -1,5 +1,7 @@
 # CHANGELOG — PUGET TV SHOW
 
+- 2026-12-16 — Visuels : burger validé par Kinder ; motif Références (loupe) proposé (`04-motif-references.png`).
+
 - 2026-12-16 — Visuels : clap validé par Kinder (référence de style, D70) ; motif Burger Quiz proposé (`04-motif-burger.png`).
 
 - 2026-12-16 — Visuels : logo A validé par Kinder (`assets/visuels/01-logo.png`) ; étape 3 : motif Cinéma (clap) proposé, en attente de validation.
