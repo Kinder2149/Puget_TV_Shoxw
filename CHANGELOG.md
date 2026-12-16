@@ -1,5 +1,7 @@
 # CHANGELOG — PUGET TV SHOW
 
+- 2026-12-16 — Visuels, étape 3 : les 7 images produites (5 validées : logo, clap, burger, loupe, globe ; note, étoile+billets `04-motif-finale.png` et gains `assets/finale/gains.png` en attente de Kinder).
+
 - 2026-12-16 — Visuels : globe validé par Kinder ; motif Musique (note et disque) proposé (`04-motif-musique.png`).
 
 - 2026-12-16 — Visuels : loupe validée par Kinder ; motif Culture (globe et livre) proposé (`04-motif-culture.png`).
