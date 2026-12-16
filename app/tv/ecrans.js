@@ -44,7 +44,7 @@ RENDUS.qcm = (e, ph, vue) => {
 
 RENDUS.ouverte = (e, ph, vue) => `${carteEpoque(e.data.epoque)}
   ${e.data.pouvoir ? `<div class="pouvoir" data-testid="pouvoir">${esc(e.data.pouvoir)}</div>` : ''}
-  ${e.data.image ? `<img class="visuel" src="${asset(e.data.image)}" alt="">` : ''}
+  ${e.data.image ? imageTV(e.data.image, '') : ''}
   <div class="question-grande" data-testid="question">${esc(e.data.question)}</div>
   ${ph === 1 ? `<div class="reponse" data-testid="reponse">${esc(e.data.reponse)}</div>` : ''}`;
 
@@ -55,7 +55,7 @@ RENDUS.pieges = (e, ph, vue) => `<div class="surtitre">Question piège</div>
 
 RENDUS.reference = (e, ph, vue) => `<div class="surtitre">${esc(e.data.mode)}</div>${carteEpoque(e.data.epoque)}
   ${e.data.forme === 'slogan' ? `<div class="slogan" data-testid="slogan">${esc(e.data.slogan)}</div>`
-    : `<img class="visuel grand-visuel" data-testid="visuel" src="${asset(e.data.image)}" alt="">`}
+    : `${e.data.question ? `<div class="question-grande" data-testid="question">${esc(e.data.question)}</div>` : ''}${imageTV(e.data.image, 'grand-visuel', 'visuel')}`}
   ${ph === 1 ? `<div class="reponse" data-testid="reponse">${esc(e.data.reponse)}</div>` : ''}`;
 
 // 2.3 : phase 0 = prêt ; 1 = image (chrono 10 s, masquée ensuite) ; puis question / réponse pour chaque détail
@@ -66,7 +66,7 @@ RENDUS.images = (e, ph, vue) => {
   if (ph === 1) {
     const ms = restantMs(vue, e.id + '/principal', e.duree * 1000);
     return `${badgeEquipe(d.equipe, vue)}${ms > 0
-      ? `<img class="visuel grand-visuel" data-testid="image-visible" src="${asset(d.image)}" alt="">`
+      ? imageTV(d.image, 'grand-visuel', 'image-visible')
       : '<div class="masquee" data-testid="image-masquee">L\'image a disparu !</div>'}
       ${chronoHTML(e, 'principal', vue, 'petit')}`;
   }

@@ -7,7 +7,7 @@ import serveur
 
 class N2Etape10(unittest.TestCase):
     def test_conducteur_saute_et_revient(self):
-        with serveur_de_test(serveur.DOSSIER_CONTENU) as (url, regie, _), navigateur() as b:
+        with serveur_de_test(serveur.DOSSIER_EXEMPLE) as (url, regie, _), navigateur() as b:
             tv = b.new_page(viewport={"width": 1920, "height": 1080}); tel = b.new_page(viewport={"width": 390, "height": 900})
             tv.goto(url + "/tv/"); tel.goto(url + "/telecommande/")
             tv.wait_for_selector("[data-testid=adresse]")
@@ -25,7 +25,7 @@ class N2Etape10(unittest.TestCase):
             self.assertTrue(tel.evaluate("document.getElementById('conducteur').open"))
 
     def test_nouvelle_emission(self):
-        with serveur_de_test(serveur.DOSSIER_CONTENU) as (url, regie, _), navigateur() as b:
+        with serveur_de_test(serveur.DOSSIER_EXEMPLE) as (url, regie, _), navigateur() as b:
             tel = b.new_page(viewport={"width": 390, "height": 900})
             api(url, {"type": "aller", "etape": 8}); api(url, {"type": "points", "equipe": "rouge", "delta": 5})
             tel.goto(url + "/telecommande/"); tel.wait_for_selector("[data-testid=raz]", state="attached")

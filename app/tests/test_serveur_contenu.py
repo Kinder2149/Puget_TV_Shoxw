@@ -7,7 +7,7 @@ import serveur
 
 class TestServeurContenu(unittest.TestCase):
     def test_vue_contient_conducteur_du_contenu(self):
-        with serveur_de_test(serveur.DOSSIER_CONTENU) as (url, regie, _):
+        with serveur_de_test(serveur.DOSSIER_EXEMPLE) as (url, regie, _):
             v = api(url)
             titres = [e["data"]["titre"] for e in v["conducteur"] if e["kind"] == "univers"]
             self.assertEqual(titres[0], "CINÉMA")
@@ -15,9 +15,9 @@ class TestServeurContenu(unittest.TestCase):
 
     def test_rechargement_du_contenu_modifie(self):
         tmp = tempfile.mkdtemp()
-        for f in os.listdir(serveur.DOSSIER_CONTENU):
+        for f in os.listdir(serveur.DOSSIER_EXEMPLE):
             if f.endswith(".json"):
-                shutil.copy(os.path.join(serveur.DOSSIER_CONTENU, f), tmp)
+                shutil.copy(os.path.join(serveur.DOSSIER_EXEMPLE, f), tmp)
         try:
             with serveur_de_test(tmp) as (url, regie, _):
                 n0 = len(api(url)["conducteur"])
@@ -32,9 +32,9 @@ class TestServeurContenu(unittest.TestCase):
 
     def test_contenu_invalide_garde_l_ancien(self):
         tmp = tempfile.mkdtemp()
-        for f in os.listdir(serveur.DOSSIER_CONTENU):
+        for f in os.listdir(serveur.DOSSIER_EXEMPLE):
             if f.endswith(".json"):
-                shutil.copy(os.path.join(serveur.DOSSIER_CONTENU, f), tmp)
+                shutil.copy(os.path.join(serveur.DOSSIER_EXEMPLE, f), tmp)
         try:
             with serveur_de_test(tmp) as (url, regie, _):
                 n0 = len(api(url)["conducteur"])

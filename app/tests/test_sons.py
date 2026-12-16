@@ -3,7 +3,7 @@ import os, sys, unittest
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import moteur, conducteur, contenu, serveur
 
-CT = contenu.charger(serveur.DOSSIER_CONTENU)
+CT = contenu.charger(serveur.DOSSIER_EXEMPLE)
 C = conducteur.construire(CT)
 IDS = [x["id"] for x in C]
 ap = lambda e, a, now=0: moteur.appliquer(e, a, C, now)

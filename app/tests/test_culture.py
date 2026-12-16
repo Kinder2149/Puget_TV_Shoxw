@@ -3,7 +3,7 @@ import os, sys, unittest
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import moteur, conducteur, contenu, serveur
 
-C = conducteur.construire(contenu.charger(serveur.DOSSIER_CONTENU))
+C = conducteur.construire(contenu.charger(serveur.DOSSIER_EXEMPLE))
 IDS = [x["id"] for x in C]
 ap = lambda e, a, now=0: moteur.appliquer(e, a, C, now)
 sur = lambda i, ph=0: ap(moteur.etat_initial(), {"type": "aller", "etape": IDS.index(i), "phase": ph})

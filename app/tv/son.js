@@ -12,6 +12,12 @@ const Son = {
     const b = document.getElementById('son-banner');
     if (b) b.style.display = this.actif() && !this.bloque ? 'none' : 'block';
   },
+  // Fichier audio absent (extrait pas encore produit) : un repère « Extrait à venir » au lieu d'une erreur.
+  absent(oui) { const b = document.getElementById('extrait-absent'); if (b) b.style.display = oui ? 'block' : 'none'; },
+  echec(e) {
+    if (e && e.name === 'NotSupportedError') this.absent(true);
+    else { this.bloque = true; this.majBandeau(); }
+  },
   debloquer() {
     this.contexte().resume().then(() => { this.bloque = false; this.majBandeau(); });
     const l = this.lecteur(); if (l && l.src && l.paused && this.doitJouer) l.play().catch(() => {});
@@ -56,8 +62,9 @@ const Son = {
 
   jouerFichier(src) {
     const l = this.lecteur(); this.doitJouer = true;
+    this.absent(false);
     l.src = '/assets/' + src; l.currentTime = 0;
-    l.play().catch(() => { this.bloque = true; this.majBandeau(); });
+    l.play().catch((e) => this.echec(e));
   },
   arreter() { const l = this.lecteur(); this.doitJouer = false; l.pause(); this.nomBlind = null; },
 
@@ -84,16 +91,19 @@ const Son = {
     if (this.nomBlind !== id) {
       this.nomBlind = id; this.doitJouer = true;
       l.dataset.piste = i;
+      this.absent(false);
       l.src = '/assets/' + e.data.chansons[i].src;
       l.currentTime = 0;
       const decalage = ecoule - i * duree;
       l.addEventListener('loadedmetadata', () => { if (decalage > 0.5 && decalage < (l.duration || 0)) l.currentTime = decalage; }, { once: true });
-      l.play().catch(() => { this.bloque = true; this.majBandeau(); });
+      l.play().catch((err) => this.echec(err));
     }
   },
 
   async init() {
     try { this.fichiers = await (await fetch('/api/sons')).json(); } catch (e) {}
+    const lec = this.lecteur();
+    if (lec) { lec.addEventListener('error', () => this.absent(true)); lec.addEventListener('playing', () => this.absent(false)); }
     addEventListener('pointerdown', () => this.debloquer());
     addEventListener('keydown', () => this.debloquer());
     try { this.contexte(); } catch (e) {}

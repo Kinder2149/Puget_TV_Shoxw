@@ -221,6 +221,7 @@ class Serveur(ThreadingHTTPServer):
 
 
 DOSSIER_CONTENU = os.path.join(RACINE_PROJET, "contenu")
+DOSSIER_EXEMPLE = os.path.join(DOSSIER_CONTENU, "exemple")   # l'émission d'exemple (2 éléments par séquence)
 
 
 def creer_serveur(port=8080, dossier_donnees=None, dossier_contenu=None, hote="0.0.0.0"):
@@ -238,10 +239,11 @@ def main():
     ap.add_argument("--port", type=int, default=8080)
     ap.add_argument("--donnees", help="dossier de l'état sauvegardé")
     ap.add_argument("--contenu", help="dossier du contenu (défaut : contenu/)")
+    ap.add_argument("--exemple", action="store_true", help="joue l'émission d'exemple (contenu/exemple/)")
     ap.add_argument("--repartir-de-zero", action="store_true", help="oublie l'état sauvegardé")
     a = ap.parse_args()
     try:
-        srv, regie = creer_serveur(a.port, a.donnees, a.contenu or DOSSIER_CONTENU)
+        srv, regie = creer_serveur(a.port, a.donnees, a.contenu or (DOSSIER_EXEMPLE if a.exemple else DOSSIER_CONTENU))
     except cont.ContenuErreur as e:
         print("Le contenu n'est pas valide :")
         for m in e.messages:

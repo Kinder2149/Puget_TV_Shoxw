@@ -11,7 +11,7 @@ def idx(url, id_):
 
 class N2Etape3(unittest.TestCase):
     def test_scores_classement_et_rechargement(self):
-        with serveur_de_test(serveur.DOSSIER_CONTENU) as (url, regie, _), navigateur() as b:
+        with serveur_de_test(serveur.DOSSIER_EXEMPLE) as (url, regie, _), navigateur() as b:
             tv = b.new_page(viewport={"width": 1920, "height": 1080})
             tel = b.new_page(viewport={"width": 390, "height": 800})
             tv.goto(url + "/tv/"); tel.goto(url + "/telecommande/")

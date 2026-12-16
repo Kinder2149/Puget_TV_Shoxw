@@ -2,6 +2,19 @@ const $ecran = document.getElementById('ecran');
 const $scene = document.getElementById('scene');
 const esc = (t) => String(t ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const asset = (p) => '/assets/' + p;
+// Image du contenu : si le fichier n'existe pas encore, un repère « image à venir » remplace l'image (sans erreur).
+const IMAGES_ABSENTES = new Set();
+function imageTV(chemin, classes, testid) {
+  const attr = testid ? ` data-testid="${testid}"` : '';
+  if (!chemin || IMAGES_ABSENTES.has(chemin)) {
+    return `<div class="visuel ${classes} a-venir"${attr}>🖼️ Image à venir<small>${esc(chemin || '')}</small></div>`;
+  }
+  return `<img class="visuel ${classes}"${attr} src="${asset(chemin)}" alt="" data-chemin="${esc(chemin)}" onerror="imageAbsente(this)">`;
+}
+function imageAbsente(img) {
+  IMAGES_ABSENTES.add(img.dataset.chemin);
+  if (Regie.vue) rendre(Regie.vue);
+}
 
 function ajuster() {
   const k = Math.min(innerWidth / 1920, innerHeight / 1080);

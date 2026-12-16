@@ -6,7 +6,7 @@ from aide import serveur_de_test, api
 
 
 def cond():
-    return conducteur.construire(contenu.charger(serveur.DOSSIER_CONTENU))
+    return conducteur.construire(contenu.charger(serveur.DOSSIER_EXEMPLE))
 
 
 class TestScores(unittest.TestCase):
@@ -56,10 +56,10 @@ class TestSauvegarde(unittest.TestCase):
     def test_redemarrage_du_serveur_conserve_scores_et_position(self):
         tmp = tempfile.mkdtemp()
         try:
-            with serveur_de_test(serveur.DOSSIER_CONTENU, tmp) as (url, regie, _):
+            with serveur_de_test(serveur.DOSSIER_EXEMPLE, tmp) as (url, regie, _):
                 api(url, {"type": "aller", "etape": 5})
                 api(url, {"type": "points", "equipe": "turquoise", "delta": 4})
-            with serveur_de_test(serveur.DOSSIER_CONTENU, tmp) as (url, regie, _):
+            with serveur_de_test(serveur.DOSSIER_EXEMPLE, tmp) as (url, regie, _):
                 v = api(url)
                 self.assertEqual(v["etat"]["pos"]["etape"], 5)
                 self.assertEqual(v["scores"]["total"]["turquoise"], 4)

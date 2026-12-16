@@ -3,3 +3,4 @@ app/donnees/
 __pycache__/
 *.pyc
 app/tests/resume.md
+app/donnees_exemple/

@@ -15,7 +15,7 @@ def ms(tv, nom):
 
 class N2Etape4(unittest.TestCase):
     def test_chrono_et_compteur(self):
-        with serveur_de_test(serveur.DOSSIER_CONTENU) as (url, regie, _), navigateur() as b:
+        with serveur_de_test(serveur.DOSSIER_EXEMPLE) as (url, regie, _), navigateur() as b:
             tv = b.new_page(viewport={"width": 1920, "height": 1080}); tel = b.new_page(viewport={"width": 390, "height": 800})
             tv.goto(url + "/tv/"); tel.goto(url + "/telecommande/")
             api(url, {"type": "aller", "etape": idx(url, "2.1-1")})
@@ -37,7 +37,7 @@ class N2Etape4(unittest.TestCase):
             tv.wait_for_function("document.querySelector('[data-testid=compteur]').textContent==='2'", timeout=1500)
 
     def test_quiz_a_compteur_deux_chronos(self):
-        with serveur_de_test(serveur.DOSSIER_CONTENU) as (url, regie, _), navigateur() as b:
+        with serveur_de_test(serveur.DOSSIER_EXEMPLE) as (url, regie, _), navigateur() as b:
             tv = b.new_page(viewport={"width": 1920, "height": 1080}); tel = b.new_page(viewport={"width": 390, "height": 800})
             tv.goto(url + "/tv/"); tel.goto(url + "/telecommande/")
             api(url, {"type": "aller", "etape": idx(url, "4.3-jeu")})

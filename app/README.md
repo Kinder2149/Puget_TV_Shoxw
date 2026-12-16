@@ -9,7 +9,9 @@ Application **locale** (aucun Internet, aucun compte) : le PC branché en HDMI �
 4. **Pare-feu Windows** (première fois seulement) : si Windows demande d'autoriser Python sur le réseau, cocher « Réseau privé » et autoriser. Sans cela, le téléphone ne se connecte pas.
 5. Si la bannière « Cliquez une fois sur cet écran pour activer le son » apparaît sur la TV, cliquer une fois sur la page TV.
 
-Sans le lanceur : `python app\serveur.py` (options : `--port`, `--repartir-de-zero`), puis ouvrir `http://localhost:8080/tv/`.
+Émission d'exemple (2 éléments par séquence) : `app\lancer_exemple.bat` (ou `--exemple`), avec son propre état sauvegardé.
+
+Sans le lanceur : `python app\serveur.py` (options : `--port`, `--exemple`, `--repartir-de-zero`), puis ouvrir `http://localhost:8080/tv/`.
 
 ## Piloter depuis le téléphone
 - **◀ Précédent / Suivant ▶** (barre du bas) : avance l'écran de la TV. Sur une question, « Suivant » révèle d'abord la réponse puis passe à la suite.
@@ -24,8 +26,8 @@ Sans le lanceur : `python app\serveur.py` (options : `--port`, `--repartir-de-ze
 - **Le téléphone ne se connecte plus** : recharger la page télécommande ; le point en haut à gauche est vert quand la liaison est établie.
 - **Le contenu est refusé au démarrage** : la fenêtre noire indique le fichier, la séquence et le champ en cause (voir `contenu/README.md`).
 
-## Remplacer l'émission d'exemple par la vraie
-Modifier les fichiers de `contenu/` (format : `contenu/README.md`), déposer images et sons dans `assets/` (`assets/sons/README.md`), puis « Recharger le contenu » ou relancer. Le code n'a pas à être touché.
+## Le contenu
+Le vrai contenu est dans `contenu/` (converti des brouillons, voir `contenu/README.md`) ; l'émission d'exemple dans `contenu/exemple/`. Images et sons absents : repère « à venir » à l'écran, liste dans `contenu/A-PRODUIRE.md`. Pour modifier les fichiers de `contenu/` (format : `contenu/README.md`), déposer images et sons dans `assets/` (`assets/sons/README.md`), puis « Recharger le contenu » ou relancer. Le code n'a pas à être touché.
 
 ## Pour les développeurs
 - Serveur : `app/serveur.py` (bibliothèque standard, Python 3). Logique pure : `app/moteur.py` (actions, scores, chronos, finale, sons), `app/finale.py` (calcul de la finale), `app/contenu.py` + `app/conducteur.py` (contenu → écrans). Pages : `app/tv/` (affichage 1920×1080 mis à l'échelle), `app/telecommande/`, `app/commun/`.

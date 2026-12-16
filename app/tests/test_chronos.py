@@ -2,7 +2,7 @@ import os, sys, unittest
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import moteur, conducteur, contenu, serveur
 
-C = conducteur.construire(contenu.charger(serveur.DOSSIER_CONTENU))
+C = conducteur.construire(contenu.charger(serveur.DOSSIER_EXEMPLE))
 IDS = [x["id"] for x in C]
 
 

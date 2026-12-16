@@ -65,7 +65,7 @@ IDÉES PARQUÉES :
 
 ```
 docs/        conception (source de travail : décisions, déroulé, questions ouvertes, prompts visuels, bilans)
-contenu/     émission d'exemple (JSON) : format dans contenu/README.md ; le vrai contenu viendra ici
+contenu/     vrai contenu (JSON converti des brouillons, D90) : format dans contenu/README.md ; exemple/ = émission d'exemple ; A-PRODUIRE.md = fichiers manquants
 assets/      visuels, sons, vidéos validés ; exemples/ (images et extraits d'essai), sons/ (sons de remplacement)
 app/         régie : serveur.py, moteur.py (logique pure), finale.py, contenu.py, conducteur.py,
              tv/ (affichage 1920x1080), telecommande/, commun/, tests/ (banc N1/N2/N3), outils/, lancer_regie.bat, README.md

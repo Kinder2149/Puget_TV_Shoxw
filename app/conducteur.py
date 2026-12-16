@@ -48,9 +48,13 @@ def construire(contenu):
                                    duree=s.get("duree", DUREES["compteur"]), data={"questions": items}))
                 continue
             if s["type"] == "blindtest":
-                data = {"chansons": items, "duree_extrait": s.get("duree_extrait", DUREES["blindtest"])}
-                etapes.append(dict(base, id=s["id"] + "-jeu", kind="blindtest", titre="%s — blind-test" % s["id"],
-                                   phases=_phases("blindtest", data), duree=data["duree_extrait"], data=data))
+                taille = s.get("liste_taille") or len(items) or 1   # « liste_taille » : une écoute par liste de N chansons
+                listes = [items[i:i + taille] for i in range(0, len(items), taille)] or [[]]
+                for k, chansons in enumerate(listes, 1):
+                    data = {"chansons": chansons, "duree_extrait": s.get("duree_extrait", DUREES["blindtest"])}
+                    etapes.append(dict(base, id=s["id"] + "-jeu" + ("" if k == 1 else "-%d" % k), kind="blindtest",
+                                       titre="%s — blind-test%s" % (s["id"], " (liste %d)" % k if len(listes) > 1 else ""),
+                                       phases=_phases("blindtest", data), duree=data["duree_extrait"], data=data))
                 continue
             for n, el in enumerate(items, 1):
                 kind = el.get("type", s["type"])

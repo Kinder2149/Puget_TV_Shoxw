@@ -8,7 +8,7 @@ import serveur
 
 class ParcoursComplet(unittest.TestCase):
     def test_emission_exemple_de_bout_en_bout(self):
-        with serveur_de_test(serveur.DOSSIER_CONTENU) as (url, regie, _), navigateur() as b:
+        with serveur_de_test(serveur.DOSSIER_EXEMPLE) as (url, regie, _), navigateur() as b:
             erreurs = []
             tv = b.new_page(viewport={"width": 1920, "height": 1080}); tel = b.new_page(viewport={"width": 390, "height": 900})
             for p in (tv, tel):

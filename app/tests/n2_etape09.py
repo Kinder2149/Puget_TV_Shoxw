@@ -17,7 +17,7 @@ def jouer_manche(tel, choix):
 
 class N2Etape9(unittest.TestCase):
     def test_finale_complete(self):
-        with serveur_de_test(serveur.DOSSIER_CONTENU) as (url, regie, _), navigateur() as b:
+        with serveur_de_test(serveur.DOSSIER_EXEMPLE) as (url, regie, _), navigateur() as b:
             tv = b.new_page(viewport={"width": 1920, "height": 1080}); tel = b.new_page(viewport={"width": 390, "height": 900})
             tv.goto(url + "/tv/"); tel.goto(url + "/telecommande/")
             api(url, {"type": "aller", "etape": idx(url, "finale-intro")})

@@ -11,7 +11,7 @@ def idx(url, id_):
 
 class N2Etape7(unittest.TestCase):
     def test_sons_et_extraits(self):
-        with serveur_de_test(serveur.DOSSIER_CONTENU) as (url, regie, _), navigateur() as b:
+        with serveur_de_test(serveur.DOSSIER_EXEMPLE) as (url, regie, _), navigateur() as b:
             tv = b.new_page(viewport={"width": 1920, "height": 1080}); tel = b.new_page(viewport={"width": 390, "height": 800})
             tv.goto(url + "/tv/"); tel.goto(url + "/telecommande/")
             api(url, {"type": "aller", "etape": idx(url, "1.1-1")})
@@ -33,9 +33,9 @@ class N2Etape7(unittest.TestCase):
     def test_blind_test_enchainement_automatique_puis_correction(self):
         tmp = tempfile.mkdtemp()
         try:
-            for f in os.listdir(serveur.DOSSIER_CONTENU):
+            for f in os.listdir(serveur.DOSSIER_EXEMPLE):
                 if f.endswith(".json"):
-                    shutil.copy(os.path.join(serveur.DOSSIER_CONTENU, f), tmp)
+                    shutil.copy(os.path.join(serveur.DOSSIER_EXEMPLE, f), tmp)
             ch = os.path.join(tmp, "05-musique.json")
             d = json.load(open(ch, encoding="utf-8"))
             d["sequences"][2]["duree_extrait"] = 1          # 10 chansons de 1 s pour le test
