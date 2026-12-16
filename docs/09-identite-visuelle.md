@@ -45,7 +45,9 @@ Modèle fin `gemini-3.1-flash-image` 2K ; prompts dans `assets/visuels/essais/` 
 | `assets/visuels/04-motif-burger.png` | Motif Burger Quiz (burger) | ✅ validé le 2026-12-16 |
 | `assets/visuels/04-motif-references.png` | Motif Références (loupe) | ✅ validé le 2026-12-16 |
 | `assets/visuels/04-motif-culture.png` | Motif Culture (globe et livre) | ✅ validé le 2026-12-16 |
-| `assets/visuels/04-motif-musique.png` | Motif Musique (note et disque) | 🟡 proposé |
+| `assets/visuels/04-motif-musique.png` | Motif Musique (note et disque) | 🟡 proposé (Kinder la jugera avec les deux dernières) |
+| `assets/visuels/04-motif-finale.png` | Motif Grande Finale (étoile et billets) | 🟡 proposé |
+| `assets/finale/gains.png` | Image des gains de la finale | 🟡 proposé |
 
 ## Kit joueur (piste acceptée, contenu non figé)
 1. Présentation officielle · 2. Carte de joueur · 3. Fiche humoristique · 4. Identité de classement · 5. Badge personnel.
