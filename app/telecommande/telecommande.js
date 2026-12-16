@@ -158,6 +158,16 @@ PANNEAUX.finale_fin = (e, ph, vue) => bloc('Résultat de la finale', `<div class
   <button class="big" ${act({ type: 'finale_appliquer' })} data-testid="finale-appliquer">${vue.etat.finale && vue.etat.finale.appliquee ? '✔ Points ajoutés (recalculer)' : '🏆 Ajouter les points au classement'}</button>`);
 PANNEAUX.cloture = () => bloc('Clôture', '<div class="liste">Classement final à la TV. Remise des prix, générique de fin.</div>');
 
+// --- noms des équipes : renommer en direct (le nom change aussi à la TV)
+function panneauNoms(vue) {
+  const champ = (eq) => `<label class="saisie ${eq}">${eq === 'rouge' ? 'Équipe rouge' : 'Équipe turquoise'}
+    <input type="text" maxlength="24" enterkeyhint="done" data-testid="nom-${eq}" value="${esc(vue.equipes[eq])}"
+      onchange="Regie.agir({type:'renommer',equipe:'${eq}',nom:this.value})"></label>`;
+  return bloc('Noms des équipes', `<div class="rangee">${champ('rouge')}${champ('turquoise')}</div>
+    <div class="liste">Écrire le nom, valider : il change à la TV. Vider le champ = nom d'origine.</div>`);
+}
+PANNEAUX.lancement = (e, ph, vue) => panneauNoms(vue);
+
 // --- conducteur : sauter ou revenir à n'importe quelle séquence (D12)
 let conducteurOuvert = false;
 function panneauConducteur(vue) {
@@ -220,7 +230,7 @@ function rendre(vue) {
   const avec = !['lancement', 'essai'].includes(e.kind);
   const z = (nom, html) => `<div class="z z-${nom}">${html}</div>`;
   $cmd.innerHTML = z('etape', f ? f(e, p.phase, vue) : '') + (avec ? z('pad', panneauScores(e, vue)) : '') + z('ensuite', panneauEnsuite(vue))
-    + (e.kind === 'essai' ? '' : z('sons', PANNEAU_SONS)) + z('cond', panneauConducteur(vue));
+    + (e.kind === 'essai' ? '' : z('sons', PANNEAU_SONS)) + z('cond', (e.kind === 'lancement' ? '' : panneauNoms(vue)) + panneauConducteur(vue));
   $hs.innerHTML = ['rouge', 'turquoise'].map((q) => `<span class="hs ${q}" data-testid="hs-${q}">${esc(vue.equipes[q])} <b>${vue.scores.total[q]}</b></span>`).join('');
   $suiv.textContent = ['qcm', 'ouverte', 'pieges', 'reference', 'plusmoins'].includes(e.kind) && p.phase === 0 ? 'Révéler la réponse ▶' : 'Suivant ▶';
 }

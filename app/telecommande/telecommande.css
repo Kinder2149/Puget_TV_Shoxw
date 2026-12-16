@@ -57,7 +57,7 @@ header { position: sticky; top: 0; z-index: 5; flex-wrap: wrap; }
 .pad .rangee button.bonus { flex: 1; padding: 10px 4px; }
 .ensuite { padding: 6px 0; border-top: 1px solid rgba(255,255,255,.12); } .ensuite:first-child { border-top: 0; }
 .ensuite.plus-loin { opacity: .6; }
-.saisie input { font-size: 32px; text-align: center; }
+.saisie input { font-size: 28px; text-align: center; }
 /* Tablette en paysage ou grand écran : trois colonnes, tout visible sans défiler */
 @media (min-width: 900px) {
   #commandes { display: grid; grid-template-columns: 1.3fr 1fr 1fr; grid-template-areas: "etape pad sons" "ensuite pad cond"; gap: 0 14px; align-content: start; }

@@ -86,7 +86,7 @@ class Regie:
         return {
             "etat": self.etat,
             "conducteur": self.conducteur,
-            "equipes": self.equipes,
+            "equipes": {**self.equipes, **self.etat.get("noms", {})},
             "scores": moteur.calculer_scores(self.etat),
             "finale": moteur.finale_vue(self.etat),
             "serveur_ms": maintenant_ms(),
@@ -102,7 +102,21 @@ class Regie:
                 self.version += 1
                 self.verrou.notify_all()
                 return self.vue()
-            self.etat = moteur.appliquer(self.etat, action, self.conducteur, maintenant_ms())
+            if action.get("type") == "renommer":   # renommer une équipe en direct (vide = nom d'origine)
+                if action.get("equipe") not in ("rouge", "turquoise"):
+                    raise ValueError("équipe inconnue")
+                nom = str(action.get("nom", "")).strip()[:24]
+                noms = dict(self.etat.get("noms", {}))
+                if nom and nom != self.equipes[action["equipe"]]:
+                    noms[action["equipe"]] = nom
+                else:
+                    noms.pop(action["equipe"], None)
+                self.etat = {**self.etat, "noms": noms}
+            else:
+                noms = self.etat.get("noms")
+                self.etat = moteur.appliquer(self.etat, action, self.conducteur, maintenant_ms())
+                if noms and action.get("type") != "raz":
+                    self.etat["noms"] = noms
             self._sauver()
             self.version += 1
             self.verrou.notify_all()
