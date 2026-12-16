@@ -1,6 +1,6 @@
 # Plan — Mission « Visuels de l'émission » (Hermès Image)
 
-> 💡 **Proposé le 2026-12-16 — en attente de validation de Kinder** (phase 4, Plan). Rien n'est lancé tant que Kinder n'a pas écrit « je valide » (R7).
+> ✅ **Plan et critères validés par Kinder le 2026-12-16** (« Je valide », répartition IA / CSS comprise). Statut de la mission : **Plan prêt** (R7).
 > Sources : `assets/visuels/DA-figee.md` (D89, fait foi pour le style), `contenu/A-PRODUIRE.md` (images du contenu), `V:\DEV\PROJETS\applications_web\Hermès\serveur\agents\images\` (l'agent).
 
 ## 1. L'outil : l'agent « Images » de bigbertha
@@ -51,3 +51,16 @@ Kinder ouvre `assets/visuels/` et `assets/images/` et voit : le logo, les 6 moti
 - Sons et extraits musicaux (52 fichiers) : autre chaîne, droits à vérifier.
 - Portraits des joueurs (photos à fournir), photos de Dijon (Q17).
 - Les anciens prompts `docs/prompts/02` à `06` décrivent la V1 (projecteurs, halos, reflets) : **contraires à la V2** (« sans lueur, sans dégradé »). Ils ne sont plus à utiliser ; l'étape 1 écrit le bloc de direction artistique V2 qui les remplace.
+
+## 7. Prompt de lancement du chantier
+À coller dans une conversation neuve (Sonnet), dossier `V:\DEV\PROJETS\applications_web\Puget_TV_Show`.
+
+```
+CHANTIER — Puget TV Show — Visuels de l'émission (Hermès Image)
+Tu es la mère du chantier. Lis V:\DEV\METHODO\3_CHANTIER.md, puis le bloc STATUT de V:\DEV\PROJETS\applications_web\Puget_TV_Show\PROJET_CONTEXTE.md et le dernier état du CHANGELOG.
+Plan et critères validés par Kinder : docs/plan-visuels.md, le 2026-12-16
+Critère de fin de mission (vérifiable à l'écran) : Kinder ouvre assets/visuels/ et assets/images/ et voit le logo, les 6 motifs d'univers, l'image des gains et les images du contenu retenues, au bon format, chacune marquée ✅ par lui dans le tableau de docs/09-identite-visuelle.md ; les images non retenues sont notées « abandonnées » ou « reportées ».
+Points d'intervention de Kinder prévus au plan : étape 1 (choix du modèle), étape 2 (logo), étape 3 (validation de chaque image), étape 4 (image + questions), étape 5 (style des pastiches avant lancement), étape 6 (validation finale).
+Particularités de cette mission : projet sans code applicatif (script d'outil seulement) ; agent à piloter : profil `images` de bigbertha, par `ssh -i C:\Users\vcout\.ssh\id_lbb_25519 val@bigbertha` puis `hermes -p images chat -q … --oneshot` (mode d'emploi : V:\DEV\PROJETS\applications_web\Hermès\FICHE_SERVEUR.md et serveur/agents/images/SOUL.md) ; le prompt envoyé à l'agent embarque toute la DA (assets/visuels/DA-figee.md), l'agent n'a aucune mémoire ; ne pas utiliser les anciens prompts docs/prompts/02 à 06 (V1) ; clé plafonnée à 1 $ par jour, noter le coût réel de chaque image ; couper NordVPN s'il est actif ; ne rien modifier sur le serveur ; ne pas toucher à app/ (l'intégration CSS est une mission de code séparée) ; commit et envoi sur GitHub à chaque image validée.
+Vérifie que le statut est « Plan prêt », puis avance seul.
+```

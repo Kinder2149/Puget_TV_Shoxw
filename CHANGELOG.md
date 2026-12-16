@@ -1,5 +1,6 @@
 # CHANGELOG — PUGET TV SHOW
 
+- 2026-12-16 — **Mission « Visuels de l'émission (Hermès Image) » : plan validé par Kinder, statut Plan prêt.** 6 étapes (essai des modèles, logo, motifs d'univers et gains, 8 images chargées, 19 références, clôture) ; IA pour les illustrations, CSS pour fonds et écrans ; plan et prompt de lancement dans `docs/plan-visuels.md`.
 - 2026-12-16 — **Clôture de la session de travail** : régie vérifiée (8/8), contenu validé et converti en JSON (D90), direction artistique V2 figée (D89), textes d'animation proposés, missions visuelles en attente de l'agent Hermès Image ; point de reprise détaillé dans `PROJET_CONTEXTE.md` (bloc STATUT).
 - 2026-12-16 — Direction artistique V2 « Diner pop + Cassette VHS » figée (D89) : `assets/visuels/DA-figee.md`.
 - 2026-12-16 — **Vrai contenu dans la régie** : les 5 brouillons validés (D90) convertis en JSON (`contenu/01…05`, 15 séquences, 4.2 `a_definir`), émission d'exemple conservée dans `contenu/exemple/` (`lancer_exemple.bat`), liste des fichiers à produire dans `contenu/A-PRODUIRE.md`, repères « image / extrait à venir » à la TV.

@@ -13,20 +13,22 @@
 
 ```
 STATUT DU PROJET : Actif
-MISSION : Application de régie et contenu — Close côté code et texte (vérifiée 8 critères sur 8, banc N3 vert 109 tests) ; reste le test de Kinder sur la TV
+MISSION : Application de régie et contenu — En attente de ton test
+MISSION : Visuels de l'émission (Hermès Image) — Plan prêt
+ÉTAPE : 1/6 — Chaîne de génération et essai comparatif des deux modèles — S — À faire
 CAPTURE : sur le PC branché à la TV en HDMI, lancer app\lancer_regie.bat, ouvrir la télécommande sur le téléphone, dérouler la vraie émission — regarder : écrans, scores, chronos, sons, finale, classement final, reprise après rechargement de la TV (émission d'exemple : app\lancer_exemple.bat)
-PHASE : Clôture
+PHASE : Plan prêt (visuels) · Clôture (régie)
 REPRISE
-  Fait : conception complète ; application de régie construite et vérifiée par une autre session ; contenu des 5 univers rédigé, vérifié par recherche web, validé (D90) et converti en JSON (15 séquences) ; textes d'animation proposés (docs/animation/) ; direction artistique V2 « Diner pop + Cassette VHS » figée (D89, assets/visuels/DA-figee.md)
+  Fait : conception complète ; régie construite, vérifiée 8/8, poussée sur main ; contenu des 5 univers validé (D90) et converti en JSON ; textes d'animation proposés ; direction artistique V2 figée (D89) ; plan « Visuels de l'émission » validé par Kinder le 2026-12-16 (docs/plan-visuels.md) ; connexion à bigbertha vérifiée depuis le PC fixe, agent `images` en service
   Reste, dans l'ordre :
-   1. Test de Kinder sur la vraie TV (HDMI, téléphone, pare-feu « réseau privé », son audible) — avant le 22/12
-   2. Visuels : 12 visuels listés dans assets/visuels/DA-figee.md §7, à produire par l'agent « Hermès Image » (bigbertha). Bloqué : serveur injoignable depuis le PC portable ; il faut ajouter la clé publique ~/.ssh/id_lbb_25519.pub (commentaire pc001-portable) au serveur depuis le PC fixe, puis `ssh bigbertha`. Ensuite brancher les visuels dans app/commun/charte.css (mission de code séparée)
-   3. Fichiers à produire ou trouver : 27 images et 52 sons (liste : contenu/A-PRODUIRE.md ; droits des extraits musicaux à vérifier) ; l'application affiche « à venir » tant qu'ils manquent
+   1. Chantier « Visuels » (6 étapes, docs/plan-visuels.md) : essai des 2 modèles, logo, 6 motifs d'univers + gains, 8 images chargées, 19 références, clôture ; étapes 1 à 3 visées avant le 18/12. Ensuite : mission de code séparée pour brancher les visuels et le style V2 dans app/commun/charte.css (fonds, écrans, scores, VHS en CSS)
+   2. Test de Kinder sur la vraie TV (HDMI, téléphone, pare-feu « réseau privé », son audible) — avant le 22/12
+   3. Fichiers à produire ou trouver : 52 sons (liste : contenu/A-PRODUIRE.md ; droits des extraits musicaux à vérifier) ; les 27 images sont prises par le chantier Visuels ; l'application affiche « à venir » tant qu'un fichier manque
    4. À trancher par Kinder : Q20 noms d'équipes (paires dans docs/animation/01-ouverture.md) ; joker intergénérationnel de 1.3 (consulter l'équipe adverse ou faire intervenir quelqu'un d'autre : règle et barème à aligner) ; prix spéciaux de clôture oui/non ; Q17 règle de Dijon (sinon 4.2 reste « Bientôt » et on la saute)
    5. Contrôler les ⚠ restants (D90) ; relire les textes d'animation ; deux éléments « égal » de Plus ou moins (K41P-19, K41P-20) non convertis car le validateur n'accepte que plus/moins
    6. Finitions mineures de la vérification : « Victoire de l'équipe rouge », point de connexion turquoise (pas vert), barre des scores absente des écrans de lancement, de présentation de la finale et de 4.2
    7. Répétition générale le 23/12 sur la vraie TV (chrono des textes lus, ouverture de 5 min)
-  Prochaine action : test de Kinder sur la TV (point 1)
+  Prochaine action : lancer le chantier « Visuels » dans une conversation neuve avec le prompt de docs/plan-visuels.md §7 (étape 1 : script de génération, 2 images du motif « clap », une par modèle)
   Branche : main — Kinder2149/Puget_TV_Shoxw
   Date : 2026-12-16
 SERVICES : section 2
