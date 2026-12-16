@@ -41,7 +41,8 @@ Modèle fin `gemini-3.1-flash-image` 2K ; prompts dans `assets/visuels/essais/` 
 | Fichier | Visuel | Statut |
 |---|---|---|
 | `assets/visuels/01-logo.png` | Logo | ✅ validé le 2026-12-16 |
-| `assets/visuels/04-motif-cinema.png` | Motif Cinéma (clap) | 🟡 proposé |
+| `assets/visuels/04-motif-cinema.png` | Motif Cinéma (clap) | ✅ validé le 2026-12-16 (référence de style, D70) |
+| `assets/visuels/04-motif-burger.png` | Motif Burger Quiz (burger) | 🟡 proposé |
 
 ## Kit joueur (piste acceptée, contenu non figé)
 1. Présentation officielle · 2. Carte de joueur · 3. Fiche humoristique · 4. Identité de classement · 5. Badge personnel.

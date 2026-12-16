@@ -1,5 +1,7 @@
 # CHANGELOG — PUGET TV SHOW
 
+- 2026-12-16 — Visuels : clap validé par Kinder (référence de style, D70) ; motif Burger Quiz proposé (`04-motif-burger.png`).
+
 - 2026-12-16 — Visuels : logo A validé par Kinder (`assets/visuels/01-logo.png`) ; étape 3 : motif Cinéma (clap) proposé, en attente de validation.
 
 - 2026-12-16 — Visuels, étape 2 : aucun logo existant ; 3 propositions (A cartouches, B téléviseur, C badge diner), coût 0,30 $ ; modèle fin choisi par Kinder pour logo, motifs et gains.
