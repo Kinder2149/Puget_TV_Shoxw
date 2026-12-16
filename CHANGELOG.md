@@ -1,5 +1,7 @@
 # CHANGELOG — PUGET TV SHOW
 
+- 2026-12-16 — **Relais** : décisions D92 (joker de 1.3, 2 points) et D93 (prix spéciaux supprimés) ; revue du contenu en cours, reste Q17 Dijon.
+
 - 2026-12-16 — **Q20 tranchée** : noms d'équipes par défaut inchangés, bouton « Renommer » sur la télécommande (au lancement et dans le conducteur), le nom change aussi à la TV ; banc N3 110 tests verts.
 
 - 2026-12-16 — **Télécommande v2** : scores en haut, pad de points par équipe, bloc « Ensuite », bouton Suivant explicite, trois colonnes sur tablette ; feuille de route révisée (vue présentateur, revue du contenu, recherche d'images, sons, polices, puis test sur la vraie TV) ; test de recherche Hermès conservé dans docs/.
