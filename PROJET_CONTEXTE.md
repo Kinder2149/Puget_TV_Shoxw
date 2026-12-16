@@ -14,10 +14,10 @@
 ```
 STATUT DU PROJET : Actif
 MISSION : Application de régie et contenu — En attente de ton test
-MISSION : Visuels de l'émission (Hermès Image) — Close côté images (vérification finale OK le 2026-12-16 ; en attente de la validation écrite de Kinder pour fermer)
-ÉTAPE : 6/6 — clôture — H — 27 images du contenu ✅ + logo, motifs, gains ✅
+MISSION : Visuels de l'émission (Hermès Image) — Close (validée par Kinder le 2026-12-16)
+ÉTAPE : — (mission close)
 CAPTURE : sur le PC branché à la TV en HDMI, lancer app\lancer_regie.bat, ouvrir la télécommande sur le téléphone, dérouler la vraie émission — regarder : écrans, scores, chronos, sons, finale, classement final, reprise après rechargement de la TV (émission d'exemple : app\lancer_exemple.bat)
-PHASE : Plan prêt (visuels) · Clôture (régie)
+PHASE : Clôture (régie) · Visuels clos
 REPRISE
   Fait : conception complète ; régie construite, vérifiée 8/8, poussée sur main ; contenu des 5 univers validé (D90) et converti en JSON ; textes d'animation proposés ; direction artistique V2 figée (D89) ; plan « Visuels de l'émission » validé par Kinder le 2026-12-16 (docs/plan-visuels.md) ; connexion à bigbertha vérifiée depuis le PC fixe, agent `images` en service ; chantier Visuels : étapes 1 à 3 closes (modèle fin choisi, logo A, 6 motifs d'univers et gains : 8 images ✅ validées par Kinder), étape 4 : 8 images « Ouvrez bien les yeux » faites en 🟡 (plafond de la clé : 2 $ par jour, relevé par Kinder le 16/12)
   Reste, dans l'ordre :
@@ -28,7 +28,7 @@ REPRISE
    5. Contrôler les ⚠ restants (D90) ; relire les textes d'animation ; deux éléments « égal » de Plus ou moins (K41P-19, K41P-20) non convertis car le validateur n'accepte que plus/moins
    6. Finitions mineures de la vérification : « Victoire de l'équipe rouge », point de connexion turquoise (pas vert), barre des scores absente des écrans de lancement, de présentation de la finale et de 4.2
    7. Répétition générale le 23/12 sur la vraie TV (chrono des textes lus, ouverture de 5 min)
-  Mission Visuels : 27 images du contenu (8 en 2.3, 19 en 3.1) + logo + 6 motifs + gains, tous ✅ validés par Kinder le 2026-12-16 ; questions 2.3 ajustées ; A-PRODUIRE et CHANGELOG à jour. Prochaine action : vérification finale par une session neuve (R9), puis mission de code « brancher les visuels et le style V2 dans app/commun/charte.css ».
+  Mission Visuels CLOSE le 2026-12-16 (27 images du contenu + logo + 6 motifs + gains ✅, vérification finale OK). Prochaine action : mission de code « brancher les visuels et le style V2 dans app/commun/charte.css » ; puis les 52 sons ; test de Kinder sur la vraie TV avant le 22/12.
   Branche : main — Kinder2149/Puget_TV_Shoxw
   Date : 2026-12-16
 SERVICES : section 2
