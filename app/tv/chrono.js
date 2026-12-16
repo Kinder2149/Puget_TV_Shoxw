@@ -18,6 +18,8 @@ function chronoHTML(etape, nom, vue, classe = '') {
   return `<div class="chrono ${classe}" data-cle="${cle}" data-total="${total}" data-testid="chrono-${nom}" data-ms="${Math.round(ms)}">${formatChrono(ms)}</div>`;
 }
 
+const dejaSonne = new Set();
+
 function tic() {
   const vue = Regie.vue;
   if (!vue) return;
@@ -30,6 +32,8 @@ function tic() {
     el.classList.toggle('fini', ms <= 0);
     const c = vue.etat.chronos && vue.etat.chronos[el.dataset.cle];
     el.classList.toggle('actif', !!(c && c.depuis != null && ms > 0));
+    if (ms > 0) dejaSonne.delete(el.dataset.cle);
+    else if (c && c.depuis != null && !dejaSonne.has(el.dataset.cle)) { dejaSonne.add(el.dataset.cle); Son.jouer('fin'); }   // temps écoulé
   });
 }
 setInterval(tic, 100);

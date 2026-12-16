@@ -25,3 +25,4 @@ button.discret { background: transparent; color: var(--ivoire); font-size: 14px;
 .saisie { flex: 1; font-size: 14px; display: block; } .saisie input { width: 100%; font-size: 24px; padding: 10px; border-radius: 8px; border: 0; margin-top: 4px; }
 .saisie.rouge { border-left: 6px solid var(--rouge); padding-left: 8px; } .saisie.turquoise { border-left: 6px solid var(--turq); padding-left: 8px; }
 button.big { width: 100%; margin-top: 10px; border: 0; border-radius: 10px; padding: 14px; font-size: 17px; font-weight: 700; background: var(--or); color: var(--nuit); }
+button.petit { border: 0; border-radius: 8px; padding: 6px 12px; font-size: 16px; background: var(--ivoire); }

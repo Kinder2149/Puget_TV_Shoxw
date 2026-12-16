@@ -121,3 +121,35 @@ RENDUS.timeline = (e, ph, vue) => {
       ? `<div class="carte-tl revelee" data-testid="carte-revelee"><div class="annee">${esc(c.annee)}</div>${esc(c.texte)}</div>`
       : `<div class="carte-tl cachee" data-testid="carte-cachee">?</div>`).join('')}</div>`;
 };
+
+// ---------------------------------------------------------------- musique (étape 7)
+const equaliseur = '<div class="egaliseur"><i></i><i></i><i></i><i></i><i></i></div>';
+
+RENDUS.quiz_musical = (e, ph, vue) => {
+  const d = e.data, m = (vue.etat.musique && vue.etat.musique[e.id]) || { i: -1, revele: false };
+  const x = m.i >= 0 ? d.extraits[m.i] : null;
+  const jouant = vue.etat.son && vue.etat.son.nom === 'extrait' && x;
+  return `${badgeEquipe(d.equipe, vue)}<div class="surtitre">Quiz musical</div>
+    ${jouant ? equaliseur : '<div class="titre-grand" style="font-size:70px">Prêts ? Écoutez !</div>'}
+    <div class="question-grande" data-testid="extrait-info">${x ? (m.revele ? esc(x.interprete) + ' — ' + esc(x.titre) : 'Extrait ' + (m.i + 1) + ' / ' + d.extraits.length) : ''}</div>
+    ${chronoHTML(e, 'principal', vue, 'grand')}${compteurHTML(e, vue, 'Extraits trouvés')}`;
+};
+
+RENDUS.blindtest = (e, ph, vue) => {
+  const d = e.data, n = d.chansons.length;
+  if (ph === 0) return `<div class="surtitre">Blind-test mémoire</div><h1 class="titre-grand">${n} chansons d'affilée</h1>
+    <div class="sous-titre">Papier, crayon : notez les titres <b>dans l'ordre</b></div>`;
+  if (ph === 1) {
+    const b = vue.etat.blind && vue.etat.blind[e.id];
+    const ecoule = b && b.depuis != null ? (Regie.maintenant() - b.depuis) / 1000 : null;
+    const i = ecoule == null ? null : Math.floor(ecoule / d.duree_extrait);
+    if (i != null && i < n) return `<div class="surtitre">Blind-test mémoire</div>${equaliseur}
+      <div class="gros-numero" data-testid="piste">${i + 1}<small> / ${n}</small></div>
+      <div class="barre-prog"><div data-blind-barre="${e.id}" style="width:${100 * ecoule / (n * d.duree_extrait)}%"></div></div>`;
+    return `<div class="surtitre">Blind-test mémoire</div>
+      <h1 class="titre-grand" data-testid="blind-etat">${ecoule != null ? 'Terminé ! Rendez vos feuilles.' : 'Prêts ?'}</h1>`;
+  }
+  const k = ph - 1;   // corrections : 1 chanson révélée par phase
+  return `<div class="surtitre">Correction — titre par titre</div>
+    <div class="liste-corr" data-testid="correction">${d.chansons.map((c, i) => `<div class="${i < k ? '' : 'cache'}" data-testid="${i < k ? 'corr-vue' : 'corr-cachee'}"><b>${i + 1}.</b>${i < k ? esc(c.interprete) + ' — ' + esc(c.titre) : '?'}</div>`).join('')}</div>`;
+};

@@ -105,6 +105,34 @@ PANNEAUX.timeline = (e, ph, vue) => bloc('Timeline — ' + esc(e.data.titre),
    <div class="liste">${ph === 0 ? 'Les équipes ont 60 s. Suivant ▶ révèle les cartes une à une.' : `${ph}/5 cartes révélées`}</div>`) +
   (ph === 0 ? panneauChrono(e, vue, false) : '');
 
+// --- sons et musique (étape 7)
+PANNEAUX.quiz_musical = (e, ph, vue) => {
+  const m = (vue.etat.musique && vue.etat.musique[e.id]) || { i: -1, revele: false };
+  return panneauChrono(e, vue, true, 'Extraits trouvés') + bloc('Extraits — ' + (e.data.equipe || ''),
+    `<div class="rangee"><button class="fort" ${act({ type: 'extrait_suivant' })} data-testid="extrait-suivant">▶ Extrait suivant</button>
+      <button ${act({ type: 'extrait_reveler' })} data-testid="extrait-reveler">${m.revele ? 'Masquer' : 'Révéler'} le titre</button></div>` +
+    e.data.extraits.map((x, i) => `<div class="liste ${i === m.i ? 'fort' : ''}">
+      <button class="petit" ${act({ type: 'extrait_jouer', i })} data-testid="extrait-${i}">▶</button> ${i + 1}. ${esc(x.interprete)} — ${esc(x.titre)}</div>`).join(''));
+};
+PANNEAUX.blindtest = (e, ph, vue) => {
+  const b = vue.etat.blind && vue.etat.blind[e.id], marche = b && b.depuis != null;
+  const n = e.data.chansons.length;
+  if (ph === 0) return bloc('Blind-test', `<div class="liste">${n} chansons de ${e.data.duree_extrait} s. Suivant ▶ pour préparer l'écoute.</div>`);
+  if (ph === 1) return bloc('Blind-test — écoute', `<div class="rangee">
+      <button class="fort" ${act({ type: marche ? 'blind_arreter' : 'blind_lancer' })} data-testid="blind-bascule">${marche ? '⏹ Arrêter' : '▶ Lancer les ' + n + ' chansons'}</button></div>
+      <div class="liste">Les chansons s'enchaînent seules. Quand c'est fini : Suivant ▶ pour corriger.</div>`);
+  const k = ph - 2, c = e.data.chansons[k];
+  return bloc(`Correction ${k + 1}/${n}`, `<div class="liste fort">${esc(c.interprete)} — ${esc(c.titre)}</div><div class="liste">Suivant ▶ révèle la chanson suivante.</div>`);
+};
+
+const PANNEAU_SONS = `<section class="bloc"><h3>Sons</h3><div class="rangee">
+  <button ${act({ type: 'son_jouer', nom: 'bonne' })} data-testid="son-bonne">👍 Bonne</button>
+  <button ${act({ type: 'son_jouer', nom: 'mauvaise' })} data-testid="son-mauvaise">👎 Mauvaise</button>
+  <button ${act({ type: 'son_jouer', nom: 'jingle' })} data-testid="son-jingle">🎺 Jingle</button>
+  <button ${act({ type: 'son_jouer', nom: 'fanfare' })} data-testid="son-fanfare">🎉 Fanfare</button>
+  <button ${act({ type: 'son_jouer', nom: 'applaudissements' })} data-testid="son-applaudissements">👏</button>
+  <button ${act({ type: 'son_stop' })} data-testid="son-stop">⏹ Stop</button></div></section>`;
+
 function panneauScores(e, vue) {
   const pts = e.points || 1;
   const ligne = (eq) => {
@@ -133,7 +161,7 @@ function rendre(vue) {
   $pos.textContent = `${p.etape + 1}/${vue.conducteur.length} — ${e.titre}`;
   const f = PANNEAUX[e.kind];
   const sansScores = ['lancement', 'essai'].includes(e.kind);
-  $cmd.innerHTML = (f ? f(e, p.phase, vue) : '') + (sansScores ? '' : panneauScores(e, vue));
+  $cmd.innerHTML = (f ? f(e, p.phase, vue) : '') + (sansScores ? '' : panneauScores(e, vue)) + (e.kind === 'essai' ? '' : PANNEAU_SONS);
 }
 Regie.surChangement(rendre);
 setInterval(() => { // le chrono du téléphone avance sans nouvelle donnée du serveur

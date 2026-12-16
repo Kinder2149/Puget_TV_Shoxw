@@ -175,6 +175,60 @@ def _action_estimation(etat, action, conducteur, t):
             _ajouter_points(etat, conducteur, {"equipe": eq, "delta": 4 if exact else 2}, "points")
 
 
+# ---------------------------------------------------------------- sons et musique (étape 7)
+# etat["son"] = {"seq", "nom", "src"} : la TV joue le son quand `seq` change ("stop" = silence).
+# etat["musique"][id d'étape] = {"i": extrait en cours, "revele": bool}  (5.1)
+# etat["blind"][id d'étape] = {"depuis": heure serveur de lancement | None}  (5.3)
+SONS = ("jingle", "fanfare", "bonne", "mauvaise", "applaudissements")
+
+
+def _son(etat, nom, src=None):
+    etat["son"] = {"seq": etat.get("son", {}).get("seq", 0) + 1, "nom": nom, "src": src}
+
+
+def piste_blindtest(depuis, maintenant_ms, duree_s, n):
+    """Chanson en cours dans l'enchaînement automatique : (index, décalage en secondes), ou None si fini / pas lancé."""
+    if depuis is None:
+        return None
+    ecoule = (maintenant_ms - depuis) / 1000.0
+    i = int(ecoule // duree_s)
+    if ecoule < 0 or i >= n:
+        return None
+    return i, ecoule - i * duree_s
+
+
+def _action_son(etat, action, conducteur, t, now):
+    e = _etape(conducteur, etat)
+    if t == "son_jouer":
+        if action["nom"] not in SONS:
+            raise ValueError("son inconnu : %r" % action["nom"])
+        _son(etat, action["nom"])
+    elif t == "son_stop":
+        _son(etat, "stop")
+        etat.setdefault("blind", {}).pop(e["id"], None)
+    elif t in ("extrait_jouer", "extrait_reveler", "extrait_suivant"):
+        if e["kind"] != "quiz_musical":
+            raise ValueError("pas un quiz musical")
+        m = etat.setdefault("musique", {}).setdefault(e["id"], {"i": -1, "revele": False})
+        n = len(e["data"]["extraits"])
+        if t == "extrait_reveler":
+            m["revele"] = not m["revele"]
+            return
+        i = int(action["i"]) if t == "extrait_jouer" else m["i"] + 1
+        if not 0 <= i < n:
+            raise ValueError("plus d'extrait")
+        m["i"], m["revele"] = i, False
+        _son(etat, "extrait", e["data"]["extraits"][i]["src"])
+    elif t in ("blind_lancer", "blind_arreter"):
+        if e["kind"] != "blindtest":
+            raise ValueError("pas un blind-test")
+        etat.setdefault("blind", {})[e["id"]] = {"depuis": now if t == "blind_lancer" else None}
+        if t == "blind_arreter":
+            _son(etat, "stop")
+
+
+SON_ACTIONS = ("son_jouer", "son_stop", "extrait_jouer", "extrait_reveler", "extrait_suivant", "blind_lancer", "blind_arreter")
+
 CHRONO_ACTIONS = ("chrono_regler", "chrono_demarrer", "chrono_arreter", "chrono_raz", "compteur",
                   "q43_main", "q43_valider", "q43_passer", "q43_pause")
 
@@ -207,6 +261,8 @@ def appliquer(etat, action, conducteur, maintenant_ms=0):
         suivant(etat, conducteur)
     elif t == "precedent":
         precedent(etat, conducteur)
+    elif t in SON_ACTIONS:
+        _action_son(etat, action, conducteur, t, maintenant_ms)
     elif t in ("estimation_saisir", "estimation_attribuer"):
         _action_estimation(etat, action, conducteur, t)
     elif t in CHRONO_ACTIONS:
@@ -225,6 +281,10 @@ def appliquer(etat, action, conducteur, maintenant_ms=0):
     _clamp_pos(etat, conducteur)
     if etat["pos"] != avant:
         _arreter_tous(etat, maintenant_ms)   # on quitte l'écran : plus de chrono qui court
+        if etat.get("son", {}).get("nom") == "extrait" or any(b.get("depuis") is not None for b in etat.get("blind", {}).values()):
+            _son(etat, "stop")                   # ... ni de musique qui continue
+        for b in etat.get("blind", {}).values():
+            b["depuis"] = None
         _automatismes(etat, conducteur, maintenant_ms)
     return etat
 

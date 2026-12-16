@@ -148,11 +148,20 @@ def fabrique_handler(regie, port):
                 self.send_header("Location", "/tv/")
                 self.send_header("Content-Length", "0")
                 self.end_headers()
+            elif chemin == "/favicon.ico":
+                self.send_response(204)
+                self.send_header("Content-Length", "0")
+                self.end_headers()
             elif chemin == "/api/etat":
                 self._json(regie.vue())
             elif chemin == "/api/info":
                 ip = adresse_reseau()
                 self._json({"port": port, "telecommande": "http://%s:%d/telecommande/" % (ip, port)})
+            elif chemin == "/api/sons":
+                # fichiers déposés dans assets/sons/ : ils remplacent les sons de synthèse de même nom
+                dossier = os.path.join(RACINE_PROJET, "assets", "sons")
+                fichiers = sorted(os.listdir(dossier)) if os.path.isdir(dossier) else []
+                self._json({os.path.splitext(f)[0]: "sons/" + f for f in fichiers if f.lower().endswith((".mp3", ".wav", ".ogg"))})
             elif chemin == "/api/flux":
                 self._flux()
             elif chemin.startswith("/assets/"):
