@@ -30,16 +30,16 @@
 - Joker intergénérationnel : permet de **faire intervenir quelqu'un d'autre pour répondre**, pour ne pas laisser un joueur seul sans la réponse. Texte de `02` mis à jour.
 - Finale : aucun détail de manche à écrire (Kinder connaît le jeu) ; il affiche les gains potentiels et le suivi des euros par équipe à chaque manche.
 - Égalité finale peu probable ; départage adapté sur place.
+- **Pas de récompense finale** ; la **voix off** est le présentateur lui-même, voix modifiée ; la règle de **Dijon** est repoussée à plus tard.
 - Les **6 séquences humoristiques sont gardées**, Kinder choisit sur place ; la **fausse pub** est retenue avant la finale.
 - **Pas de pause** avant la finale : on enchaîne.
 
 ❓ **Reste à trancher**
 1. **Noms d'équipes** : choisir une paire parmi celles de `01-ouverture.md` (ou autre).
 2. **Joker intergénérationnel** : la règle 1.3 (`sequences/1-cinema.md`) et le barème parlent de **consulter l'équipe adverse** (« si juste, l'équipe consultée gagne 1 »). La précision de Kinder (faire intervenir quelqu'un d'autre) est-elle un remplacement, ou le joueur de **l'autre équipe** qui répond ? À mettre à jour dans la règle et le barème si besoin.
-3. **4.2 Référence de Dijon** (Q17) : fiche conditionnelle, calée sur la piste 💡 ; sinon on saute 4.2.
-4. Cérémonie de prix spéciaux (oui/non, titres). ✅ Pas de récompense finale (Kinder, 16/12).
-5. **Voix off** distincte du présentateur (fausse pub, ouverture) : qui la fait, ou enregistrée à l'avance ?
-6. Minutage des textes lus (≈ 30 à 45 s par fiche), à vérifier en répétition le 23/12, surtout les 5 min d'ouverture.
+3. **4.2 Référence de Dijon** (Q17) : ✅ repoussée à plus tard par Kinder ; fiche conditionnelle en attendant, on saute 4.2 si la règle n'est pas prête.
+4. Cérémonie de **prix spéciaux** (titres drôles, sans récompense réelle) : oui/non ?
+5. Minutage des textes lus (≈ 30 à 45 s par fiche), à vérifier en répétition le 23/12, surtout les 5 min d'ouverture.
 
 ## Suite possible
 - Reporter dans `docs/02-decisions.md` ce que Kinder valide ; clore Q13 et Q51 dans `03-questions-ouvertes.md` si c'est le cas.

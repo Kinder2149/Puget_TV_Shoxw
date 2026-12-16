@@ -83,7 +83,7 @@ Quatre temps répétés à chaque manche :
 
 ## B2. Remise des prix (≈ 2 min)
 
-> « Pas de chèque ni de trophée ce soir : les gagnants repartent avec **la gloire**, le droit de chambrer jusqu'à l'an prochain… et **rien d'autre**. » [✅ Kinder : pas de récompense finale]
+> « Pas de trophée ce soir : la gloire, le droit de chambrer jusqu'à l'année prochaine, et les applaudissements de la famille. » [✅ Kinder : pas de récompense finale]
 > « Mais ce n'est pas tout. Comme dans toute bonne émission, il y a les **prix spéciaux**. » [Cérémonie 💡, titres ridicules : voir README]
 
 Exemples de titres 💡 (aucun décidé) :

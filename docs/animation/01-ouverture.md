@@ -17,7 +17,7 @@
 
 ## 1. Écran noir [TV : noir, tic-tac léger, 10 s]
 
-> **Voix off (ou le présentateur dans l'obscurité, ton de bande-annonce) :**
+> **Voix off (✅ Kinder : c'est lui, voix modifiée ; ton de bande-annonce) :**
 > « Ce soir… le 24 décembre… dans un salon de Bourgogne… une émission va changer votre digestion. »
 
 ## 2. Générique [TV : logo, jingle, 30 s]
