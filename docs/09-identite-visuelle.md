@@ -2,6 +2,8 @@
 
 > Travaillée dans une conversation dédiée (D70). Ce fichier suit la charte et l'avancement.
 
+> ✅ **Direction artistique V2 validée le 16/12 (D89)** : voir [../assets/visuels/DA-figee.md](../assets/visuels/DA-figee.md), qui fait foi pour le style et la liste de production. La charte ci-dessous reste valable pour les couleurs.
+
 ## Charte
 | Élément | Valeur |
 |---|---|

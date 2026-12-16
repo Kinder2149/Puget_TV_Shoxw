@@ -119,3 +119,4 @@
 | D86 | Régie = **application locale** sur le PC : une page « TV » plein écran et une page « télécommande » sur le téléphone, reliées par le Wi-Fi de la maison, sans Internet ni compte ; socle « petit serveur Python + page web » (comme Pilotage) ; contenu dans des fichiers simples modifiables sans toucher au code | ✅ 15/12 |
 | D87 | PC relié à la TV par **câble HDMI**, son par la TV ; buzzers par téléphone non retenus (buzzer-objet) | ✅ 15/12 |
 | D88 | **Pas de plan B** en cas de panne : Kinder teste en amont (répétition du 23/12) | ✅ 15/12 |
+| D89 | Direction artistique V2 « Diner pop + Cassette VHS » (aplats, ombres dures, cartouches penchés, mode VHS pour les temps forts) : [assets/visuels/DA-figee.md](../assets/visuels/DA-figee.md). V1 « Plateau 90 + Néon 80 » gardée comme secours | ✅ 16/12 |
