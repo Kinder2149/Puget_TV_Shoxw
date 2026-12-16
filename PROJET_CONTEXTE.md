@@ -15,7 +15,7 @@
 STATUT DU PROJET : Actif
 MISSION : Application de régie et contenu — En attente de ton test
 MISSION : Visuels de l'émission (Hermès Image) — Plan prêt
-ÉTAPE : 3/6 — Motifs d'univers + gains — S — logo ✅, clap ✅, burger ✅ ; loupe proposée (04-motif-references.png), en attente de validation de Kinder
+ÉTAPE : 3/6 — Motifs d'univers + gains — S — logo, clap, burger, loupe ✅ ; globe/livre proposé (04-motif-culture.png), en attente de validation de Kinder
 CAPTURE : sur le PC branché à la TV en HDMI, lancer app\lancer_regie.bat, ouvrir la télécommande sur le téléphone, dérouler la vraie émission — regarder : écrans, scores, chronos, sons, finale, classement final, reprise après rechargement de la TV (émission d'exemple : app\lancer_exemple.bat)
 PHASE : Plan prêt (visuels) · Clôture (régie)
 REPRISE
@@ -28,7 +28,7 @@ REPRISE
    5. Contrôler les ⚠ restants (D90) ; relire les textes d'animation ; deux éléments « égal » de Plus ou moins (K41P-19, K41P-20) non convertis car le validateur n'accepte que plus/moins
    6. Finitions mineures de la vérification : « Victoire de l'équipe rouge », point de connexion turquoise (pas vert), barre des scores absente des écrans de lancement, de présentation de la finale et de 4.2
    7. Répétition générale le 23/12 sur la vraie TV (chrono des textes lus, ouverture de 5 min)
-  Prochaine action : Kinder valide la loupe ; puis globe, note, étoile+billets, gains (un par un, le clap validé sert de référence, D70). Script : outils-visuels/generer_visuel.py ; coûts : outils-visuels/journal-couts.csv
+  Prochaine action : Kinder valide le globe ; puis note, étoile+billets, gains (un par un, le clap validé sert de référence, D70). Script : outils-visuels/generer_visuel.py ; coûts : outils-visuels/journal-couts.csv
   Branche : main — Kinder2149/Puget_TV_Shoxw
   Date : 2026-12-16
 SERVICES : section 2
