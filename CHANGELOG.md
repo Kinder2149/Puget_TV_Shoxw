@@ -1,5 +1,7 @@
 # CHANGELOG — PUGET TV SHOW
 
+- 2026-12-16 — Visuels : globe validé par Kinder ; motif Musique (note et disque) proposé (`04-motif-musique.png`).
+
 - 2026-12-16 — Visuels : loupe validée par Kinder ; motif Culture (globe et livre) proposé (`04-motif-culture.png`).
 
 - 2026-12-16 — Visuels : burger validé par Kinder ; motif Références (loupe) proposé (`04-motif-references.png`).
