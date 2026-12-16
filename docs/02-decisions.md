@@ -120,3 +120,4 @@
 | D87 | PC relié à la TV par **câble HDMI**, son par la TV ; buzzers par téléphone non retenus (buzzer-objet) | ✅ 15/12 |
 | D88 | **Pas de plan B** en cas de panne : Kinder teste en amont (répétition du 23/12) | ✅ 15/12 |
 | D89 | Direction artistique V2 « Diner pop + Cassette VHS » (aplats, ombres dures, cartouches penchés, mode VHS pour les temps forts) : [assets/visuels/DA-figee.md](../assets/visuels/DA-figee.md). V1 « Plateau 90 + Néon 80 » gardée comme secours | ✅ 16/12 |
+| D90 | Contenu des 5 univers (brouillons `contenu/brouillons/`, vérifiés par recherche web, centrés sur les univers de la famille) validé par Kinder après relecture ; les ⚠ restants (marches de la tour Eiffel, âge de Yoda, pain d'épices 1796, date de Burger Quiz, case « Midi les Zouzous », exemples de 5.2) restent signalés et se contrôlent avant le 23 ; le jingle « Je danse le mia » remplace celui de McDonald's | ✅ 16/12 |
