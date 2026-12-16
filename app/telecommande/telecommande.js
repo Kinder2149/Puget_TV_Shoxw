@@ -65,6 +65,27 @@ PANNEAUX.compteur = (e, ph, vue) => {
         <button ${act({ type: 'q43_pause' })} data-testid="q43-pause">⏸ Pause</button></div></section>`;
 };
 
+// --- écrans de questions (étape 5) : le maître du jeu voit la réponse, "Suivant" fait la révélation
+const bloc = (titre, html) => `<section class="bloc"><h3>${titre}</h3>${html}</section>`;
+const indice = (ph, e) => ph === 0 ? 'Suivant ▶ révèle la réponse' : 'Réponse révélée à la TV';
+
+PANNEAUX.qcm = (e, ph) => bloc('Question' + (e.data.equipe ? ' — ' + e.data.equipe : ''),
+  `<div class="liste">${esc(e.data.question)}</div><div class="liste fort" data-testid="reponse-mj">→ ${'ABCD'[e.data.bonne]}. ${esc(e.data.reponses[e.data.bonne])}</div><div class="liste">${indice(ph, e)}</div>`);
+PANNEAUX.ouverte = (e, ph) => bloc('Question' + (e.data.pouvoir ? ' — ' + esc(e.data.pouvoir) : ''),
+  `${e.data.epoque ? `<div class="liste">${esc(e.data.epoque)}</div>` : ''}<div class="liste">${esc(e.data.question)}</div><div class="liste fort" data-testid="reponse-mj">→ ${esc(e.data.reponse)}</div><div class="liste">${indice(ph, e)}</div>`);
+PANNEAUX.pieges = (e, ph) => bloc('Question piège',
+  `<div class="liste">${esc(e.data.question)}</div><div class="liste">${e.data.propositions.map(esc).join(' / ')}</div><div class="liste fort" data-testid="reponse-mj">→ ${esc(e.data.reponse)}</div><div class="liste">${indice(ph, e)}</div>`);
+PANNEAUX.reference = (e, ph) => bloc('Référence — ' + esc(e.data.mode),
+  `<div class="liste fort" data-testid="reponse-mj">→ ${esc(e.data.reponse)}</div>${e.data.epoque ? `<div class="liste">${esc(e.data.epoque)}</div>` : ''}<div class="liste">${indice(ph, e)}</div>`);
+PANNEAUX.images = (e, ph, vue) => {
+  const d = e.data, n = d.questions.length;
+  let txt;
+  if (ph === 0) txt = 'Suivant ▶ affiche l\'image ' + e.duree + ' s (le chrono part tout seul)';
+  else if (ph === 1) txt = 'Image à l\'écran… puis Suivant ▶ pour la 1re question';
+  else { const k = Math.floor((ph - 2) / 2), q = d.questions[k]; txt = `Question ${k + 1}/${n} : ${esc(q.question)}<br><b>→ ${esc(q.reponse)}</b>`; }
+  return bloc('Ouvrez bien les yeux — ' + (d.equipe || ''), `<div class="liste" data-testid="images-mj">${txt}</div>`);
+};
+
 function panneauScores(e, vue) {
   const pts = e.points || 1;
   const ligne = (eq) => {

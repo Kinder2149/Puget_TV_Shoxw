@@ -196,4 +196,15 @@ def appliquer(etat, action, conducteur, maintenant_ms=0):
     _clamp_pos(etat, conducteur)
     if etat["pos"] != avant:
         _arreter_tous(etat, maintenant_ms)   # on quitte l'écran : plus de chrono qui court
+        _automatismes(etat, conducteur, maintenant_ms)
     return etat
+
+
+def _automatismes(etat, conducteur, now):
+    """Ce qui part tout seul quand on arrive sur un écran."""
+    e = _etape(conducteur, etat)
+    if e["kind"] == "images" and etat["pos"]["phase"] == 1:
+        # 2.3 : l'image s'affiche pendant `duree` secondes (10), le chrono part aussitôt
+        c = _chrono(etat, e, "principal")
+        _regler(c, e.get("duree", 10))
+        _demarrer(c, now)
