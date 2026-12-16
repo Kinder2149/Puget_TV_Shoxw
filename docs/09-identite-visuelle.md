@@ -56,6 +56,25 @@ Modèle fin `gemini-3.1-flash-image` 2K ; prompts dans `assets/visuels/essais/` 
 | `assets/images/2.3-port-saint-tropez.png` | « Ouvrez bien les yeux » : port de Saint-Tropez | ✅ validé par Kinder le 2026-12-16 |
 | `assets/images/2.3-foret-reves-bleus.png` | « Ouvrez bien les yeux » : forêt des rêves bleus | ✅ validé par Kinder le 2026-12-16 |
 | `assets/images/2.3-rue-de-dijon.png` | « Ouvrez bien les yeux » : rue de Dijon | ✅ validé par Kinder le 2026-12-16 |
+| `assets/images/3.1-r31-s4-franklin.png` | Références 3.1 — Franklin : silhouette de tortue à casquette | 🟡 proposé (style silhouettes + indices choisi par Kinder le 2026-12-16), à valider |
+| `assets/images/3.1-r31-s5-super-mario.png` | Références 3.1 — Super Mario : casquette, moustache, pipe, champignon, pièces (personnage entier refusé par l'agent) | 🟡 proposé (style silhouettes + indices choisi par Kinder le 2026-12-16), à valider |
+| `assets/images/3.1-r31-s6-tintin.png` | Références 3.1 — Tintin : reporter à houppe, petit chien blanc, fusée à damier | 🟡 proposé (style silhouettes + indices choisi par Kinder le 2026-12-16), à valider |
+| `assets/images/3.1-r32-d1-le-roi-lion.png` | Références 3.1 — Le Roi Lion : lion sur son rocher devant le soleil | 🟡 proposé (style silhouettes + indices choisi par Kinder le 2026-12-16), à valider |
+| `assets/images/3.1-r32-d4-spirit.png` | Références 3.1 — Spirit : mustang cabré, soleil couchant | 🟡 proposé (style silhouettes + indices choisi par Kinder le 2026-12-16), à valider |
+| `assets/images/3.1-r32-d2-fort-boyard.png` | Références 3.1 — Fort Boyard : fort ovale en mer, clés, sablier | 🟡 proposé (style silhouettes + indices choisi par Kinder le 2026-12-16), à valider |
+| `assets/images/3.1-r32-d3-zouzous-midi-les-zouzous.png` | Références 3.1 — Zouzous : télé, petits animaux, horloge à midi | 🟡 proposé (style silhouettes + indices choisi par Kinder le 2026-12-16), à valider |
+| `assets/images/3.1-r32-d5-tetris.png` | Références 3.1 — Tetris : pièces qui s'empilent | 🟡 proposé (style silhouettes + indices choisi par Kinder le 2026-12-16), à valider |
+| `assets/images/3.1-r32-d8-la-marmotte.png` | Références 3.1 — La marmotte : marmotte et chocolat violet | 🟡 proposé (style silhouettes + indices choisi par Kinder le 2026-12-16), à valider |
+| `assets/images/3.1-r32-d9-tigrou.png` | Références 3.1 — Tigrou : tigre bondissant sur un ressort | 🟡 proposé (style silhouettes + indices choisi par Kinder le 2026-12-16), à valider |
+| `assets/images/3.1-r32-d10-blanche-neige-et-les-sept-nains.png` | Références 3.1 — Blanche-Neige : pomme croquée, miroir, bonnets de nains (5 visibles) | 🟡 proposé (style silhouettes + indices choisi par Kinder le 2026-12-16), à valider |
+| `assets/images/3.1-r33-3-le-rubik-s-cube.png` | Références 3.1 — Rubik's Cube | 🟡 proposé (style silhouettes + indices choisi par Kinder le 2026-12-16), à valider |
+| `assets/images/3.1-r33-4-minecraft.png` | Références 3.1 — Minecraft : personnage de blocs et pioche | 🟡 proposé (style silhouettes + indices choisi par Kinder le 2026-12-16), à valider |
+| `assets/images/3.1-r33-1-goldorak.png` | Références 3.1 — Goldorak : robot cornu, poing fusée, soucoupe | 🟡 proposé (style silhouettes + indices choisi par Kinder le 2026-12-16), à valider |
+| `assets/images/3.1-r33-5-fortnite.png` | Références 3.1 — Fortnite : personnage qui danse sous un parapluie planeur | 🟡 proposé (style silhouettes + indices choisi par Kinder le 2026-12-16), à valider |
+| `assets/images/3.1-r33-6-among-us.png` | Références 3.1 — Among Us : personnage-haricot à visière dans un vaisseau | 🟡 proposé (style silhouettes + indices choisi par Kinder le 2026-12-16), à valider |
+| `assets/images/3.1-r33-7-le-tamagotchi.png` | Références 3.1 — Tamagotchi : œuf porte-clés et animal pixel | 🟡 proposé (style silhouettes + indices choisi par Kinder le 2026-12-16), à valider |
+| `assets/images/3.1-r33-8-le-manege-enchante.png` | Références 3.1 — Le Manège enchanté : manège, chien, lapin guitariste, escargot | 🟡 proposé (style silhouettes + indices choisi par Kinder le 2026-12-16), à valider |
+| `assets/images/3.1-r33-10-dorothee.png` | Références 3.1 — Dorothée : chanteuse bouclée, micro, notes, arc-en-ciel | 🟡 proposé (style silhouettes + indices choisi par Kinder le 2026-12-16), à valider |
 
 ## Kit joueur (piste acceptée, contenu non figé)
 1. Présentation officielle · 2. Carte de joueur · 3. Fiche humoristique · 4. Identité de classement · 5. Badge personnel.
