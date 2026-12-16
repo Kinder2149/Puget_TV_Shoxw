@@ -13,14 +13,15 @@
 
 ```
 STATUT DU PROJET : Actif
-MISSION : Application de régie — En vérification
+MISSION : Application de régie — Vérifiée par une autre session (8 critères sur 8, 2026-12-16) ; reste le test de Kinder
 CAPTURE : lancer app\lancer_regie.bat sur le PC branché à la TV, ouvrir la télécommande sur le téléphone, dérouler l'émission d'exemple — regarder : écrans, scores, chronos, sons, finale, classement final, reprise après rechargement de la TV
 PHASE : Clôture
 Étape : 11/11 — Clôture — Close (implémentation) — critère : banc N3 vert, prompt de vérification rédigé, mode d'emploi en tête de app/README.md
 REPRISE
   Fait : conception complète ; application de régie construite (11 étapes, banc N3 vert : 100 tests) ; code poussé sur main
-  Reste : vérification finale par une autre session Claude (app/PROMPT_VERIFICATION.md), test de Kinder (HDMI, téléphone, pare-feu, son), contenu réel, visuels, répétition du 23
-  Prochaine action : lancer la session de vérification avec app/PROMPT_VERIFICATION.md ; Q17 (Dijon) en attente de Kinder
+  Reste : test de Kinder (HDMI, téléphone, pare-feu, son), vérification des réponses ⚠ des brouillons de contenu puis conversion en JSON, trancher les points de docs/animation/README.md, répétition du 23
+  En attente de l'agent « Hermès Image » (serveur bigbertha, injoignable depuis le PC portable : clé à ajouter au serveur depuis le PC fixe) : visuels (propositions de base à faire valider par Kinder, puis production par l'agent), image des gains de la finale, logo
+  Prochaine action : test de Kinder sur la TV ; Q17 (Dijon) en attente de Kinder
   Branche : main — Kinder2149/Puget_TV_Shoxw
   Date : 2026-12-16
 SERVICES : section 2
