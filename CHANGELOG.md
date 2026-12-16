@@ -1,4 +1,6 @@
 # CHANGELOG — PUGET TV SHOW
+
+- 2026-12-16 — Visuels, étape 2 : aucun logo existant ; 3 propositions (A cartouches, B téléviseur, C badge diner), coût 0,30 $ ; modèle fin choisi par Kinder pour logo, motifs et gains.
 - 2026-12-16 — Visuels, étape 1 : script de génération (`outils-visuels/generer_visuel.py`, journal des coûts) et essai du motif « clap » avec les deux modèles ; en attente du choix de Kinder.
 
 - 2026-12-16 — **Mission « Visuels de l'émission (Hermès Image) » : plan validé par Kinder, statut Plan prêt.** 6 étapes (essai des modèles, logo, motifs d'univers et gains, 8 images chargées, 19 références, clôture) ; IA pour les illustrations, CSS pour fonds et écrans ; plan et prompt de lancement dans `docs/plan-visuels.md`.

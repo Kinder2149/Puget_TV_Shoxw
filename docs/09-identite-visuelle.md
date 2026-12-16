@@ -24,7 +24,7 @@ Cinq univers à habiller : CINÉMA · BURGER QUIZ · RÉFÉRENCES · CULTURE · 
 
 | # | Visuel | Prompt | Statut |
 |---|---|---|---|
-| 1 | Logo PUGET TV SHOW | (conversation visuelle) | 🟡 traité, fichier à déposer (Q05) |
+| 1 | Logo PUGET TV SHOW | (conversation visuelle) | 🟡 aucun logo existant trouvé (Q05) : 3 propositions `assets/visuels/essais/logo-A/B/C.png`, choix de Kinder en attente |
 | 2 | Fond générique | [prompts/02-fond-generique.md](prompts/02-fond-generique.md) | 🟡 prompt prêt |
 | 3 | Tableau des scores | [prompts/03-tableau-scores.md](prompts/03-tableau-scores.md) | 🟡 prompt prêt (2 équipes OK) ; version finale à 4 à prévoir |
 | 4 | Annonce des points (gain / perte) | [prompts/04-annonce-points.md](prompts/04-annonce-points.md) | 🟡 prompt prêt |

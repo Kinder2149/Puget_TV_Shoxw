@@ -10,6 +10,8 @@
 - Connexion testée le 16/12 depuis ce PC : `ssh -i C:\Users\vcout\.ssh\id_lbb_25519 val@bigbertha` répond, profil `images` présent. Le blocage noté dans la fiche (PC portable) est levé côté PC fixe.
 - Claude Code pilote l'agent en ligne de commande (`hermes -p images chat -q … --oneshot`), récupère le fichier par `scp`, le passe en 1920×1080 (Pillow) et le range dans `assets/visuels/`. Kinder juge à l'écran, un visuel à la fois (DA §8).
 
+> **Choix de Kinder (2026-12-16, étape 1)** : modèle fin `google/gemini-3.1-flash-image` en 2K (≈ 0,10 $ l'image) pour le logo, les 6 motifs d'univers et l'image des gains ; modèle économique gardé pour les 27 images du contenu, sauf avis contraire. Le modèle fin est appelé directement par le module d'images de Hermès (l'agent ne permet pas de changer de modèle), sans rien modifier sur le serveur.
+
 ## 2. ⚠️ Ce que l'IA fait, et ce que le code fait mieux
 Un modèle d'image ne sait pas faire des aplats nets, un damier exact, un texte sans faute (« PUGET TV SHOW », scores, noms) ni un cadre qui accueille du texte variable. Le style V2 (aplats, cartouches penchés à ombre dure, lignes VHS, timecode) est justement du **CSS** : plus net, gratuit, retouchable, et le texte reste vivant.
 
