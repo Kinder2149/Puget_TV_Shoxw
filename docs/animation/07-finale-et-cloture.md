@@ -83,7 +83,7 @@ Quatre temps répétés à chaque manche :
 
 ## B2. Remise des prix (≈ 2 min)
 
-> « Les gagnants reçoivent… » [récompense : ❓ à trancher]
+> « Pas de chèque ni de trophée ce soir : les gagnants repartent avec **la gloire**, le droit de chambrer jusqu'à l'an prochain… et **rien d'autre**. » [✅ Kinder : pas de récompense finale]
 > « Mais ce n'est pas tout. Comme dans toute bonne émission, il y a les **prix spéciaux**. » [Cérémonie 💡, titres ridicules : voir README]
 
 Exemples de titres 💡 (aucun décidé) :
@@ -105,5 +105,4 @@ Exemples de titres 💡 (aucun décidé) :
 > [Générique de fin, jingle, applaudissements. 💡 Option : faux générique de fin, puis retour surprise — voir `08-sequences-humoristiques.md`, séquence 6.]
 
 ## Points à trancher (repris dans le README)
-- Récompense réelle pour l'équipe gagnante.
 - Cérémonie des prix spéciaux : oui/non, quels titres, remis à qui.

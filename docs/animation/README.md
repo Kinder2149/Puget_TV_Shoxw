@@ -37,7 +37,7 @@
 1. **Noms d'équipes** : choisir une paire parmi celles de `01-ouverture.md` (ou autre).
 2. **Joker intergénérationnel** : la règle 1.3 (`sequences/1-cinema.md`) et le barème parlent de **consulter l'équipe adverse** (« si juste, l'équipe consultée gagne 1 »). La précision de Kinder (faire intervenir quelqu'un d'autre) est-elle un remplacement, ou le joueur de **l'autre équipe** qui répond ? À mettre à jour dans la règle et le barème si besoin.
 3. **4.2 Référence de Dijon** (Q17) : fiche conditionnelle, calée sur la piste 💡 ; sinon on saute 4.2.
-4. Récompense de l'équipe gagnante et cérémonie de prix spéciaux (oui/non, titres).
+4. Cérémonie de prix spéciaux (oui/non, titres). ✅ Pas de récompense finale (Kinder, 16/12).
 5. **Voix off** distincte du présentateur (fausse pub, ouverture) : qui la fait, ou enregistrée à l'avance ?
 6. Minutage des textes lus (≈ 30 à 45 s par fiche), à vérifier en répétition le 23/12, surtout les 5 min d'ouverture.
 
