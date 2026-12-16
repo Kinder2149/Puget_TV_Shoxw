@@ -1,5 +1,7 @@
 # CHANGELOG — PUGET TV SHOW
 
+- 2026-12-16 — **Visuels, étapes 4, 5 et 6 : mission close côté images.** 8 images « Ouvrez bien les yeux » (2.3) et 19 références en silhouettes + indices (3.1) produites et validées par Kinder (`assets/images/`), questions 2.3 ajustées dans `contenu/02-burger-quiz.json` ; Mario, Tigrou et Blanche-Neige refaits sans personnage entier après refus de l'agent ; coût total des étapes 4 et 5 ≈ 1,2 $. Suite : mission de code séparée (visuels + style V2 dans `app/commun/charte.css`), puis les 52 sons.
+
 - 2026-12-16 — **Relais (conversation de réflexion)** : visuels étapes 1 à 3 closes (8 images ✅), étape 4 faite en 🟡 (8 images 2.3), validation de Kinder attendue ; plafond de la clé d'images à 2 $ par jour.
 - 2026-12-16 — Visuels, étape 4 en cours (relais) : essai 1 des 8 images chargées 2.3 fait ; banquet-gaulois et forêt à refaire (ressemblance avec des personnages protégés), reste à ajuster les questions (document à écrire).
 - 2026-12-16 — Visuels, étape 3 : les 7 images produites (5 validées : logo, clap, burger, loupe, globe ; note, étoile+billets `04-motif-finale.png` et gains `assets/finale/gains.png` en attente de Kinder).

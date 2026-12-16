@@ -5,7 +5,7 @@
 > « 🖼️ Image à venir » ou « 🎵 Extrait à venir » : l'émission se déroule quand même.
 > Formats acceptés : images svg/png/jpg ; sons mp3/wav/ogg. Droits à vérifier pour tout extrait musical.
 
-**Total : 79 fichiers cités, tous absents** (images : 27, sons : 52).
+**Total : 79 fichiers cités ; mise à jour manuelle du 2026-12-16 : les 27 images du contenu (8 en 2.3, 19 en 3.1) sont produites et validées par Kinder dans `assets/images/` ; il reste 52 sons à produire. Ne pas relancer `brouillons_vers_json.py` sans reporter les questions 2.3 corrigées (docs/propositions-questions-2.3.md).**
 
 ## Images — 2.3 « Ouvrez bien les yeux ! » (8 images chargées, 3 questions chacune)
 
