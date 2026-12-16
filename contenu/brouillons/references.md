@@ -23,14 +23,13 @@
 
 | ID | Support | Question / consigne | Réponse | Révélation | Niv | Âge | Vérif |
 |---|---|---|---|---|---|---|---|
-| R32-D1 | Image | Comment s'appelle le petit pingouin de la banquise dans « Happy Feet » ? Ou : quel dessin animé met en scène un lion qui devient roi ? | Le Roi Lion | Choix de la 2ᵉ version recommandé (plus tous publics). | 1 | tous | ✅ |
-| R32-D2 | Son (thème) | Quelle émission de TV a pour jeu final « La Porte » avec Olivier Minne ? | Fort Boyard | Jeu télévisé estival, production depuis 1990. | 2 | adultes | ⚠️ (animateur non requis : se limiter à « Fort Boyard ») |
+| R32-D1 | Image | Quel dessin animé Disney (1994) met en scène un lionceau nommé Simba ? | Le Roi Lion | | 1 | tous 🧒 | ✅ |
+| R32-D2 | Image du fort | Quelle émission de télévision se tient dans un fort au large de l'île d'Aix et se termine par la salle du Trésor ? | Fort Boyard | Fort construit au XIXᵉ siècle. | 2 | adultes | ✅ |
+| R32-D5 | Image | Quel jeu de blocs qui tombent, venu de Russie, est un classique de la Game Boy ? | Tetris | Créé en 1984 par Alexeï Pajitnov. | 2 | tous | ✅ |
 | R32-D3 | Image | Quel jouet de construction danois utilise des briques à plots ? | Lego | Brique actuelle brevetée en 1958. | 1 | tous | ✅ |
 | R32-D4 | Image | Quel héros de dessin animé est un lapin qui croque des carottes en demandant « Quoi de neuf, docteur ? » | Bugs Bunny | | 1 | tous | ✅ |
-| R32-D5 | Image | Quel jeu vidéo consiste à poser des blocs carrés, créé en Russie ? Indice : Moulinex ? Non ! | Tetris | Créé en 1984 par Alexeï Pajitnov. | 2 | tous | ✅ |
 | R32-D6 | Slogan | « Orangina, ... moi » | secouez | Slogan de la boisson. | 1 | tous | ✅ |
 
-> ⚠️ R32-D1 et R32-D2 sont mal formulées dans ce premier jet : à reprendre en une seule question claire (voir « Reprendre » en bas). R32-D5 : retirer l'indice farfelu.
 
 ### Mode 3 — Génération opposée (6 préparées, 3 jouées)
 
@@ -47,14 +46,6 @@ Colonne **Époque** : la référence vise une époque ; l'équipe envoie un joue
 
 ### Réserve libre (12 à ajouter selon besoin, sources 08-references)
 Sujets prêts à développer : Les Guignols de l'info · Starsky et Hutch · Plus belle la vie · Petits plats en équilibre · Albator · Capitaine Flam · Les Mystérieuses Cités d'or · Heidi · Astérix · Disney · Spirit · La Ferme se rebelle · jingle du journal de 20 h · France Bleu Bourgogne. Je n'ai pas produit de questions détaillées : peu d'appui sur des faits précis vérifiables, à faire avec Kinder.
-
-### Reprendre (formulations propres à substituer)
-
-| ID | Question corrigée | Réponse | Niv | Âge | Vérif |
-|---|---|---|---|---|---|
-| R32-D1 bis | Quel dessin animé Disney (1994) met en scène un lionceau nommé Simba ? | Le Roi Lion | 1 | tous 🧒 | ✅ |
-| R32-D2 bis | Quelle émission de télévision se tient dans un fort sur l'île d'Aix et se termine par la salle du Trésor ? | Fort Boyard | 2 | adultes | ✅ (fort Boyard, au large de l'île d'Aix) |
-| R32-D5 bis | Quel jeu de blocs qui tombent, venu de Russie, est un classique de la Game Boy ? | Tetris | 2 | tous | ✅ |
 
 ---
 
@@ -121,4 +112,4 @@ Cartes en papier. Mime = personnages/scènes/films ; dessin = objets/personnages
 | 3.1 | 18 (dont 6 mode 3) | 18 (6 par mode) ; 3 reformulations ; réserve : sujets seuls |
 | 3.2 | 40 cartes | 40 |
 
-**Points ⚠️** : R32-D1, R32-D2, R32-D5 reformulés en `bis` (garder les `bis`, retirer les originaux). R33-x : l'époque est indicative, à contrôler avec le barème (bonus ❓). Peu de références télé (Guignols, Plus belle la vie…) car difficiles à vérifier : à compléter avec Kinder.
+**Points ⚠️** : R33-x : l'époque est indicative, à contrôler avec le barème (bonus ❓). Peu de références télé (Guignols, Plus belle la vie…) car difficiles à vérifier : à compléter avec Kinder.
