@@ -21,7 +21,7 @@
 - Au début de la séquence, chaque équipe attribue ses **4 pouvoirs** à des joueurs (un joueur peut en porter plusieurs si l'équipe est petite). Chaque pouvoir s'utilise **une seule fois** par équipe :
   1. **L'appel à l'ancien** : l'équipe sollicite un joueur de 60 ans ou plus pour l'aider.
   2. **Le spécialiste** : un joueur expert d'une décennie devient le référent de l'équipe.
-  3. **Le joker intergénérationnel** : l'équipe consulte l'équipe adverse en échange d'un avantage (❓ avantage à définir avec le barème).
+  3. **Le joker intergénérationnel** : l'équipe fait intervenir quelqu'un d'autre, de l'autre génération (✅ D92, décidé par Kinder le 2026-12-16 ; ❓ points associés à réaligner dans le barème).
   4. **La transmission** : le joueur le plus âgé répond seul, avec des points bonus.
 - 12 questions jouées, 6 par équipe à tour de rôle : 4 avec pouvoir, 2 sans.
 - Deux blocs d'époques, sans mélange : **années 70-80-90** puis **années 2000-2010-2020** ; tout genre de cinéma dans chaque bloc. 3 questions par équipe et par bloc.
