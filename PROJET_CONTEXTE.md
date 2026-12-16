@@ -13,7 +13,7 @@
 
 ```
 STATUT DU PROJET : Actif
-MISSION : Intégration visuels et style V2 — Vérification finale à lancer
+MISSION : Intégration visuels et style V2 — Partie technique validée par Kinder (2026-12-16, test sur lancer_exemple.bat avec le téléphone) ; contenu à revoir plus tard
 MISSION : Visuels de l'émission (Hermès Image) — Close (validée par Kinder le 2026-12-16)
 ÉTAPE : — (mission close)
 CAPTURE : sur le PC branché à la TV en HDMI, lancer app\lancer_regie.bat, ouvrir la télécommande sur le téléphone, dérouler la vraie émission — regarder : écrans, scores, chronos, sons, finale, classement final, reprise après rechargement de la TV (émission d'exemple : app\lancer_exemple.bat)

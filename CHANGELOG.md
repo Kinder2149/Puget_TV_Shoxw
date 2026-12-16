@@ -1,5 +1,7 @@
 # CHANGELOG — PUGET TV SHOW
 
+- 2026-12-16 — **Partie technique validée par Kinder** : test de lancer_exemple.bat avec le téléphone (passage des écrans, scores, retour en arrière) ; le contenu sera revu plus tard.
+
 - 2026-12-16 — **Intégration visuels et style V2** : charte et écrans TV au style V2, logo et motifs branchés, cadre VHS, transitions, finitions mineures ; banc N3 vert (109 tests) ; polices de la DA en repli, vérification finale R9 à lancer.
 
 - 2026-12-16 — **Relais** : mission Visuels close ; mission de code « Intégration visuels et style V2 » lancée dans une session à part, rapport attendu.
