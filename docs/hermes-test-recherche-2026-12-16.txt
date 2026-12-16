@@ -1,0 +1,118 @@
+Query: Mission de recherche (test, petite taille). Projet : une emission de jeux
+televisee familiale pour Noel. On veut tester comment retrouver sur internet de 
+VRAIES images et des liens d'extraits pour les elements cites. Ne telecharge 
+rien et ne cree aucun compte : donne seulement des liens et des infos.
+
+Pour chacun de ces 6 elements : Tintin (dessin anime, generique), Fort Boyard 
+(emission, le fort), Goldorak (dessin anime, generique), Tetris (jeu video), Le 
+Roi Lion (film Disney, affiche), Minecraft (jeu video) :
+1. Le lien d'une bonne image reelle (affiche, capture officielle ou photo), en 
+haute definition si possible, avec la page source, la licence ou les droits 
+indiques sur cette page (libre, Wikimedia Commons, presse, ou protege), et si le
+lien mene directement au fichier image.
+2. Pour les trois dessins animes / emission : le lien d'un extrait video court 
+(generique, 10 a 30 secondes, YouTube ou autre) qu'un humain pourrait 
+telecharger lui-meme.
+3. Ta recommandation en une phrase : la source la plus simple et la plus sure 
+juridiquement pour un usage prive en famille.
+
+Reponse attendue : un tableau en francais, simple, une ligne par element, sans 
+jargon. Termine par 3 lignes : ce qui a ete facile a trouver, ce qui a ete 
+difficile, ce qu'il faudrait pour faire la recherche complete (environ 80 
+elements).
+
+Initializing agent...
+────────────────────────────────────────
+
+
+╭─ ☤ Hermes ───────────────────────────────────────────────────────────────────╮
+Je commence par chercher les images et les extraits, en parallèle.
+╰──────────────────────────────────────────────────────────────────────────────╯
+  ┊ 🔍 preparing web_search…
+  ┊ 🔍 search    Wikimedia Commons Tintin Hergé image file  0.6s
+  ┊ 🔍 search    Wikimedia Commons Fort Boyard file jpg  0.8s
+  ┊ 🔍 search    Wikimedia Commons Goldorak Grendizer file  4.7s
+  ┊ 🔍 search    Wikimedia Commons Tetris game logo file  3.9s
+  ┊ 🔍 search    Wikimedia Commons The Lion King 1994 poster file  0.9s
+  ┊ 🔍 search    Wikimedia Commons Minecraft logo file  0.9s
+  ┊ 🔍 search    Tintin générique dessin animé extrait youtube officiel  0.6s
+  ┊ 🔍 search    Fort Boyard générique émission extrait youtube  0.7s
+  ┊ 🔍 search    Goldorak générique dessin animé extrait youtube  0.5s
+  ┊ 📄 preparing web_extract…
+  ┊ 📄 fetch     commons.wikimedia.org +4  3.6s
+  ┊ 📄 fetch     www.youtube.com +4  15.6s [error]
+  ┊ 📄 preparing web_extract…
+  ┊ 📄 fetch     www.ina.fr +4  18.8s
+  ┊ 📄 fetch     commons.wikimedia.org +3  14.5s
+  ┊ 🌐 preparing browser_navigate…
+  ┊ 📄 preparing web_extract…
+  ┊ 🌐 navigate  www.youtube.com  9.2s
+  ┊ 📄 fetch     commons.wikimedia.org +1  2.4s
+
+╭─ ☤ Hermes ───────────────────────────────────────────────────────────────────╮
+Voici le résultat de la recherche. Je n'ai rien téléchargé, ouvert de compte ni rempli de formulaire.
+
+Important : aucune des pages trouvées ne donne un extrait de 10 à 30 secondes que l'on peut télécharger librement. Pour les vidéos, je donne seulement des liens à regarder en ligne.
+
+TINTIN
+
+Image : https://commons.wikimedia.org/wiki/File:Comic_Mural_Tintin,_Herg%C3%A9,_Brussels.jpg
+Photo d'une fresque de Tintin à Bruxelles (1944 x 2592 px). Licence indiquée sur la page : CC BY-SA 3.0, auteur Ferran Cornellà. Cette licence concerne la photo, pas le personnage, qui reste protégé. La page mène à une fiche, pas directement au fichier.
+
+Extrait : rien d'utilisable trouvé.
+- La vidéo YouTube « Générique de Tintin » est bloquée (droits revendiqués par Mediatoon).
+- Allociné propose « Les Aventures de Tintin - Générique VF » (1 min 10, donc trop long) : https://www.allocine.fr/video/player_gen_cmedia=19588295&cserie=4402.html
+- L'INA a le générique de 1957 (28 secondes) : https://www.ina.fr/ina-eclaire-actu/video/i09167773/generique-des-aventures-de-tintin. Mais ses conditions interdisent tout téléchargement, donc je le retire.
+
+FORT BOYARD
+
+Image : https://commons.wikimedia.org/wiki/File:Fort_Boyard_(51269094270).jpg
+Photo du fort (4288 x 2848 px), auteur Eric Salard. Licence indiquée : CC BY-SA 2.0. C'est le fort, pas le logo de l'émission. La page mène à une fiche, pas directement au fichier.
+
+Extrait : https://youtube.com/watch?v=Wz0GgcVdHR0
+Générique « Fort Boyard générique » (2 min 11, mis en ligne en 2012 par TheRockX17). Il faut le couper à 10-30 secondes. Ce n'est pas une source libre : la musique et l'émission appartiennent à leurs ayants droit.
+- « Fort Boyard Theme - Le Générique » (zuyrBDCFyok) est indisponible, je l'écarte.
+
+GOLDORAK
+
+Image : https://commons.wikimedia.org/wiki/File:Ufo-robo-grendizer-logo.png
+Logo (590 x 250 px, petite taille) du dessin animé. Commons indique que le texte est libre, mais la marque et le dessin appartiennent à Toei Animation. Je n'ai pas trouvé de personnage en haute définition sous licence libre.
+
+Extrait : https://youtube.com/watch?v=4wVZp158lDY
+« Goldorak - générique » (1 min 09, mis en ligne en 2009 par vertigondry, diffusion française en 1978). C'est un envoi non officiel : c'est un lien à regarder, pas une source libre.
+- « Générique Goldorak » (VjeiWeM9eLI) est indisponible, je l'écarte.
+
+TETRIS (jeu vidéo)
+
+Image : https://commons.wikimedia.org/wiki/File:Tetris_logo_2019.svg
+Logo officiel de 2019, publié sur Commons comme domaine public (logo très simple). La page précise que le nom Tetris est une marque déposée (The Tetris Company). Lien direct au fichier : non donné.
+Capture de jeu : pas trouvée avec une licence clairement vérifiée. Commons a des animations de gameplay, mais je n'ai pas vérifié leur licence.
+
+LE ROI LION (affiche)
+
+Affiche libre : rien trouvé.
+- L'affiche sur Wikipédia (en anglais) est un « usage loyal » (fair use) limité à Wikipédia, donc à ne pas réutiliser : https://en.wikipedia.org/wiki/File:The_Lion_King_poster.jpg
+- MoviePosterDB et TMDB : affiches protégées par Disney, avec téléchargement payant ou crédit.
+- Alternative libre : le logo du film en texte seul, sur Commons, domaine public : https://commons.wikimedia.org/wiki/File:The_Lion_King_logo.svg. C'est un logo, pas une affiche, et la marque Disney reste protégée.
+
+MINECRAFT (jeu vidéo)
+
+Image : https://commons.wikimedia.org/wiki/File:Minecraft_Logo.png
+Logo (857 x 150 px). Licence indiquée : CC BY 4.0, auteur Xbox México. Lien direct au fichier : https://upload.wikimedia.org/wikipedia/commons/1/14/Minecraft_Logo.png
+Version vectorielle (haute définition) : https://commons.wikimedia.org/wiki/File:Minecraft_Logo-en.svg (domaine public selon Commons). La marque Minecraft reste protégée.
+
+Recommandation : pour un usage privé en famille, la source la plus simple est Wikimedia Commons, car la licence est écrite sur chaque page ; pour les extraits, aucune source trouvée ne permet de les télécharger, donc il vaut mieux les regarder en ligne.
+
+Ce qui a été facile : logos et photos sous licence libre sur Wikimedia Commons, avec la licence affichée.
+Ce qui a été difficile : les génériques (bloqués, indisponibles ou interdits au téléchargement), l'affiche du Roi Lion (protégée) et les captures de jeu sans licence claire.
+Pour la recherche complète (environ 80 éléments) : une liste validée par Kinder, une règle commune pour lire les licences, une vérification humaine de chaque lien et de chaque licence, et une décision claire sur les vidéos (lien à regarder seulement, pas de téléchargement).
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+Resume this session with:
+  hermes --resume 20261216_195152_8471bb
+  hermes -c "Recherche d'images et extraits pour jeux TV"
+
+Session:        20261216_195152_8471bb
+Title:          Recherche d'images et extraits pour jeux TV
+Duration:       1m 51s
+Messages:       21 (1 user, 19 tool calls)

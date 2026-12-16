@@ -13,21 +13,22 @@
 
 ```
 STATUT DU PROJET : Actif
-MISSION : Intégration visuels et style V2 — Partie technique validée par Kinder (2026-12-16, test sur lancer_exemple.bat avec le téléphone) ; contenu à revoir plus tard
+MISSION : Vue présentateur (télécommande v2) — Faite, en attente de ton test ; ensuite revue du contenu, recherche d'images, sons, polices, test sur la vraie TV
 MISSION : Visuels de l'émission (Hermès Image) — Close (validée par Kinder le 2026-12-16)
 ÉTAPE : — (mission close)
 CAPTURE : sur le PC branché à la TV en HDMI, lancer app\lancer_regie.bat, ouvrir la télécommande sur le téléphone, dérouler la vraie émission — regarder : écrans, scores, chronos, sons, finale, classement final, reprise après rechargement de la TV (émission d'exemple : app\lancer_exemple.bat)
 PHASE : Clôture (régie) · Visuels clos
 REPRISE
-  Fait : conception complète ; régie construite et poussée sur main ; contenu des 5 univers validé (D90) ; mission Visuels close (27 images, logo, 6 motifs, gains) ; mission de code « Intégration visuels et style V2 » faite le 2026-12-16 : charte.css et écrans TV au style V2 (aplats, cartouches penchés, damier, cadre VHS, transitions), logo et motifs branchés, finitions mineures faites (« Victoire de l'équipe rouge », point turquoise, barre des scores présente au lancement, à la présentation de la finale et en 4.2) ; banc N3 vert (109 tests)
-  Reste, dans l'ordre :
-   1. Vérification finale R9 de l'intégration par une session neuve, puis test de Kinder à l'écran (app\lancer_exemple.bat), puis sur la vraie TV (HDMI, téléphone, pare-feu « réseau privé », son audible) — avant le 22/12
-   2. Polices de la DA (Bowlby One, Lilita One, VT323, Rubik Mono One) non installées : l'écran utilise des polices de repli (Arial Black, Impact, Consolas) ; à installer par Kinder pour le rendu exact
-   3. 52 sons à produire ou trouver (liste : contenu/A-PRODUIRE.md ; droits des extraits musicaux à vérifier)
-   4. À trancher par Kinder : Q20 noms d'équipes ; joker intergénérationnel de 1.3 ; prix spéciaux de clôture oui/non ; Q17 règle de Dijon (sinon 4.2 reste « Bientôt »)
-   5. Contrôler les ⚠ restants (D90) ; relire les textes d'animation ; deux éléments « égal » de Plus ou moins (K41P-19, K41P-20) non convertis
-   6. Répétition générale le 23/12 sur la vraie TV
-  Prochaine action : lancer la vérification finale R9 (session neuve) de la mission « Intégration visuels et style V2 » : critère = sur app\lancer_exemple.bat, la TV montre le style V2 et les visuels ; banc N3 relancé vert.
+  Fait : conception complète ; régie construite ; contenu des 5 univers validé (D90) ; missions Visuels et Intégration V2 faites, partie technique validée par Kinder le 2026-12-16 (test lancer_exemple.bat avec téléphone) ; télécommande repensée le 2026-12-16 (v2) : scores toujours visibles en haut, pad de points par équipe (gros bouton = valeur de la question), bloc « Ensuite » (2 prochaines étapes), bouton Suivant qui dit ce qu'il fait, 3 colonnes sur tablette (≥ 900 px) ; plusieurs appareils en même temps possibles (flux partagé) ; test de recherche Hermès fait (docs/hermes-test-recherche-2026-12-16.txt : images libres trouvées via Wikimedia, extraits vidéo non téléchargeables librement, liens seulement)
+  Reste, dans l'ordre (décidé par Kinder le 2026-12-16 : le test sur la vraie TV vient en dernier) :
+   1. Vue présentateur : Kinder teste la nouvelle télécommande (téléphone et tablette) et dit ce qui gêne ; ajuster
+   2. Revue du contenu des 5 univers avec Kinder ; trancher Q20 noms d'équipes, joker de 1.3, prix spéciaux, Q17 règle de Dijon ; lever les ⚠ (D90) ; relire les textes d'animation ; deux éléments « égal » de Plus ou moins (K41P-19, K41P-20)
+   3. Recherche complète par l'agent Hermès Recherche (une fois le contenu revu) : vraies images des films, du cinéma, des références, avec source et droits ; liens des extraits vidéo que Kinder télécharge lui-même ; aucun téléchargement par Claude sans accord de Kinder
+   4. Sons et musique : 52 sons (contenu/A-PRODUIRE.md), extraits musicaux, droits à vérifier
+   5. Polices de la DA (Bowlby One, Lilita One, VT323, Rubik Mono One) : Kinder les installe (libres de droits), puis on les branche (repli système aujourd'hui)
+   6. Vérification finale R9 par une session neuve, puis test de Kinder sur la vraie TV (HDMI, téléphone ou tablette, pare-feu « réseau privé », son audible) — avant le 22/12
+   7. Répétition générale le 23/12
+  Prochaine action : demander à Kinder son retour sur la nouvelle télécommande (app\lancer_exemple.bat, téléphone et tablette), puis ajuster ; ensuite ouvrir la revue du contenu.
   Branche : main — Kinder2149/Puget_TV_Show
   Date : 2026-12-16
 SERVICES : section 2

@@ -1,6 +1,8 @@
 const $pos = document.getElementById('position');
 const $co = document.getElementById('connexion');
 const $cmd = document.getElementById('commandes');
+const $hs = document.getElementById('hscores');
+const $suiv = document.getElementById('btn-suiv');
 const esc = (t) => String(t ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
 document.getElementById('btn-suiv').onclick = () => Regie.agir({ type: 'suivant' });
@@ -90,7 +92,7 @@ PANNEAUX.images = (e, ph, vue) => {
 PANNEAUX.estimation = (e, ph, vue) => {
   const v = (vue.etat.estimations && vue.etat.estimations[e.id]) || {};
   const champ = (eq) => `<label class="saisie ${eq}">${esc(vue.equipes[eq])}
-    <input type="number" inputmode="decimal" step="any" data-testid="saisie-${eq}" value="${v[eq] ?? ''}"
+    <input type="number" inputmode="decimal" enterkeyhint="done" step="any" data-testid="saisie-${eq}" value="${v[eq] ?? ''}"
       onchange="Regie.agir({type:'estimation_saisir',equipe:'${eq}',valeur:this.value})"></label>`;
   return bloc('Estimation', `<div class="liste">${esc(e.data.question)}</div>
     <div class="liste fort" data-testid="reponse-mj">→ ${esc(e.data.reponse)} ${esc(e.data.unite || '')}</div>
@@ -177,21 +179,32 @@ function panneauConducteur(vue) {
 document.addEventListener('toggle', (ev) => { if (ev.target.id === 'conducteur') conducteurOuvert = ev.target.open; }, true);
 
 function panneauScores(e, vue) {
+  // « Pad » de points : une grande carte par équipe, le gros bouton = la valeur de la question
   const pts = e.points || 1;
-  const ligne = (eq) => {
+  const carte = (eq) => {
     const nom = vue.equipes[eq], total = vue.scores.total[eq];
     return `<div class="equipe ${eq}" data-testid="equipe-${eq}">
       <div class="nom">${esc(nom)} <b data-testid="score-${eq}">${total}</b></div>
+      <div class="pad-grand">
+        ${pts > 1 ? `<button class="gros" ${act({ type: 'points', equipe: eq, delta: pts })} data-testid="plusn-${eq}">+${pts}</button>` : ''}
+        <button class="${pts > 1 ? '' : 'gros'}" ${act({ type: 'points', equipe: eq, delta: 1 })} data-testid="plus1-${eq}">+1</button>
+        <button class="moins" ${act({ type: 'points', equipe: eq, delta: -1 })} data-testid="moins-${eq}">−1</button>
+      </div>
       <div class="rangee">
-        <button ${act({ type: 'points', equipe: eq, delta: -1 })} data-testid="moins-${eq}">−1</button>
-        <button ${act({ type: 'points', equipe: eq, delta: 1 })} data-testid="plus1-${eq}">+1</button>
-        ${pts > 1 ? `<button class="fort" ${act({ type: 'points', equipe: eq, delta: pts })} data-testid="plusn-${eq}">+${pts}</button>` : ''}
         <button class="bonus" ${act({ type: 'bonus', equipe: eq, delta: 1 })} data-testid="bonus-${eq}">Bonus +1</button>
         <button class="bonus" ${act({ type: 'bonus', equipe: eq, delta: -1 })} data-testid="malus-${eq}">Malus −1</button>
       </div></div>`;
   };
-  return `<section class="bloc"><h3>Points</h3>${ligne('rouge')}${ligne('turquoise')}
+  return `<section class="bloc pad"><h3>Points</h3><div class="pad-equipes">${carte('rouge')}${carte('turquoise')}</div>
     <button class="discret" ${act({ type: 'annuler_points' })} data-testid="annuler-points">↶ Annuler le dernier point</button></section>`;
+}
+
+// « Ensuite » : ce qui arrive après, pour que le présentateur ne soit jamais surpris
+function panneauEnsuite(vue) {
+  const cur = vue.etat.pos.etape, suivants = vue.conducteur.slice(cur + 1, cur + 3);
+  if (!suivants.length) return bloc('Ensuite', '<div class="liste">C\'est la dernière étape.</div>');
+  const resume = (x) => { const d = x.data || {}; return d.question || d.titre || d.slogan || d.element || ''; };
+  return bloc('Ensuite', suivants.map((x, i) => `<div class="ensuite ${i ? 'plus-loin' : ''}"><div class="liste fort">${esc(x.titre)}</div>${resume(x) ? `<div class="liste">${esc(resume(x))}</div>` : ''}</div>`).join(''));
 }
 
 let enAttente = null;
@@ -204,7 +217,12 @@ function rendre(vue) {
   $pos.textContent = `${p.etape + 1}/${vue.conducteur.length} — ${e.titre}`;
   const f = PANNEAUX[e.kind];
   const sansScores = ['lancement', 'essai'].includes(e.kind);
-  $cmd.innerHTML = (f ? f(e, p.phase, vue) : '') + (sansScores ? '' : panneauScores(e, vue)) + (e.kind === 'essai' ? '' : PANNEAU_SONS) + panneauConducteur(vue);
+  const avec = !['lancement', 'essai'].includes(e.kind);
+  const z = (nom, html) => `<div class="z z-${nom}">${html}</div>`;
+  $cmd.innerHTML = z('etape', f ? f(e, p.phase, vue) : '') + (avec ? z('pad', panneauScores(e, vue)) : '') + z('ensuite', panneauEnsuite(vue))
+    + (e.kind === 'essai' ? '' : z('sons', PANNEAU_SONS)) + z('cond', panneauConducteur(vue));
+  $hs.innerHTML = ['rouge', 'turquoise'].map((q) => `<span class="hs ${q}" data-testid="hs-${q}">${esc(vue.equipes[q])} <b>${vue.scores.total[q]}</b></span>`).join('');
+  $suiv.textContent = ['qcm', 'ouverte', 'pieges', 'reference', 'plusmoins'].includes(e.kind) && p.phase === 0 ? 'Révéler la réponse ▶' : 'Suivant ▶';
 }
 Regie.surChangement(rendre);
 setInterval(() => { // le chrono du téléphone avance sans nouvelle donnée du serveur
