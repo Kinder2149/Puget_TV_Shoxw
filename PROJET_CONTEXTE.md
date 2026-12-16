@@ -13,22 +13,12 @@
 
 ```
 STATUT DU PROJET : Actif
-MISSION : Revue du contenu — en cours (télécommande v2 validée) ; ensuite recherche d'images, sons, polices, test sur la vraie TV
-MISSION : Visuels de l'émission (Hermès Image) — Close (validée par Kinder le 2026-12-16)
-ÉTAPE : — (mission close)
-CAPTURE : sur le PC branché à la TV en HDMI, lancer app\lancer_regie.bat, ouvrir la télécommande sur le téléphone, dérouler la vraie émission — regarder : écrans, scores, chronos, sons, finale, classement final, reprise après rechargement de la TV (émission d'exemple : app\lancer_exemple.bat)
-PHASE : Clôture (régie) · Visuels clos
+MISSION : Revue du contenu — En chantier
 REPRISE
-  Fait : conception complète ; régie construite ; contenu des 5 univers validé (D90) ; missions Visuels et Intégration V2 faites, partie technique validée par Kinder le 2026-12-16 ; télécommande v2 faite (scores en haut, pad de points, bloc Ensuite, 3 colonnes sur tablette, bouton Renommer les équipes) ; banc N3 vert (110 tests) ; décisions de Kinder du 2026-12-16 : Q20 noms par défaut + Renommer, joker de 1.3 = faire intervenir quelqu'un d'autre pour 2 points (D92), prix spéciaux supprimés (D93) ; test de recherche Hermès fait (docs/hermes-test-recherche-2026-12-16.txt : logos et photos libres sur Wikimedia Commons ; affiche du Roi Lion et génériques non libres, liens à regarder seulement)
-  Reste, dans l'ordre (le test sur la vraie TV vient en dernier) :
-   1. Revue du contenu avec Kinder : seule décision ouverte = Q17 règle de Dijon (sinon 4.2 reste « Bientôt » et on la saute) ; lever les ⚠ (D90) ; relire les textes d'animation ; deux éléments « égal » de Plus ou moins (K41P-19, K41P-20)
-   2. Recherche complète par l'agent Hermès Recherche (commande : ssh -i C:\Users\vcout\.ssh\id_lbb_25519 val@bigbertha puis hermes --accept-hooks chat --query-file <fichier> --oneshot) : vraies images des films, du cinéma, des références, avec source et droits ; liens des extraits vidéo que Kinder télécharge lui-même ; aucun téléchargement par Claude sans accord de Kinder ; liste à valider par Kinder avant
-   3. Sons et musique : 52 sons (contenu/A-PRODUIRE.md), extraits musicaux, droits à vérifier
-   4. Polices de la DA (Bowlby One, Lilita One, VT323, Rubik Mono One) : Kinder les installe, puis on les branche (repli système aujourd'hui)
-   5. Vérification finale R9 par une session neuve, puis test de Kinder sur la vraie TV (HDMI, téléphone ou tablette, pare-feu « réseau privé », son audible) — avant le 22/12
-   6. Répétition générale le 23/12
+  Fait : conception, régie, contenu des 5 univers (D90), missions Visuels et Intégration V2 (partie technique validée par Kinder le 2026-12-16), télécommande v2, banc N3 vert (110 tests) ; Q20, D92 et D93 tranchées le 2026-12-16
+  Reste : 1 revue du contenu avec Kinder (Q17 Dijon, ⚠ D90, textes d'animation, K41P-19 et K41P-20) · 2 recherche d'images par Hermès Recherche · 3 sons et musique (52 sons) · 4 polices de la DA à installer · 5 vérification finale R9 puis test de Kinder sur la vraie TV (avant le 22/12) · 6 répétition générale le 23/12 (détail : CHANGELOG du 2026-12-16)
   Prochaine action : avec Kinder, trancher Q17 (règle de Dijon : garder la piste « dézoom en 3 étapes » ou sauter 4.2), puis lui faire relire les textes d'animation et lever les ⚠ du contenu (D90).
-  Branche : main — Kinder2149/Puget_TV_Show (commits à envoyer : 46bcc43, 95ab39e, 4d73cf2, c04955f, c54c651 — vérifier git status -sb)
+  Branche : main — Kinder2149/Puget_TV_Show (tout est envoyé au 2026-12-16)
   Date : 2026-12-16
 SERVICES : section 2
 IDÉES PARQUÉES :
