@@ -1,4 +1,5 @@
 # CHANGELOG — PUGET TV SHOW
+- 2026-12-16 — Visuels, étape 1 : script de génération (`outils-visuels/generer_visuel.py`, journal des coûts) et essai du motif « clap » avec les deux modèles ; en attente du choix de Kinder.
 
 - 2026-12-16 — **Mission « Visuels de l'émission (Hermès Image) » : plan validé par Kinder, statut Plan prêt.** 6 étapes (essai des modèles, logo, motifs d'univers et gains, 8 images chargées, 19 références, clôture) ; IA pour les illustrations, CSS pour fonds et écrans ; plan et prompt de lancement dans `docs/plan-visuels.md`.
 - 2026-12-16 — **Clôture de la session de travail** : régie vérifiée (8/8), contenu validé et converti en JSON (D90), direction artistique V2 figée (D89), textes d'animation proposés, missions visuelles en attente de l'agent Hermès Image ; point de reprise détaillé dans `PROJET_CONTEXTE.md` (bloc STATUT).

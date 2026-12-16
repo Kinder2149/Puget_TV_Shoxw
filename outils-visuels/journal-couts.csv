@@ -1,0 +1,4 @@
+date,fichier,modele,resolution,taille_origine,cout_usd_estime,sortie_agent
+2026-12-16T17:52:59,clap-lite.png,google/gemini-3.1-flash-lite-image,1K,1376x768,~0.03-0.04 (estimation du plan ; l'agent ne rend pas le coût),via agent
+2026-12-16T17:53:34,(image jetée : modèle non pris en compte),google/gemini-3.1-flash-lite-image,1K,1376x768,~0.03-0.04,via agent ; 2e essai raté (variable d'environnement ignorée)
+2026-12-16T17:54:45,clap-fin.png,google/gemini-3.1-flash-image,2K,2752x1536,0.100941,appel direct du module image de Hermès
