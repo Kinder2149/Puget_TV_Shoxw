@@ -87,6 +87,7 @@ class Regie:
             "etat": self.etat,
             "conducteur": self.conducteur,
             "equipes": self.equipes,
+            "scores": moteur.calculer_scores(self.etat),
             "serveur_ms": maintenant_ms(),
             "version": self.version,
         }

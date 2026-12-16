@@ -6,3 +6,23 @@ html, body { overflow: hidden; }
 .sous-titre { font-size: 48px; margin-top: 24px; }
 .surtitre { font-size: 40px; letter-spacing: 8px; text-transform: uppercase; color: var(--turq); margin-bottom: 20px; }
 .titre-grand { font-size: 88px; font-weight: 800; color: var(--ivoire); margin: 0; }
+/* Barre des scores */
+.barre-scores { position: absolute; left: 0; right: 0; bottom: 0; height: 110px; display: flex; font-size: 48px; font-weight: 700; }
+.barre-scores > div { flex: 1; display: flex; align-items: center; justify-content: center; gap: 28px; }
+.barre-scores .rouge { background: var(--rouge); } .barre-scores .turquoise { background: var(--turq); color: var(--nuit); }
+.barre-scores b { font-size: 64px; color: var(--ivoire); background: rgba(16,28,59,.45); border-radius: 14px; padding: 0 24px; min-width: 120px; }
+.barre-scores .turquoise b { color: var(--or); }
+/* Classement */
+.classement { display: flex; gap: 80px; align-items: flex-end; height: 560px; margin-top: 30px; }
+.classement .col { width: 520px; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; height: 100%; }
+.classement .barre { width: 100%; border-radius: 18px 18px 0 0; min-height: 40px; transition: height .8s; }
+.classement .rouge .barre { background: var(--rouge); } .classement .turquoise .barre { background: var(--turq); }
+.classement .pts { font-size: 120px; font-weight: 800; color: var(--or); line-height: 1; }
+.classement .delta { font-size: 44px; color: var(--ivoire); min-height: 56px; }
+.classement .nom { font-size: 54px; font-weight: 700; margin-top: 14px; }
+.classement .col.premier .nom::before { content: "★ "; color: var(--or); }
+/* Annonce de points */
+#annonce { position: absolute; right: 90px; top: 70px; font-size: 80px; font-weight: 800; padding: 14px 40px; border-radius: 22px;
+  background: var(--or); color: var(--nuit); opacity: 0; transform: translateY(-20px); transition: all .35s; z-index: 5; }
+#annonce.vu { opacity: 1; transform: none; }
+#annonce.neg { background: var(--ivoire); color: var(--rouge); }

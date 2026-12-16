@@ -20,13 +20,51 @@ const RENDUS = {
     (e.data.a_definir ? '<div class="sous-titre">Bientôt…</div>' : ''),
 };
 
+const SANS_BARRE = ['lancement', 'univers', 'sequence', 'classement', 'cloture', 'finale_intro', 'finale', 'finale_fin', 'essai'];
+
+function barreScores(vue) {
+  const t = vue.scores.total;
+  return `<div class="barre-scores" data-testid="barre-scores">
+    <div class="rouge">${esc(vue.equipes.rouge)} <b data-testid="bs-rouge">${t.rouge}</b></div>
+    <div class="turquoise">${esc(vue.equipes.turquoise)} <b data-testid="bs-turquoise">${t.turquoise}</b></div></div>`;
+}
+
+function classement(e, phase, vue) {
+  const t = vue.scores.total, u = vue.scores.par_univers[e.univers] || { rouge: 0, turquoise: 0 };
+  const max = Math.max(1, t.rouge, t.turquoise);
+  const col = (eq) => `<div class="col ${eq} ${t[eq] > t[eq === 'rouge' ? 'turquoise' : 'rouge'] ? 'premier' : ''}" data-testid="col-${eq}">
+    <div class="delta" data-testid="delta-${eq}">${u[eq] ? (u[eq] > 0 ? '+' : '') + u[eq] + ' dans cet univers' : ''}</div>
+    <div class="pts" data-testid="pts-${eq}">${t[eq]}</div>
+    <div class="barre" style="height:${Math.max(40, 380 * Math.max(0, t[eq]) / max)}px"></div>
+    <div class="nom">${esc(vue.equipes[eq])}</div></div>`;
+  return `<div class="surtitre">Classement</div><h1 class="titre-grand" data-testid="titre">Après ${esc(e.data.titre)}</h1>
+    <div class="classement">${col('rouge')}${col('turquoise')}</div>`;
+}
+RENDUS.classement = classement;
+
+// Annonce brève des points marqués ou perdus
+let journalVu = null;
+function annoncer(vue) {
+  const j = vue.etat.journal;
+  if (journalVu !== null && j.length > journalVu) {
+    const d = j[j.length - 1];
+    const el = document.getElementById('annonce');
+    el.textContent = `${d.delta > 0 ? '+' : ''}${d.delta} ${vue.equipes[d.equipe]}`;
+    el.className = 'vu ' + (d.delta < 0 ? 'neg' : '');
+    clearTimeout(annoncer.t); annoncer.t = setTimeout(() => (el.className = ''), 2500);
+  }
+  journalVu = j.length;
+}
+
 function rendre(vue) {
   const p = vue.etat.pos, e = vue.conducteur[p.etape];
   $ecran.dataset.kind = e.kind;
   $ecran.dataset.etape = e.id;
   $ecran.dataset.phase = p.phase;
   const f = RENDUS[e.kind];
-  $ecran.innerHTML = f ? f(e, p.phase, vue) : `<h1 class="titre-geant" data-testid="titre">${esc(e.titre)}</h1>`;
+  $ecran.innerHTML = (f ? f(e, p.phase, vue) : `<h1 class="titre-geant" data-testid="titre">${esc(e.titre)}</h1>`) +
+    (SANS_BARRE.includes(e.kind) ? '' : barreScores(vue));
+  annoncer(vue);
 }
 Regie.surChangement(rendre);
 Regie.demarrer();

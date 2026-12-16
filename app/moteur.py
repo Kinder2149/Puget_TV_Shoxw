@@ -9,8 +9,40 @@ import copy
 VERSION_ETAT = 1
 
 
+EQUIPES = ("rouge", "turquoise")
+PLAFOND_BONUS = 2   # bonus ou malus du maître du jeu : 2 points au plus par univers et par équipe (D40)
+
+
 def etat_initial():
-    return {"version": VERSION_ETAT, "pos": {"etape": 0, "phase": 0}}
+    return {"version": VERSION_ETAT, "pos": {"etape": 0, "phase": 0}, "journal": []}
+
+
+def calculer_scores(etat):
+    """Totaux par équipe et par univers, déduits du journal des points."""
+    total = {e: 0 for e in EQUIPES}
+    par_univers = {}
+    for j in etat.get("journal", []):
+        total[j["equipe"]] += j["delta"]
+        u = par_univers.setdefault(j["univers"], {e: 0 for e in EQUIPES})
+        u[j["equipe"]] += j["delta"]
+    return {"total": total, "par_univers": par_univers}
+
+
+def _bonus_univers(etat, univers, equipe):
+    return sum(j["delta"] for j in etat["journal"] if j["univers"] == univers and j["equipe"] == equipe and j["kind"] == "bonus")
+
+
+def _ajouter_points(etat, conducteur, action, kind):
+    equipe, delta = action["equipe"], int(action["delta"])
+    if equipe not in EQUIPES:
+        raise ValueError("équipe inconnue : %r" % equipe)
+    if delta == 0:
+        return
+    e = _etape(conducteur, etat)
+    univers = e.get("univers") or "lancement"
+    if kind == "bonus" and abs(_bonus_univers(etat, univers, equipe) + delta) > PLAFOND_BONUS:
+        raise ValueError("bonus/malus limité à %d points par univers" % PLAFOND_BONUS)
+    etat["journal"].append({"univers": univers, "equipe": equipe, "delta": delta, "kind": kind, "etape": e["id"]})
 
 
 def _etape(conducteur, etat):
@@ -57,6 +89,13 @@ def appliquer(etat, action, conducteur, maintenant_ms=0):
         suivant(etat, conducteur)
     elif t == "precedent":
         precedent(etat, conducteur)
+    elif t == "points":
+        _ajouter_points(etat, conducteur, action, "points")
+    elif t == "bonus":
+        _ajouter_points(etat, conducteur, action, "bonus")
+    elif t == "annuler_points":
+        if etat["journal"]:
+            etat["journal"].pop()
     elif t == "aller":
         etat["pos"] = {"etape": int(action["etape"]), "phase": int(action.get("phase", 0))}
     else:

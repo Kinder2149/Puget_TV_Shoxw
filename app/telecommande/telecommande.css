@@ -6,3 +6,13 @@ main { flex: 1; padding: 12px; overflow-y: auto; }
 nav { display: flex; gap: 8px; padding: 10px; background: var(--nuit2); position: sticky; bottom: 0; }
 nav button { flex: 1; font-size: 20px; padding: 18px 8px; border: 0; border-radius: 12px; background: var(--or); color: var(--nuit); font-weight: 700; }
 nav button#btn-prec { background: var(--ivoire); flex: .7; }
+.bloc { background: var(--nuit2); border-radius: 14px; padding: 12px; margin-bottom: 12px; }
+.bloc h3 { margin: 0 0 8px; font-size: 14px; letter-spacing: 2px; text-transform: uppercase; color: var(--or); }
+.equipe { border-left: 8px solid; padding: 6px 0 6px 10px; margin-bottom: 10px; }
+.equipe.rouge { border-color: var(--rouge); } .equipe.turquoise { border-color: var(--turq); }
+.equipe .nom { font-size: 18px; margin-bottom: 6px; } .equipe .nom b { color: var(--or); font-size: 24px; margin-left: 8px; }
+.rangee { display: flex; flex-wrap: wrap; gap: 6px; }
+.rangee button, button.discret { border: 0; border-radius: 10px; padding: 14px 16px; font-size: 18px; font-weight: 700; background: var(--ivoire); color: var(--nuit); }
+.rangee button.fort { background: var(--or); }
+.rangee button.bonus { background: transparent; color: var(--ivoire); border: 1px solid var(--ivoire); font-size: 14px; font-weight: 400; }
+button.discret { background: transparent; color: var(--ivoire); font-size: 14px; font-weight: 400; margin-top: 4px; }
