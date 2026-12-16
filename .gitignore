@@ -1,0 +1,5 @@
+# Etat sauvegarde de la regie (genere a l'execution)
+app/donnees/
+__pycache__/
+*.pyc
+app/tests/resume.md

@@ -1,0 +1,7 @@
+/* Charte PUGET TV SHOW (D71 à D75) : bleu nuit, or, rouge, turquoise, ivoire */
+:root {
+  --nuit: #101C3B; --nuit2: #1a2a55; --or: #F5B82E; --rouge: #D92E42; --turq: #23B8B0; --ivoire: #F4F0E7;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: var(--nuit); color: var(--ivoire);
+  font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif; }

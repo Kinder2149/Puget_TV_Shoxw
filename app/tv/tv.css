@@ -1,0 +1,6 @@
+/* Scène 16:9 de 1920x1080, mise à l'échelle pour remplir l'écran */
+html, body { overflow: hidden; }
+#scene { position: fixed; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 0 0; background: var(--nuit); }
+#ecran { position: absolute; inset: 0; padding: 70px 96px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
+.titre-geant { font-size: 120px; font-weight: 800; color: var(--or); letter-spacing: 4px; margin: 0; }
+.sous-titre { font-size: 48px; margin-top: 24px; }

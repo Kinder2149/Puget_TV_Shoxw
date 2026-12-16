@@ -1,0 +1,8 @@
+body { display: flex; flex-direction: column; min-height: 100%; }
+header { padding: 10px 14px; background: var(--nuit2); display: flex; gap: 10px; align-items: center; font-size: 15px; }
+.point { width: 12px; height: 12px; border-radius: 50%; background: var(--rouge); display: inline-block; }
+.point.ok { background: var(--turq); }
+main { flex: 1; padding: 12px; overflow-y: auto; }
+nav { display: flex; gap: 8px; padding: 10px; background: var(--nuit2); position: sticky; bottom: 0; }
+nav button { flex: 1; font-size: 20px; padding: 18px 8px; border: 0; border-radius: 12px; background: var(--or); color: var(--nuit); font-weight: 700; }
+nav button#btn-prec { background: var(--ivoire); flex: .7; }
