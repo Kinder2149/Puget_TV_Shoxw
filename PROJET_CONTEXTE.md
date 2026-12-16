@@ -14,7 +14,7 @@
 ```
 STATUT DU PROJET : Actif
 MISSION : Application de régie et contenu — En attente de ton test
-MISSION : Visuels de l'émission (Hermès Image) — Clôture (images validées par Kinder ; vérification finale par session neuve à lancer)
+MISSION : Visuels de l'émission (Hermès Image) — Close côté images (vérification finale OK le 2026-12-16 ; en attente de la validation écrite de Kinder pour fermer)
 ÉTAPE : 6/6 — clôture — H — 27 images du contenu ✅ + logo, motifs, gains ✅
 CAPTURE : sur le PC branché à la TV en HDMI, lancer app\lancer_regie.bat, ouvrir la télécommande sur le téléphone, dérouler la vraie émission — regarder : écrans, scores, chronos, sons, finale, classement final, reprise après rechargement de la TV (émission d'exemple : app\lancer_exemple.bat)
 PHASE : Plan prêt (visuels) · Clôture (régie)

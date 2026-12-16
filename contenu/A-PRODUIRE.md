@@ -13,14 +13,14 @@ Image très chargée affichée 10 s. **Les réponses valent pour l'image réalis
 
 | Fichier | Brief | Niv |
 |---|---|---|
-| `images/2.3-marche-de-noel.png` | Marché de Noël bondé : 6 chalets, un manège, un père Noël, un chien en laisse rouge | 1 |
-| `images/2.3-salon-de-noel.png` | Salon de Noël chaotique : sapin, 3 chaussettes accrochées, un chat sur le canapé, un cadeau jaune | 1 |
-| `images/2.3-banquet-gaulois.png` | Banquet de village gaulois (pastiche) : 5 sangliers rôtis, un barde bâillonné attaché à un arbre, un menhir sur le dos d'un gros bonhomme à tresses rousses | 1 |
-| `images/2.3-cantina-espace.png` | Cantina de l'espace (pastiche Star Wars) : 4 aliens, un droïde doré, un sabre laser vert posé sur le comptoir | 2 |
+| `images/2.3-marche-de-noel.png` | Marché de Noël bondé : 4 chalets au premier plan, un manège, un père Noël, un chien en laisse rouge | 1 |
+| `images/2.3-salon-de-noel.png` | Salon de Noël chaotique : sapin, 3 chaussettes accrochées à la cheminée, un chat sur le canapé, un grand cadeau jaune sur le tapis | 1 |
+| `images/2.3-banquet-gaulois.png` | Banquet de village gaulois (pastiche) : 4 sangliers rôtis, un barde bâillonné attaché à un arbre, un menhir sur le dos d'un gros bonhomme à tresses rousses | 1 |
+| `images/2.3-cantina-espace.png` | Cantina de l'espace (pastiche Star Wars) : 4 aliens au bar, un droïde doré, un sabre laser vert posé sur le comptoir | 2 |
 | `images/2.3-qg-super-heros.png` | Quartier général de super-héros (pastiche Marvel) : 6 capes accrochées, un bouclier rond, un marteau posé sur la table, un casque rouge et or | 2 |
-| `images/2.3-port-saint-tropez.png` | Port de Saint-Tropez (pastiche gendarme) : 3 gendarmes en képi, 5 parasols, un voilier, un chien qui vole une saucisse | 2 |
+| `images/2.3-port-saint-tropez.png` | Port de Saint-Tropez (pastiche gendarme) : 4 gendarmes en képi, 4 parasols, un voilier, un chien qui vole une saucisse | 2 |
 | `images/2.3-foret-reves-bleus.png` | Forêt des rêves bleus (pastiche Winnie) : un pot de miel, un âne triste, un tigre qui bondit, 3 ballons | 2 |
-| `images/2.3-rue-de-dijon.png` | Rue de Dijon (pastiche) : un pot de moutarde géant, 5 passants, un tramway, une chouette sculptée | 3 |
+| `images/2.3-rue-de-dijon.png` | Rue de Dijon (pastiche) : un pot de moutarde géant, 7 passants à pied, un tramway, une chouette sculptée | 3 |
 
 ## Images — 3.1 « Références au buzzer » (références en image)
 

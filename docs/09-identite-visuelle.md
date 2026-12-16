@@ -25,13 +25,13 @@ Cinq univers à habiller : CINÉMA · BURGER QUIZ · RÉFÉRENCES · CULTURE · 
 | # | Visuel | Prompt | Statut |
 |---|---|---|---|
 | 1 | Logo PUGET TV SHOW | `assets/visuels/essais/prompt-01-logo.txt` | ✅ validé par Kinder le 2026-12-16 (proposition A) : `assets/visuels/01-logo.png`. Propositions B et C : non retenues |
-| 2 | Fond générique | [prompts/02-fond-generique.md](prompts/02-fond-generique.md) | 🟡 prompt prêt |
-| 3 | Tableau des scores | [prompts/03-tableau-scores.md](prompts/03-tableau-scores.md) | 🟡 prompt prêt (2 équipes OK) ; version finale à 4 à prévoir |
-| 4 | Annonce des points (gain / perte) | [prompts/04-annonce-points.md](prompts/04-annonce-points.md) | 🟡 prompt prêt |
-| 5 | Écrans de transition (thème / manche / on reprend) | [prompts/05-transitions.md](prompts/05-transitions.md) | 🟡 prompt prêt |
-| 6 | Carte participant (modèle) | [prompts/06-carte-participant.md](prompts/06-carte-participant.md) | 🟡 prompt prêt |
-| 7 | Écran question (base des épreuves) | — | ⏳ prochain |
-| 8 | Écrans d'univers (5 thèmes + finale) | — | ⏳ les univers sont connus, on peut les lancer |
+| 2 | Fond générique | [prompts/02-fond-generique.md](prompts/02-fond-generique.md) | ⏭️ reporté : réalisé en CSS par la mission de code (V2, D89), pas par Hermès Image |
+| 3 | Tableau des scores | [prompts/03-tableau-scores.md](prompts/03-tableau-scores.md) | ⏭️ reporté : réalisé en CSS par la mission de code (V2, D89), pas par Hermès Image |
+| 4 | Annonce des points (gain / perte) | [prompts/04-annonce-points.md](prompts/04-annonce-points.md) | ⏭️ reporté : réalisé en CSS par la mission de code (V2, D89), pas par Hermès Image |
+| 5 | Écrans de transition (thème / manche / on reprend) | [prompts/05-transitions.md](prompts/05-transitions.md) | ⏭️ reporté : réalisé en CSS par la mission de code (V2, D89), pas par Hermès Image |
+| 6 | Carte participant (modèle) | [prompts/06-carte-participant.md](prompts/06-carte-participant.md) | ⏭️ reporté : réalisé en CSS par la mission de code (V2, D89), pas par Hermès Image |
+| 7 | Écran question (base des épreuves) | — | ⏭️ reporté : réalisé en CSS par la mission de code (V2, D89), pas par Hermès Image |
+| 8 | Écrans d'univers (5 thèmes + finale) | — | ⏭️ reporté : réalisé en CSS par la mission de code (V2, D89), pas par Hermès Image |
 | — | Écrans spécifiques aux séquences | — | ⛔ après figeage des règles (axe 1) |
 
 ## Production Hermès Image (V2, plan `docs/plan-visuels.md`)
