@@ -74,11 +74,11 @@ Réponse : titre de chanson, valable sans l'artiste ; « Chantez-le ! » si dout
 | M52-01 | Chansons avec un prénom de fille dans le titre | Alexandrie Alexandra, Angie, Lucie, Caroline, Michelle, Marinella, Gloria | 1 | tous | ✅ |
 | M52-02 | Chansons avec une couleur dans le titre | Yellow, Purple Rain, Bleu comme toi, Noir c'est noir, Yellow Submarine, La vie en rose | 1 | tous | ✅ |
 | M52-03 | Chansons de Noël | Petit Papa Noël, Jingle Bells, Vive le vent, Mon beau sapin, Last Christmas, All I Want for Christmas Is You | 1 | tous | ✅ |
-| M52-04 | Chansons avec un animal dans le titre | Eye of the Tiger, Le Lion est mort ce soir, Hotel California (non), Coco câline, Les Crocodiles | 2 | tous | ⚠️ (Hotel California ne contient pas d'animal : à enlever) |
+| M52-04 | Chansons avec un animal dans le titre | Eye of the Tiger, Le Lion est mort ce soir, Coco câline, Les Crocodiles, Le Tango du chat, Hakuna Matata (phacochère) | 2 | tous | ⚠️ (valider les exemples en répétition) |
 | M52-05 | Chansons de Disney | Libérée délivrée, Hakuna Matata, Un monde parfait, Je voudrais déjà être grand, Circle of Life | 1 | tous 🧒 | ✅ |
-| M52-06 | Chansons avec une ville dans le titre | Champs-Élysées, New York New York, Ça plane pour moi (non), Paris, Marseille | 2 | tous | ⚠️ (Ça plane pour moi : pas de ville) |
+| M52-06 | Chansons avec une ville dans le titre | Les Champs-Élysées (Paris), New York, New York, Marseille, San Francisco, Saint-Tropez | 2 | tous | ⚠️ (exemples à valider) |
 | M52-07 | Chansons de Johnny Hallyday | Allumer le feu, Que je t'aime, Né dans la rue, L'envie, Quelque chose de Tennessee | 2 | tous | ✅ |
-| M52-08 | Chansons qui parlent d'amour (mot « amour » dans le titre) | Je l'aime à mourir (non), L'amour toujours, Amour ... | 1 | tous | ⚠️ (revoir ; sujet trop large) |
+| M52-08 | Chansons dont le titre contient « amour » ou « aimer » | Savoir aimer, Je l'aime à mourir, Amour, Je t'aime moi non plus, Aimer | 1 | tous | ⚠️ (exemples à valider) |
 | M52-R1 | (réserve) Chansons de comédies musicales | Grease, Le Roi Soleil, Mamma Mia, La La Land | 2 | tous | ✅ |
 | M52-R2 | (réserve) Chansons d'ABBA | Dancing Queen, Waterloo, Mamma Mia, Fernando, SOS | 2 | tous | ✅ |
 
@@ -125,7 +125,7 @@ Chaque chanson : environ 30 s ; les équipes notent **interprète + titre dans l
 | Séquence | Attendu | Fourni |
 |---|---|---|
 | 5.1 | 32 extraits (4 × 8) | 32 |
-| 5.2 | 8 sujets | 8 + 2 réserve (M52-04, 06, 08 à corriger) |
+| 5.2 | 8 sujets | 8 + 2 réserve |
 | 5.3 | 20 chansons | 20 (2 listes de 10) |
 
-**Points ⚠️** : interprètes des génériques TV (A1-7, B1-7, B2-6), année de « Né en 17 à Leidenstadt » (A2-6), sujets 5.2 M52-04, 06, 08 (exemples fautifs : retirer « Hotel California », « Ça plane pour moi », reprendre le sujet 08). Aucun minutage ni fichier audio : à faire quand les sources seront choisies (droits à vérifier).
+**Points ⚠️** : interprètes des génériques TV (A1-7, B1-7, B2-6), année de « Né en 17 à Leidenstadt » (A2-6), exemples des sujets 5.2 M52-04, 06, 08 (à valider). Aucun minutage ni fichier audio : à faire quand les sources seront choisies (droits à vérifier).

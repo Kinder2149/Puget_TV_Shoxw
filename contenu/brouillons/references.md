@@ -109,7 +109,7 @@ Cartes en papier. Mime = personnages/scènes/films ; dessin = objets/personnages
 
 | Séquence | Attendu | Fourni |
 |---|---|---|
-| 3.1 | 18 (dont 6 mode 3) | 18 (6 par mode) ; 3 reformulations ; réserve : sujets seuls |
+| 3.1 | 18 (dont 6 mode 3) | 18 (6 par mode) 3 reformulations ; réserve : sujets seuls |
 | 3.2 | 40 cartes | 40 |
 
 **Points ⚠️** : R33-x : l'époque est indicative, à contrôler avec le barème (bonus ❓). Peu de références télé (Guignols, Plus belle la vie…) car difficiles à vérifier : à compléter avec Kinder.
