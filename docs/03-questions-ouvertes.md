@@ -24,7 +24,7 @@
 - Q17 — Règle de « Référence de Dijon » : Kinder y reviendra plus tard. 💡 Piste du 15/12 : photo très zoomée d'un détail de Dijon, dézoom en 3 étapes, chaque équipe verrouille sa réponse une fois (plus tôt = plus de points), anecdote à la révélation ; 8 mystères préparés.
 
 ### Équipes
-- Q20 — Les 2 noms d'équipes (+ les noms des 4 demi-équipes pour la finale ?).
+- Q20 — (paires proposées dans `docs/animation/01-ouverture.md`, à choisir) Les 2 noms d'équipes (+ les noms des 4 demi-équipes pour la finale ?).
 - Q21 — Règle d'équilibrage des générations sur place.
 - Q22 — Besoin ou non d'un capitaine (à revoir pendant la conception des manches).
 
@@ -41,9 +41,9 @@
 - ~~Q44~~ — ✅ Résolu le 15/12 (D54, D56 à D59) — Si on coupe en 4 : comment les gains des deux demi-équipes reviennent-ils à l'équipe mère (somme ?) ; et quelle finale de remplacement à 2 équipes ?
 
 ### Contenu
-- Q50 — Questions, extraits musicaux et vidéos de chaque manche.
-- Q51 — Séquences humoristiques retenues (fausse pub, météo, faux expert…).
-- Q52 — Questions où l'enfant de 10 ans est avantagé.
+- Q50 (en cours) — contenu rédigé et en JSON ; images et sons restent à produire (`contenu/A-PRODUIRE.md`) : Questions, extraits musicaux et vidéos de chaque manche.
+- ~~Q51~~ — ✅ Résolu le 16/12 → D91 (6 séquences gardées). Ancien libellé : Séquences humoristiques retenues (fausse pub, météo, faux expert…).
+- ~~Q52~~ — ✅ Pris en compte dans le contenu (marque 🧒, D90). Ancien libellé : Questions où l'enfant de 10 ans est avantagé.
 - Q53 — Questions Dijon / Bourgogne.
 
 ### Habillage
@@ -55,3 +55,5 @@
 - ~~Q70~~ — ✅ Résolu le 15/12 → D86 : application locale — Outil de régie : PowerPoint/Keynote amélioré, web app, autre ?
 - ~~Q71~~ — ✅ Résolu le 15/12 → D87 : câble HDMI, buzzers par téléphone parqués — Pilotage depuis le téléphone, buzzers par téléphone, affichage TV (câble, Chromecast…).
 - ~~Q72~~ — ✅ Résolu le 15/12 → D88 : pas de plan B, test en amont — Plan B en cas de panne.
+
+- **Q90 — Joker intergénérationnel (1.3)** : la règle et le barème disent « consulter l'équipe adverse », Kinder a dit « faire intervenir quelqu'un d'autre » : à trancher et aligner `sequences/1-cinema.md` et `11-bareme.md`.

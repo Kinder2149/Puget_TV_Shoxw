@@ -1,5 +1,7 @@
 # CHANGELOG — PUGET TV SHOW
 
+- 2026-12-16 — **Clôture de la session de travail** : régie vérifiée (8/8), contenu validé et converti en JSON (D90), direction artistique V2 figée (D89), textes d'animation proposés, missions visuelles en attente de l'agent Hermès Image ; point de reprise détaillé dans `PROJET_CONTEXTE.md` (bloc STATUT).
+- 2026-12-16 — Direction artistique V2 « Diner pop + Cassette VHS » figée (D89) : `assets/visuels/DA-figee.md`.
 - 2026-12-16 — **Vrai contenu dans la régie** : les 5 brouillons validés (D90) convertis en JSON (`contenu/01…05`, 15 séquences, 4.2 `a_definir`), émission d'exemple conservée dans `contenu/exemple/` (`lancer_exemple.bat`), liste des fichiers à produire dans `contenu/A-PRODUIRE.md`, repères « image / extrait à venir » à la TV.
 - 2026-12-16 — **Mission « Application de régie » : implémentation terminée, en vérification.** Application locale (serveur Python + pages TV et télécommande) qui déroule l'émission d'exemple de bout en bout ; banc N3 vert (100 tests) ; mode d'emploi dans `app/README.md`, prompt de vérification dans `app/PROMPT_VERIFICATION.md`.
 - 2026-12-16 — Régie, étape 11 (clôture) : parcours complet N3, lanceur `lancer_regie.bat`, README, prompt de vérification.

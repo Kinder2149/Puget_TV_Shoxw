@@ -13,15 +13,20 @@
 
 ```
 STATUT DU PROJET : Actif
-MISSION : Application de régie — Vérifiée par une autre session (8 critères sur 8, 2026-12-16) ; reste le test de Kinder
-CAPTURE : lancer app\lancer_regie.bat sur le PC branché à la TV, ouvrir la télécommande sur le téléphone, dérouler l'émission d'exemple — regarder : écrans, scores, chronos, sons, finale, classement final, reprise après rechargement de la TV
+MISSION : Application de régie et contenu — Close côté code et texte (vérifiée 8 critères sur 8, banc N3 vert 109 tests) ; reste le test de Kinder sur la TV
+CAPTURE : sur le PC branché à la TV en HDMI, lancer app\lancer_regie.bat, ouvrir la télécommande sur le téléphone, dérouler la vraie émission — regarder : écrans, scores, chronos, sons, finale, classement final, reprise après rechargement de la TV (émission d'exemple : app\lancer_exemple.bat)
 PHASE : Clôture
-Étape : 11/11 — Clôture — Close (implémentation) — critère : banc N3 vert, prompt de vérification rédigé, mode d'emploi en tête de app/README.md
 REPRISE
-  Fait : conception complète ; application de régie construite (11 étapes, banc N3 vert : 100 tests) ; code poussé sur main
-  Reste : test de Kinder (HDMI, téléphone, pare-feu, son), vérification des réponses ⚠ des brouillons de contenu puis conversion en JSON, trancher les points de docs/animation/README.md, répétition du 23
-  En attente de l'agent « Hermès Image » (serveur bigbertha, injoignable depuis le PC portable : clé à ajouter au serveur depuis le PC fixe) : visuels (propositions de base à faire valider par Kinder, puis production par l'agent), image des gains de la finale, logo
-  Prochaine action : test de Kinder sur la TV ; Q17 (Dijon) en attente de Kinder
+  Fait : conception complète ; application de régie construite et vérifiée par une autre session ; contenu des 5 univers rédigé, vérifié par recherche web, validé (D90) et converti en JSON (15 séquences) ; textes d'animation proposés (docs/animation/) ; direction artistique V2 « Diner pop + Cassette VHS » figée (D89, assets/visuels/DA-figee.md)
+  Reste, dans l'ordre :
+   1. Test de Kinder sur la vraie TV (HDMI, téléphone, pare-feu « réseau privé », son audible) — avant le 22/12
+   2. Visuels : 12 visuels listés dans assets/visuels/DA-figee.md §7, à produire par l'agent « Hermès Image » (bigbertha). Bloqué : serveur injoignable depuis le PC portable ; il faut ajouter la clé publique ~/.ssh/id_lbb_25519.pub (commentaire pc001-portable) au serveur depuis le PC fixe, puis `ssh bigbertha`. Ensuite brancher les visuels dans app/commun/charte.css (mission de code séparée)
+   3. Fichiers à produire ou trouver : 27 images et 52 sons (liste : contenu/A-PRODUIRE.md ; droits des extraits musicaux à vérifier) ; l'application affiche « à venir » tant qu'ils manquent
+   4. À trancher par Kinder : Q20 noms d'équipes (paires dans docs/animation/01-ouverture.md) ; joker intergénérationnel de 1.3 (consulter l'équipe adverse ou faire intervenir quelqu'un d'autre : règle et barème à aligner) ; prix spéciaux de clôture oui/non ; Q17 règle de Dijon (sinon 4.2 reste « Bientôt » et on la saute)
+   5. Contrôler les ⚠ restants (D90) ; relire les textes d'animation ; deux éléments « égal » de Plus ou moins (K41P-19, K41P-20) non convertis car le validateur n'accepte que plus/moins
+   6. Finitions mineures de la vérification : « Victoire de l'équipe rouge », point de connexion turquoise (pas vert), barre des scores absente des écrans de lancement, de présentation de la finale et de 4.2
+   7. Répétition générale le 23/12 sur la vraie TV (chrono des textes lus, ouverture de 5 min)
+  Prochaine action : test de Kinder sur la TV (point 1)
   Branche : main — Kinder2149/Puget_TV_Shoxw
   Date : 2026-12-16
 SERVICES : section 2
@@ -77,11 +82,12 @@ app/         régie : serveur.py, moteur.py (logique pure), finale.py, contenu.p
 
 **✅ Stables**
 - Conception de base : voir `docs/02-decisions.md`.
-- Application de régie (en vérification, mission « Application de régie ») : télécommande téléphone + page TV synchronisées, 15 séquences des 5 univers, scores et classements, chronos, sons et blind-test, finale à 4 demi-équipes, conducteur, reprise après rechargement. Émission d'exemple fournie.
+- Application de régie (vérifiée 8/8 le 16/12 ; mission « Application de régie ») : télécommande téléphone + page TV synchronisées, 15 séquences des 5 univers, scores et classements, chronos, sons et blind-test, finale à 4 demi-équipes, conducteur, reprise après rechargement. Émission d'exemple fournie.
 
 **🚧 En cours**
-- Conception de l'émission : règle de la séquence 4.2 (Dijon, Q17) ; contenu réel ; animation (autres sessions).
-- Visuels génériques (prompts dans `docs/prompts/`), commencés en avance sur le cycle.
+- Règle de la séquence 4.2 (Dijon, Q17), en attente de Kinder.
+- Visuels : direction artistique figée (D89), production en attente de l'agent Hermès Image.
+- Images et sons du contenu : voir `contenu/A-PRODUIRE.md`.
 
 **❌ Bugs connus**
 - aucun
@@ -134,7 +140,7 @@ app/         régie : serveur.py, moteur.py (logique pure), finale.py, contenu.p
 
 **Graphify :** ☐ GRAPH_REPORT.md lu | ☑ Absent → à proposer à Kinder (`/graphify`, R28) ; non lancé par cette session
 **Objectif de la session :** mission « Application de régie », étapes 1 à 11
-**Résultat fin de session :** application construite et poussée sur `main` ; banc N3 vert (100 tests, 91 s, résumé dans `app/tests/resume-n3.md`) ; en attente de la vérification finale puis du test de Kinder.
+**Résultat fin de session :** application construite et poussée sur `main` ; banc N3 vert (100 tests, 91 s, résumé dans `app/tests/resume-n3.md`) ; vérification finale faite (8 critères sur 8) ; contenu réel converti (banc N3 : 109 tests) ; en attente du test de Kinder.
 
 **Checklist de clôture (options prises, R12) :**
 - Égalité à l'estimation : les deux équipes marquent. Bonus du maître du jeu plafonné à ±2 par équipe et par univers.
@@ -148,8 +154,4 @@ app/         régie : serveur.py, moteur.py (logique pure), finale.py, contenu.p
 
 ## 9. BACKLOG
 
-1. Application de régie (axe 7) ; en parallèle Q17 Dijon, Q13 ouverture, Q20 noms d'équipes
-3. Contenu : questions, extraits, playlists (axe 3)
-4. Animation, visuels, son (axes 4 à 6)
-5. Régie technique selon Q70 (axe 7)
-6. Répétition générale sur la vraie TV, plan B imprimé (axe 8)
+Voir « Reste, dans l'ordre » dans le bloc STATUT (source unique). Hors 2026 : aucun. Pas de plan B (D88) : le test du 23/12 en tient lieu.

@@ -50,7 +50,11 @@ On peut démarrer le squelette de l'app (affichage + scores + navigation) **en p
 - Chaque axe fermé revient avec un **bilan de clôture** → `docs/bilans/` → report dans `02-decisions.md`.
 - Un commit par mise à jour ; push systématique.
 
-## 📍 Point de reprise (15/12, soir)
+## 📍 Point de reprise (16/12, clôture de session)
+- ✅ Axe 7 régie construite et vérifiée ; ✅ axe 3 contenu validé et en JSON ; ✅ axe 5 direction artistique figée (D89) ; 💡 axe 4 textes d'animation proposés.
+- Reste : test sur la TV, visuels (agent Hermès Image), images et sons (`contenu/A-PRODUIRE.md`), décisions de Kinder, répétition du 23. **Détail ordonné : bloc STATUT de `PROJET_CONTEXTE.md`.**
+
+## Point de reprise précédent (15/12, soir)
 - ✅ Axe 1 terminé : règles des 5 univers et de la finale (`docs/sequences/`, `07-finale.md`), sauf 4.2 Dijon (Q17).
 - ✅ Axe 2 Barème terminé (`11-bareme.md`, D85) ; décision technique prise (D86 à D88) : application locale, HDMI, pas de plan B.
 - Prochaine étape : figeage puis plan de la mission « application de régie ».
