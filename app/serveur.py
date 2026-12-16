@@ -214,18 +214,26 @@ def fabrique_handler(regie, port):
     return Handler
 
 
+class Serveur(ThreadingHTTPServer):
+    def handle_error(self, request, client_address):
+        if not isinstance(sys.exc_info()[1], ConnectionError):   # une page fermée en cours de route n'est pas une erreur
+            super().handle_error(request, client_address)
+
+
 DOSSIER_CONTENU = os.path.join(RACINE_PROJET, "contenu")
 
 
 def creer_serveur(port=8080, dossier_donnees=None, dossier_contenu=None, hote="0.0.0.0"):
     dossier_donnees = dossier_donnees or os.path.join(RACINE_APP, "donnees")
     regie = Regie(dossier_donnees, dossier_contenu)
-    srv = ThreadingHTTPServer((hote, port), fabrique_handler(regie, port))
+    srv = Serveur((hote, port), fabrique_handler(regie, port))
     srv.daemon_threads = True
     return srv, regie
 
 
 def main():
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     ap = argparse.ArgumentParser(description="Régie PUGET TV SHOW")
     ap.add_argument("--port", type=int, default=8080)
     ap.add_argument("--donnees", help="dossier de l'état sauvegardé")

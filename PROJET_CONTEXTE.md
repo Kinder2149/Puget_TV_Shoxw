@@ -5,7 +5,7 @@
 > Si une demande sort de ce cadre : poser UNE question avant d'agir.
 
 **Famille** : Proche-petit groupe
-**Dernière mise à jour** : 2026-12-15
+**Dernière mise à jour** : 2026-12-16
 
 ---
 
@@ -13,17 +13,21 @@
 
 ```
 STATUT DU PROJET : Actif
-MISSION : Application de régie — Plan prêt
-ÉTAPE : 1/11 — Socle : serveur, page TV, télécommande — S — À faire
+MISSION : Application de régie — En vérification
+CAPTURE : lancer app\lancer_regie.bat sur le PC branché à la TV, ouvrir la télécommande sur le téléphone, dérouler l'émission d'exemple — regarder : écrans, scores, chronos, sons, finale, classement final, reprise après rechargement de la TV
+PHASE : Clôture
+Étape : 11/11 — Clôture — Close (implémentation) — critère : banc N3 vert, prompt de vérification rédigé, mode d'emploi en tête de app/README.md
 REPRISE
-  Fait : concept, 5 univers et leurs 15 séquences, minutage (~90 min), finale adaptée sur place, règles des 5 univers sauf 4.2 Dijon (docs/sequences/) et de la finale (docs/07-finale.md), barème (docs/11-bareme.md), choix de la régie (D86 à D88)
-  Reste : règles des séquences, barème et finale, contenu, visuels, son, régie, répétition (docs/roadmap.md)
-  Prochaine action : ouvrir le chantier dans une conversation neuve avec le prompt de lancement (docs/plan-regie.md, étape 1) ; Q17 (Dijon) en attente de Kinder
+  Fait : conception complète ; application de régie construite (11 étapes, banc N3 vert : 100 tests) ; code poussé sur main
+  Reste : vérification finale par une autre session Claude (app/PROMPT_VERIFICATION.md), test de Kinder (HDMI, téléphone, pare-feu, son), contenu réel, visuels, répétition du 23
+  Prochaine action : lancer la session de vérification avec app/PROMPT_VERIFICATION.md ; Q17 (Dijon) en attente de Kinder
   Branche : main — Kinder2149/Puget_TV_Shoxw
-  Date : 2026-12-15
+  Date : 2026-12-16
 SERVICES : section 2
 IDÉES PARQUÉES :
   - buzzers et réponses sur les téléphones des équipes (non retenu, D87)
+  - noms définitifs des équipes et des demi-équipes (Q20/Q43) : pour l'instant « Équipe rouge / turquoise », demi-équipes A et B
+  - écran de la Référence de Dijon (4.2) quand sa règle sera fixée (Q17)
 ```
 
 ---
@@ -46,7 +50,7 @@ IDÉES PARQUÉES :
 
 ## 2. STACK ET SERVICES
 
-**Stack :** socle 3 sans IA (méthode, 4_REFERENCE §5) : petit serveur Python local + pages HTML/CSS/JS (« TV » et « télécommande »), contenu en fichiers JSON ; PC relié à la TV en HDMI (D86, D87). Détail technique fixé au plan. Rien n'est construit dans `app/`.
+**Stack :** socle 3 sans IA (méthode, 4_REFERENCE §5) : petit serveur Python local + pages HTML/CSS/JS (« TV » et « télécommande »), contenu en fichiers JSON ; PC relié à la TV en HDMI (D86, D87). Construit en mission « Application de régie » : serveur Python (bibliothèque standard uniquement) + pages HTML/CSS/JS sans framework ; tests avec `unittest` et Playwright (Chrome). Mode d'emploi : `app/README.md`.
 
 **Services**
 
@@ -60,9 +64,10 @@ IDÉES PARQUÉES :
 
 ```
 docs/        conception (source de travail : décisions, déroulé, questions ouvertes, prompts visuels, bilans)
-contenu/     questions, réponses, listes de blind test (à venir)
-assets/      visuels, sons, vidéos validés (à venir)
-app/         régie et affichage TV (à venir, si Q70 retient l'application)
+contenu/     émission d'exemple (JSON) : format dans contenu/README.md ; le vrai contenu viendra ici
+assets/      visuels, sons, vidéos validés ; exemples/ (images et extraits d'essai), sons/ (sons de remplacement)
+app/         régie : serveur.py, moteur.py (logique pure), finale.py, contenu.py, conducteur.py,
+             tv/ (affichage 1920x1080), telecommande/, commun/, tests/ (banc N1/N2/N3), outils/, lancer_regie.bat, README.md
 ```
 
 ---
@@ -71,9 +76,10 @@ app/         régie et affichage TV (à venir, si Q70 retient l'application)
 
 **✅ Stables**
 - Conception de base : voir `docs/02-decisions.md`.
+- Application de régie (en vérification, mission « Application de régie ») : télécommande téléphone + page TV synchronisées, 15 séquences des 5 univers, scores et classements, chronos, sons et blind-test, finale à 4 demi-équipes, conducteur, reprise après rechargement. Émission d'exemple fournie.
 
 **🚧 En cours**
-- Conception de l'émission (phase 2) : règles des séquences.
+- Conception de l'émission : règle de la séquence 4.2 (Dijon, Q17) ; contenu réel ; animation (autres sessions).
 - Visuels génériques (prompts dans `docs/prompts/`), commencés en avance sur le cycle.
 
 **❌ Bugs connus**
@@ -103,6 +109,7 @@ app/         régie et affichage TV (à venir, si Q70 retient l'application)
 | 2026-12-15 | Projet rangé dans `applications_web`, famille Proche-petit groupe | Régie et affichage TV pilotés depuis PC ou téléphone, pour la famille |
 | 2026-12-15 | **Figeage** par Kinder : famille Proche-petit groupe, socle 3 sans IA, profil Vitrine, charte existante, vision = règles, finale, barème et régie validés | Phase 3 |
 | 2026-12-15 | Régie : socle 3 (serveur Python local + pages web) sans IA, sans service en ligne | Synchroniser la TV et le téléphone demande un petit serveur ; même principe que Pilotage |
+| 2026-12-16 | Régie construite : actions seules depuis la télécommande, état unique côté serveur sauvegardé dans `app/donnees/` (non versionné), chronos calculés sur l'heure du serveur | Reprise exacte après rechargement ou redémarrage ; aucune dérive TV / téléphone |
 | 2026-12-14 / 15 | Les décisions ✅ de `docs/02-decisions.md` (D01 à D88) sont figées ; on n'en recopie pas le détail ici | Une information vit à un seul endroit |
 
 ---
@@ -116,14 +123,25 @@ app/         régie et affichage TV (à venir, si Q70 retient l'application)
 | CLAUDE.md | ✅ | Consignes du projet, antérieures à la méthode v9 : à aligner |
 | README.md | ✅ | Carte des documents |
 | docs/ | ✅ | Toute la conception |
+| app/README.md | ✅ | Mode d'emploi de lancement et de pilotage de la régie |
+| app/PROMPT_VERIFICATION.md | ✅ | Prompt de la vérification finale (R9) |
+| contenu/README.md | ✅ | Format du contenu |
 
 ---
 
 ## 8. SESSION EN COURS
 
-**Graphify :** ☐ GRAPH_REPORT.md lu | ☑ Absent → signalé, peu utile tant qu'il n'y a pas de code (R28)
-**Objectif de la session :** reprise du dépôt et création de cette fiche
-**Résultat fin de session :** projet rangé, fiche et CHANGELOG créés
+**Graphify :** ☐ GRAPH_REPORT.md lu | ☑ Absent → à proposer à Kinder (`/graphify`, R28) ; non lancé par cette session
+**Objectif de la session :** mission « Application de régie », étapes 1 à 11
+**Résultat fin de session :** application construite et poussée sur `main` ; banc N3 vert (100 tests, 91 s, résumé dans `app/tests/resume-n3.md`) ; en attente de la vérification finale puis du test de Kinder.
+
+**Checklist de clôture (options prises, R12) :**
+- Égalité à l'estimation : les deux équipes marquent. Bonus du maître du jeu plafonné à ±2 par équipe et par univers.
+- Demi-équipes nommées « équipe rouge A / B », « turquoise A / B » (noms à décider, Q20) ; deux nuances par équipe mère (D58).
+- Émission d'exemple : blind-test à 5 s par chanson (30 s dans le vrai : champ `duree_extrait`) ; extraits et images d'essai synthétiques (`assets/exemples/`) ; jingles et bruitages synthétisés par la page TV.
+- 4.2 (Dijon) : écran « Bientôt », pas de règle (Q17).
+- Travail poussé directement sur `main`, comme demandé par le prompt de lancement (pas de branche de travail).
+- Non testé : sortie HDMI, vrai téléphone sur Wi-Fi, fenêtre du pare-feu Windows, son audible, lanceur `lancer_regie.bat` (Chrome plein écran).
 
 ---
 

@@ -1,5 +1,17 @@
 # CHANGELOG — PUGET TV SHOW
 
+- 2026-12-16 — **Mission « Application de régie » : implémentation terminée, en vérification.** Application locale (serveur Python + pages TV et télécommande) qui déroule l'émission d'exemple de bout en bout ; banc N3 vert (100 tests) ; mode d'emploi dans `app/README.md`, prompt de vérification dans `app/PROMPT_VERIFICATION.md`.
+- 2026-12-16 — Régie, étape 11 (clôture) : parcours complet N3, lanceur `lancer_regie.bat`, README, prompt de vérification.
+- 2026-12-16 — Régie, étape 10 : habillage (charte D71, transitions, écran de lancement avec adresse de la télécommande), conducteur et saut de séquence (D12), « Nouvelle émission ».
+- 2026-12-16 — Régie, étape 9 : écran de la finale (saisie X/Y des 4 demi-équipes, multiplicateurs annoncés, cumuls en deux nuances, points ajoutés au classement).
+- 2026-12-16 — Régie, étape 8 : calcul de la finale (`app/finale.py`) : tableau des gains, ×3/×5/×10 aux manches 5/8/10, somme par équipe mère, 1 point pour 1 000 €.
+- 2026-12-16 — Régie, étape 7 : sons (jingles et bruitages synthétisés ou fichiers de `assets/sons/`), extraits musicaux, blind-test à enchaînement automatique puis correction.
+- 2026-12-16 — Régie, étape 6 : écrans Culture (estimation avec la plus proche en valeur, plus ou moins, timeline carte par carte).
+- 2026-12-16 — Régie, étape 5 : écrans de questions (QCM, ouverte, pièges, image fugace 10 s, références, cartes d'époque).
+- 2026-12-16 — Régie, étape 4 : chronomètres 30/60/90 s, compteur, quiz à deux chronos (la main passe).
+- 2026-12-16 — Régie, étape 3 : scores, bonus/malus plafonné (2 par univers), classement après chaque univers, état sauvegardé.
+- 2026-12-16 — Régie, étape 2 : format du contenu (`contenu/README.md`), émission d'exemple de 15 séquences, conducteur de 61 écrans.
+- 2026-12-16 — Régie, étape 1 : socle serveur local, page TV et télécommande synchronisées (flux en direct).
 - 2026-12-15 — Réflexion close : règles des 5 univers et de la finale, barème, régie, figeage (profil Vitrine) ; plan de l'application de régie validé par Kinder (Plan prêt).
 - 2026-12-15 — Projet repris dans la méthode v9 : rangé dans `PROJETS/applications_web`, fiche `PROJET_CONTEXTE.md` créée.
 - 2026-12-14 / 15 — Conception de base (concept, 5 univers, minutage, finale) : voir `docs/02-decisions.md`.
