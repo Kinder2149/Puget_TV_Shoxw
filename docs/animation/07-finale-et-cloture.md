@@ -81,20 +81,9 @@ Quatre temps répétés à chaque manche :
 
 *Égalité :* « Égalité parfaite ! Le règlement ne le prévoit pas. Le présentateur improvise : [départage : ✅ Kinder trouvera un jeu sur place ; égalité jugée très improbable]. »
 
-## B2. Remise des prix (≈ 2 min)
+## B2. Pas de remise de prix (≈ 30 s)
 
-> « Pas de trophée ce soir : la gloire, le droit de chambrer jusqu'à l'année prochaine, et les applaudissements de la famille. » [✅ Kinder : pas de récompense finale]
-> « Mais ce n'est pas tout. Comme dans toute bonne émission, il y a les **prix spéciaux**. » [Cérémonie 💡, titres ridicules : voir README]
-
-Exemples de titres 💡 (aucun décidé) :
-- **Meilleur bluffeur** (le joueur qui a le plus fait croire qu'il savait) ;
-- **Mémoire d'éléphant** (blind-test) ;
-- **Dessinateur de l'année** ;
-- **Prix du courage** (celui qui a chanté sur demande) ;
-- **Prix du fair-play** ;
-- **Prix du spécialiste surcoté** (celui qui a annoncé une certitude et s'est trompé).
-
-> « Un prix remis par la production, **dont elle décline toute responsabilité**. »
+> « Pas de trophée ce soir : la gloire, le droit de chambrer jusqu'à l'année prochaine, et les applaudissements de la famille. » [✅ Kinder : pas de récompense finale ; ✅ pas de prix spéciaux, supprimés le 2026-12-16 (D93)]
 
 ## B3. Remerciements et générique de fin (≈ 1 min 30)
 
@@ -105,4 +94,3 @@ Exemples de titres 💡 (aucun décidé) :
 > [Générique de fin, jingle, applaudissements. 💡 Option : faux générique de fin, puis retour surprise — voir `08-sequences-humoristiques.md`, séquence 6.]
 
 ## Points à trancher (repris dans le README)
-- Cérémonie des prix spéciaux : oui/non, quels titres, remis à qui.

@@ -71,7 +71,7 @@ Variantes de produit 💡 : le **fauteuil auto-redressant pour fin de repas**, l
 > [Retour du jingle principal, retour à l'émission.]
 > *(fait penser à l'idée « faux générique de fin suivi d'une reprise » du catalogue)*
 
-Peut aussi servir à la clôture : un faux final avant les prix spéciaux.
+Peut aussi servir à la clôture : un faux final avant le vrai générique de fin.
 
 ---
 
