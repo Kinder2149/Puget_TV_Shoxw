@@ -509,11 +509,11 @@
      "id": "B23-01",
      "niv": 1,
      "image": "images/2.3-marche-de-noel.png",
-     "brief": "Marché de Noël bondé : 6 chalets, un manège, un père Noël, un chien en laisse rouge",
+     "brief": "Marché de Noël bondé : 4 chalets au premier plan, un manège, un père Noël, un chien en laisse rouge",
      "questions": [
       {
-       "question": "Combien de chalets ?",
-       "reponse": "6"
+       "question": "Combien de chalets au premier plan ?",
+       "reponse": "4"
       },
       {
        "question": "De quelle couleur est la laisse du chien ?",
@@ -532,7 +532,7 @@
      "brief": "Salon de Noël chaotique : sapin, 3 chaussettes accrochées, un chat sur le canapé, un cadeau jaune",
      "questions": [
       {
-       "question": "Combien de chaussettes ?",
+       "question": "Combien de chaussettes accrochées à la cheminée ?",
        "reponse": "3"
       },
       {
@@ -540,7 +540,7 @@
        "reponse": "sur le canapé"
       },
       {
-       "question": "De quelle couleur est le cadeau ?",
+       "question": "De quelle couleur est le grand cadeau posé sur le tapis ?",
        "reponse": "jaune"
       }
      ]
@@ -549,11 +549,11 @@
      "id": "B23-03",
      "niv": 1,
      "image": "images/2.3-banquet-gaulois.png",
-     "brief": "Banquet de village gaulois (pastiche) : 5 sangliers rôtis, un barde bâillonné attaché à un arbre, un menhir sur le dos d'un gros bonhomme à tresses rousses",
+     "brief": "Banquet de village gaulois (pastiche) : 4 sangliers rôtis, un barde bâillonné attaché à un arbre, un menhir sur le dos d'un gros bonhomme à tresses rousses",
      "questions": [
       {
        "question": "Combien de sangliers ?",
-       "reponse": "5"
+       "reponse": "4"
       },
       {
        "question": "Que fait le barde ?",
@@ -572,7 +572,7 @@
      "brief": "Cantina de l'espace (pastiche Star Wars) : 4 aliens, un droïde doré, un sabre laser vert posé sur le comptoir",
      "questions": [
       {
-       "question": "Combien d'aliens ?",
+       "question": "Combien d'aliens au bar ?",
        "reponse": "4"
       },
       {
@@ -609,15 +609,15 @@
      "id": "B23-06",
      "niv": 2,
      "image": "images/2.3-port-saint-tropez.png",
-     "brief": "Port de Saint-Tropez (pastiche gendarme) : 3 gendarmes en képi, 5 parasols, un voilier, un chien qui vole une saucisse",
+     "brief": "Port de Saint-Tropez (pastiche gendarme) : 4 gendarmes en képi, 4 parasols, un voilier, un chien qui vole une saucisse",
      "questions": [
       {
        "question": "Combien de gendarmes ?",
-       "reponse": "3"
+       "reponse": "4"
       },
       {
        "question": "Combien de parasols ?",
-       "reponse": "5"
+       "reponse": "4"
       },
       {
        "question": "Qui vole une saucisse ?",
@@ -656,8 +656,8 @@
        "reponse": "un pot de moutarde"
       },
       {
-       "question": "Combien de passants ?",
-       "reponse": "5"
+       "question": "Combien de passants à pied ?",
+       "reponse": "7"
       },
       {
        "question": "Quel animal sculpté ?",
