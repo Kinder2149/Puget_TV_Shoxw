@@ -21,14 +21,14 @@ PHASE : Clôture (régie) · Visuels clos
 REPRISE
   Fait : conception complète ; régie construite, vérifiée 8/8, poussée sur main ; contenu des 5 univers validé (D90) et converti en JSON ; textes d'animation proposés ; direction artistique V2 figée (D89) ; plan « Visuels de l'émission » validé par Kinder le 2026-12-16 (docs/plan-visuels.md) ; connexion à bigbertha vérifiée depuis le PC fixe, agent `images` en service ; chantier Visuels : étapes 1 à 3 closes (modèle fin choisi, logo A, 6 motifs d'univers et gains : 8 images ✅ validées par Kinder), étape 4 : 8 images « Ouvrez bien les yeux » faites en 🟡 (plafond de la clé : 2 $ par jour, relevé par Kinder le 16/12)
   Reste, dans l'ordre :
-   1. Chantier « Visuels » (docs/plan-visuels.md) : étape 4 close ; étape 5 (19 références au buzzer : style des pastiches à trancher par Kinder avant de lancer, modèle économique), étape 6 (clôture). Ensuite : mission de code séparée pour brancher les visuels et le style V2 dans app/commun/charte.css (fonds, écrans, scores, VHS en CSS)
+   1. Mission de code « Intégration visuels et style V2 » (app/commun/charte.css, écrans TV) : lancée le 2026-12-16 dans la session [Intégration visuels et style V2] ; sa vérification finale par une session neuve (R9) vient ensuite
    2. Test de Kinder sur la vraie TV (HDMI, téléphone, pare-feu « réseau privé », son audible) — avant le 22/12
    3. Fichiers à produire ou trouver : 52 sons (liste : contenu/A-PRODUIRE.md ; droits des extraits musicaux à vérifier) ; les 27 images sont prises par le chantier Visuels ; l'application affiche « à venir » tant qu'un fichier manque
    4. À trancher par Kinder : Q20 noms d'équipes (paires dans docs/animation/01-ouverture.md) ; joker intergénérationnel de 1.3 (consulter l'équipe adverse ou faire intervenir quelqu'un d'autre : règle et barème à aligner) ; prix spéciaux de clôture oui/non ; Q17 règle de Dijon (sinon 4.2 reste « Bientôt » et on la saute)
    5. Contrôler les ⚠ restants (D90) ; relire les textes d'animation ; deux éléments « égal » de Plus ou moins (K41P-19, K41P-20) non convertis car le validateur n'accepte que plus/moins
    6. Finitions mineures de la vérification : « Victoire de l'équipe rouge », point de connexion turquoise (pas vert), barre des scores absente des écrans de lancement, de présentation de la finale et de 4.2
    7. Répétition générale le 23/12 sur la vraie TV (chrono des textes lus, ouverture de 5 min)
-  Mission Visuels CLOSE le 2026-12-16 (27 images du contenu + logo + 6 motifs + gains ✅, vérification finale OK). Prochaine action : mission de code « brancher les visuels et le style V2 dans app/commun/charte.css » ; puis les 52 sons ; test de Kinder sur la vraie TV avant le 22/12.
+  Prochaine action : attendre le rapport de la session « Puget TV Show · Intégration visuels et style V2 » (mission Visuels close le 2026-12-16 : 27 images + logo + 6 motifs + gains ✅) ; à son retour, vérifier ses commits et son banc d'essai, puis lancer la vérification finale R9 par une session neuve et faire valider par Kinder à l'écran (app\lancer_exemple.bat).
   Branche : main — Kinder2149/Puget_TV_Shoxw
   Date : 2026-12-16
 SERVICES : section 2

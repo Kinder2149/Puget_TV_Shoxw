@@ -1,5 +1,7 @@
 # CHANGELOG — PUGET TV SHOW
 
+- 2026-12-16 — **Relais** : mission Visuels close ; mission de code « Intégration visuels et style V2 » lancée dans une session à part, rapport attendu.
+
 - 2026-12-16 — **Mission « Visuels de l'émission » close**, validée par Kinder après vérification finale (35 fichiers, 27 chemins JSON, tout ✅).
 
 - 2026-12-16 — **Visuels, étapes 4, 5 et 6 : mission close côté images.** 8 images « Ouvrez bien les yeux » (2.3) et 19 références en silhouettes + indices (3.1) produites et validées par Kinder (`assets/images/`), questions 2.3 ajustées dans `contenu/02-burger-quiz.json` ; Mario, Tigrou et Blanche-Neige refaits sans personnage entier après refus de l'agent ; coût total des étapes 4 et 5 ≈ 1,2 $. Suite : mission de code séparée (visuels + style V2 dans `app/commun/charte.css`), puis les 52 sons.
