@@ -19,7 +19,7 @@ def main():
             id_, _, ph = c.partition(":")
             api(url, {"type": "aller", "etape": ids.index(id_), "phase": int(ph or 0)})
             tv.wait_for_selector("[data-etape='%s'][data-phase='%s']" % (id_, ph or 0))
-            time.sleep(0.6)
+            time.sleep(1.0)
             tv.screenshot(path=os.path.join(sortie, "%s_%s.png" % (id_.replace("/", "-"), ph or 0)))
 
 

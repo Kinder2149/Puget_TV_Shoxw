@@ -5,7 +5,7 @@ TYPE : finale
 Tu es l'IA de vérification. Tu n'as pas codé cette mission. Tu ne corriges rien.
 
 CRITÈRES DE FIN DE MISSION (docs/plan-regie.md, validés par Kinder le 2026-12-15), un écran chacun (R32) :
-1. LANCEMENT : l'application démarre d'une commande ; l'écran de la TV montre « PUGET TV SHOW » et l'adresse de la télécommande ; la page télécommande (ouverte comme sur un téléphone, 390×900) se connecte (point vert).
+1. LANCEMENT : l'application démarre d'une commande ; l'écran de la TV montre « PUGET TV SHOW » et l'adresse de la télécommande ; la page télécommande (ouverte comme sur un téléphone, 390×900) se connecte (point turquoise).
 2. TÉLÉCOMMANDE → TV : un appui sur « Suivant » change l'écran de la TV en moins d'une seconde ; « Précédent » revient.
 3. UN EXEMPLE DE CHAQUE TYPE DE SÉQUENCE DES 5 UNIVERS, à l'écran de la TV : 1.1 QCM (réponse révélée) · 1.2 et 1.3 question ouverte (carte d'époque en 1.3) · 1.4 relais · 2.1 maximum en 30 s (chrono + compteur) · 2.2 question piège · 2.3 image visible 10 s puis masquée · 3.1 référence image / slogan · 3.2 mime-dessin · 4.1 estimation, plus ou moins, timeline · 4.2 écran « Bientôt » · 4.3 quiz à deux chronos (un seul tourne) · 5.1 quiz musical · 5.2 maximum en 30 s · 5.3 blind-test (enchaînement puis correction). Une capture par type de séquence.
 4. CLASSEMENT après un univers : points donnés depuis la télécommande, puis écran de classement.

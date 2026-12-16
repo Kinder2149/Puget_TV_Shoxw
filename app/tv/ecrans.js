@@ -157,13 +157,18 @@ RENDUS.blindtest = (e, ph, vue) => {
 // ---------------------------------------------------------------- grande finale (étape 9)
 const DEMI = ['rouge1', 'rouge2', 'turquoise1', 'turquoise2'];
 const nomDemi = (d, vue) => vue.equipes[d.replace(/[12]$/, '')] + (d.endsWith('1') ? ' · A' : ' · B');
+// « de l'équipe rouge » : élision correcte quelle que soit la façon dont l'équipe est nommée
+const deEquipe = (nom) => /^les /i.test(nom) ? 'des ' + nom.slice(4) : /^équipe\b/i.test(nom) ? "de l'" + nom.charAt(0).toLowerCase() + nom.slice(1)
+  : /^[aeiouyhéèêàâîïôûAEIOUYHÉÈ]/.test(nom) ? "d'" + nom : 'de ' + nom;
 const euros = (n) => (n > 0 ? '+' : n < 0 ? '−' : '') + Math.abs(n).toLocaleString('fr-FR') + ' €';
 const mere = (d) => d.replace(/[12]$/, '');
 
-RENDUS.finale_intro = (e, ph, vue) => `<div class="surtitre">Grande finale</div>
-  <h1 class="titre-grand" style="font-size:78px">Qui veut gagner de l'argent en masse ?</h1>
-  <div class="demis">${DEMI.map((d) => `<div class="demi ${d}">${esc(nomDemi(d, vue))}</div>`).join('')}</div>
-  <div class="mults" data-testid="multiplicateurs">${Object.entries(vue.finale.multiplicateurs).map(([m, k]) => `<div class="mult"><small>Manche ${m}</small>×${k}</div>`).join('')}</div>`;
+RENDUS.finale_intro = (e, ph, vue) => `<div class="finale-intro"><div class="texte">
+    <div class="surtitre">Grande finale</div>
+    <h1 class="titre-grand vhs-titre">Qui veut gagner de l'argent en masse ?</h1>
+    <div class="demis">${DEMI.map((d) => `<div class="demi ${d}">${esc(nomDemi(d, vue))}</div>`).join('')}</div>
+    <div class="mults" data-testid="multiplicateurs">${Object.entries(vue.finale.multiplicateurs).map(([m, k]) => `<div class="mult"><small>Manche ${m}</small>×${k}</div>`).join('')}</div></div>
+  ${affiche('gains', 520, 660, 0.78, 3, 'gains')}</div>${bandeauVHS('Grande finale — ce soir, tout peut basculer')}`;
 
 RENDUS.finale = (e, ph, vue) => {
   const f = vue.etat.finale || { resultats: [], choix: {} }, fv = vue.finale;
@@ -201,6 +206,6 @@ RENDUS.cloture = (e, ph, vue) => {
     <div class="barre" style="height:${Math.max(40, 300 * Math.max(0, t[eq]) / Math.max(1, t.rouge, t.turquoise))}px"></div>
     <div class="nom">${esc(vue.equipes[eq])}</div></div>`;
   return `<div class="surtitre">Classement final</div>
-    <h1 class="titre-grand" data-testid="vainqueur">${gagnant ? '🏆 Victoire de ' + esc(vue.equipes[gagnant]) + ' !' : 'Égalité parfaite !'}</h1>
-    <div class="classement" style="height:480px">${col('rouge')}${col('turquoise')}</div>`;
+    <h1 class="titre-grand vhs-titre" data-testid="vainqueur">${gagnant ? '🏆 Victoire ' + esc(deEquipe(vue.equipes[gagnant])) + ' !' : 'Égalité parfaite !'}</h1>
+    <div class="classement" style="height:480px">${col('rouge')}${col('turquoise')}</div>${bandeauVHS('Générique de fin — merci d\'avoir joué')}`;
 };

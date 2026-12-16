@@ -57,7 +57,8 @@ class ParcoursReel(unittest.TestCase):
             self.assertEqual(set(ids), set(vus))
             self.assertEqual(ids[api(url)["etat"]["pos"]["etape"]], "cloture")
             self.assertEqual(erreurs, [])
-            self.assertTrue({"images", "reference"} <= repères, repères)         # « image à venir » vu sur 2.3 et 3.1
+            # Les 27 images du contenu existent depuis la mission Visuels : plus aucun repère « image à venir » attendu.
+            self.assertEqual(repères, set(), repères)
             print("\n%d écrans parcourus ; débordements : %s" % (len(set(vus)), debordements or "aucun"))
             self.assertEqual(debordements, [])
 

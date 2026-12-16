@@ -11,7 +11,13 @@
 <audio id="lecteur" preload="auto"></audio>
 <div id="extrait-absent" data-testid="extrait-absent">🎵 Extrait à venir</div>
 <div id="son-banner" data-testid="son-banner">🔊 Cliquez une fois sur cet écran pour activer le son</div>
-<div id="scene"><div id="annonce" data-testid="annonce"></div><div id="ecran" data-testid="ecran"></div></div>
+<div id="scene" data-fond="nuit">
+  <div id="annonce" data-testid="annonce"></div>
+  <div id="ecran" data-testid="ecran"></div>
+  <div id="vhs" aria-hidden="true"><div class="lignes"></div><div class="bord"></div>
+    <div class="rec"><i></i>REC</div><div class="ch">CH 03</div><div class="tc">24.12.1995</div></div>
+  <div id="balayage" aria-hidden="true"></div>
+</div>
 <script src="/commun/regie.js"></script>
 <script src="tv.js"></script>
 <script src="son.js"></script>

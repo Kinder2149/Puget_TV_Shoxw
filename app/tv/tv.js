@@ -25,24 +25,49 @@ function ajuster() {
 addEventListener('resize', ajuster); ajuster();
 
 // Chaque type d'écran a son rendu : (étape, phase, vue) -> HTML
-const ICONES = { cinema: '🎬', burger: '🍔', references: '📺', culture: '🧠', musique: '🎵', finale: '🏆' };
 let INFO = null;
 fetch('/api/info').then((r) => r.json()).then((i) => { INFO = i; if (Regie.vue) rendre(Regie.vue); }).catch(() => {});
 
+// Visuels validés (assets/visuels/), chacun en 1920x1080 : centre (cx, cy) du motif, pour le recadrer dans l'affiche
+const VISUELS = {
+  logo: ['visuels/01-logo.png', 960, 525],
+  cinema: ['visuels/04-motif-cinema.png', 959, 525], burger: ['visuels/04-motif-burger.png', 945, 539],
+  references: ['visuels/04-motif-references.png', 1021, 539], culture: ['visuels/04-motif-culture.png', 960, 541],
+  musique: ['visuels/04-motif-musique.png', 958, 539], finale: ['visuels/04-motif-finale.png', 1055, 517],
+  gains: ['finale/gains.png', 905, 563],
+};
+function affiche(nom, w, h, s, rot, testid) {
+  const [f, cx, cy] = VISUELS[nom];
+  return `<div class="affiche" data-visuel="${nom}"${testid ? ` data-testid="${testid}"` : ''} style="--w:${w}px;--h:${h}px;--s:${s};--cx:${cx};--cy:${cy};--rot:${rot}deg;background-image:url(${asset(f)})"></div>`;
+}
+const bandeauVHS = (html, testid) => `<div class="bandeau-vhs"${testid ? ` data-testid="${testid}"` : ''}>${html}</div>`;
+
 const RENDUS = {
-  lancement: (e, ph, vue) => `<div class="etoiles">★ ★ ★</div><h1 class="titre-geant logo" data-testid="titre">${esc(e.data?.titre || 'PUGET TV SHOW')}</h1>
-    <div class="sous-titre">Le grand jeu télévisé de la famille</div>
-    ${INFO ? `<div class="adresse" data-testid="adresse">Télécommande : <b>${esc(INFO.telecommande)}</b></div>` : ''}`,
+  lancement: (e, ph, vue) => `<div class="lancement-scene">
+      <h1 class="sr-seul" data-testid="titre">${esc(e.data?.titre || 'PUGET TV SHOW')}</h1>
+      ${affiche('logo', 900, 560, 0.85, -3, 'logo')}
+      <div class="sous-titre vhs-titre">Le grand jeu télévisé de la famille</div></div>
+    ${bandeauVHS(INFO ? `Télécommande : <b>${esc(INFO.telecommande)}</b>` : 'Émission de Noël — en direct du salon', INFO ? 'adresse' : '')}`,
   univers: (e, ph, vue) => {
     const nums = vue.conducteur.filter((x) => x.kind === 'univers'), n = nums.findIndex((x) => x.id === e.id) + 1;
-    return `<div class="univers-num">Univers ${n} / ${nums.length}</div><div class="icone-univers">${ICONES[e.univers] || '★'}</div>
-      <h1 class="titre-geant" data-testid="titre">${esc(e.data.titre)}</h1>` + (e.data.duree_min ? `<div class="sous-titre">${e.data.duree_min} minutes</div>` : '');
+    return `<div class="univers-scene"><div class="univers-texte">
+        <div class="univers-num">Univers ${n} sur ${nums.length}</div>
+        <h1 class="titre-geant" data-testid="titre">${esc(e.data.titre)}</h1>
+        ${e.data.duree_min ? `<div class="univers-duree">${e.data.duree_min} minutes</div>` : ''}</div>
+      ${VISUELS[e.univers] ? affiche(e.univers, 780, 780, 0.82, 3) : ''}</div>`;
   },
   sequence: (e) => `<div class="surtitre">Séquence ${esc(e.data.id)}</div><h1 class="titre-grand" data-testid="titre">${esc(e.data.titre)}</h1>` +
     (e.data.a_definir ? '<div class="sous-titre">Bientôt…</div>' : ''),
 };
 
-const SANS_BARRE = ['lancement', 'univers', 'sequence', 'classement', 'cloture', 'finale_intro', 'finale', 'finale_fin', 'essai'];
+// Écrans d'ambiance (fond rouge à damier) et temps forts en cassette VHS (D89) ; tous les autres : bleu nuit uni
+const FOND_DAMIER = ['lancement', 'univers', 'sequence'];
+const VHS = ['lancement', 'finale_intro', 'cloture'];
+// Transition en bandeau (univers, séquences, classements) ; les écrans de question n'ont que la petite entrée
+const BALAYAGE = ['lancement', 'univers', 'sequence', 'classement', 'finale_intro', 'cloture'];
+
+// La barre des scores reste visible partout sauf aux écrans d'univers, de classement et de finale (qui montrent déjà les scores)
+const SANS_BARRE = ['univers', 'classement', 'cloture', 'finale', 'finale_fin', 'essai'];
 
 function barreScores(vue) {
   const t = vue.scores.total;
@@ -80,9 +105,14 @@ function annoncer(vue) {
 
 function rendre(vue) {
   const p = vue.etat.pos, e = vue.conducteur[p.etape];
-  if ($ecran.dataset.etape !== e.id) {   // nouvel écran : petite transition d'entrée
+  if ($ecran.dataset.etape !== e.id) {   // nouvel écran : petite transition d'entrée (+ bandeau pour les temps forts)
     $ecran.classList.remove('entree'); void $ecran.offsetWidth; $ecran.classList.add('entree');
+    if (BALAYAGE.includes(e.kind) && $ecran.dataset.etape) {
+      const b = document.getElementById('balayage'); b.classList.remove('va'); void b.offsetWidth; b.classList.add('va');
+    }
   }
+  $scene.dataset.fond = FOND_DAMIER.includes(e.kind) ? 'damier' : 'nuit';
+  $scene.dataset.vhs = VHS.includes(e.kind) ? '1' : '';
   $ecran.dataset.univers = e.univers || '';
   $ecran.dataset.kind = e.kind;
   $ecran.dataset.etape = e.id;

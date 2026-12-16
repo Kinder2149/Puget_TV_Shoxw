@@ -13,23 +13,22 @@
 
 ```
 STATUT DU PROJET : Actif
-MISSION : Application de régie et contenu — En attente de ton test
+MISSION : Intégration visuels et style V2 — Vérification finale à lancer
 MISSION : Visuels de l'émission (Hermès Image) — Close (validée par Kinder le 2026-12-16)
 ÉTAPE : — (mission close)
 CAPTURE : sur le PC branché à la TV en HDMI, lancer app\lancer_regie.bat, ouvrir la télécommande sur le téléphone, dérouler la vraie émission — regarder : écrans, scores, chronos, sons, finale, classement final, reprise après rechargement de la TV (émission d'exemple : app\lancer_exemple.bat)
 PHASE : Clôture (régie) · Visuels clos
 REPRISE
-  Fait : conception complète ; régie construite, vérifiée 8/8, poussée sur main ; contenu des 5 univers validé (D90) et converti en JSON ; textes d'animation proposés ; direction artistique V2 figée (D89) ; plan « Visuels de l'émission » validé par Kinder le 2026-12-16 (docs/plan-visuels.md) ; connexion à bigbertha vérifiée depuis le PC fixe, agent `images` en service ; chantier Visuels : étapes 1 à 3 closes (modèle fin choisi, logo A, 6 motifs d'univers et gains : 8 images ✅ validées par Kinder), étape 4 : 8 images « Ouvrez bien les yeux » faites en 🟡 (plafond de la clé : 2 $ par jour, relevé par Kinder le 16/12)
+  Fait : conception complète ; régie construite et poussée sur main ; contenu des 5 univers validé (D90) ; mission Visuels close (27 images, logo, 6 motifs, gains) ; mission de code « Intégration visuels et style V2 » faite le 2026-12-16 : charte.css et écrans TV au style V2 (aplats, cartouches penchés, damier, cadre VHS, transitions), logo et motifs branchés, finitions mineures faites (« Victoire de l'équipe rouge », point turquoise, barre des scores présente au lancement, à la présentation de la finale et en 4.2) ; banc N3 vert (109 tests)
   Reste, dans l'ordre :
-   1. Mission de code « Intégration visuels et style V2 » (app/commun/charte.css, écrans TV) : lancée le 2026-12-16 dans la session [Intégration visuels et style V2] ; sa vérification finale par une session neuve (R9) vient ensuite
-   2. Test de Kinder sur la vraie TV (HDMI, téléphone, pare-feu « réseau privé », son audible) — avant le 22/12
-   3. Fichiers à produire ou trouver : 52 sons (liste : contenu/A-PRODUIRE.md ; droits des extraits musicaux à vérifier) ; les 27 images sont prises par le chantier Visuels ; l'application affiche « à venir » tant qu'un fichier manque
-   4. À trancher par Kinder : Q20 noms d'équipes (paires dans docs/animation/01-ouverture.md) ; joker intergénérationnel de 1.3 (consulter l'équipe adverse ou faire intervenir quelqu'un d'autre : règle et barème à aligner) ; prix spéciaux de clôture oui/non ; Q17 règle de Dijon (sinon 4.2 reste « Bientôt » et on la saute)
-   5. Contrôler les ⚠ restants (D90) ; relire les textes d'animation ; deux éléments « égal » de Plus ou moins (K41P-19, K41P-20) non convertis car le validateur n'accepte que plus/moins
-   6. Finitions mineures de la vérification : « Victoire de l'équipe rouge », point de connexion turquoise (pas vert), barre des scores absente des écrans de lancement, de présentation de la finale et de 4.2
-   7. Répétition générale le 23/12 sur la vraie TV (chrono des textes lus, ouverture de 5 min)
-  Prochaine action : attendre le rapport de la session « Puget TV Show · Intégration visuels et style V2 » (mission Visuels close le 2026-12-16 : 27 images + logo + 6 motifs + gains ✅) ; à son retour, vérifier ses commits et son banc d'essai, puis lancer la vérification finale R9 par une session neuve et faire valider par Kinder à l'écran (app\lancer_exemple.bat).
-  Branche : main — Kinder2149/Puget_TV_Shoxw
+   1. Vérification finale R9 de l'intégration par une session neuve, puis test de Kinder à l'écran (app\lancer_exemple.bat), puis sur la vraie TV (HDMI, téléphone, pare-feu « réseau privé », son audible) — avant le 22/12
+   2. Polices de la DA (Bowlby One, Lilita One, VT323, Rubik Mono One) non installées : l'écran utilise des polices de repli (Arial Black, Impact, Consolas) ; à installer par Kinder pour le rendu exact
+   3. 52 sons à produire ou trouver (liste : contenu/A-PRODUIRE.md ; droits des extraits musicaux à vérifier)
+   4. À trancher par Kinder : Q20 noms d'équipes ; joker intergénérationnel de 1.3 ; prix spéciaux de clôture oui/non ; Q17 règle de Dijon (sinon 4.2 reste « Bientôt »)
+   5. Contrôler les ⚠ restants (D90) ; relire les textes d'animation ; deux éléments « égal » de Plus ou moins (K41P-19, K41P-20) non convertis
+   6. Répétition générale le 23/12 sur la vraie TV
+  Prochaine action : lancer la vérification finale R9 (session neuve) de la mission « Intégration visuels et style V2 » : critère = sur app\lancer_exemple.bat, la TV montre le style V2 et les visuels ; banc N3 relancé vert.
+  Branche : main — Kinder2149/Puget_TV_Show
   Date : 2026-12-16
 SERVICES : section 2
 IDÉES PARQUÉES :

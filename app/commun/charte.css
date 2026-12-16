@@ -1,7 +1,25 @@
-/* Charte PUGET TV SHOW (D71 à D75) : bleu nuit, or, rouge, turquoise, ivoire */
+/* Charte PUGET TV SHOW — direction artistique V2 « Diner pop + Cassette VHS » (D89, assets/visuels/DA-figee.md)
+   Palette fermée : bleu nuit, or, rouge, turquoise, ivoire (+ rouge foncé et turquoise foncé pour la finale).
+   Règles : aplats, contours épais, ombres dures décalées, cartouches penchés, SANS dégradé lissé, lueur ni flou. */
 :root {
   --nuit: #101C3B; --nuit2: #1a2a55; --or: #F5B82E; --rouge: #D92E42; --turq: #23B8B0; --ivoire: #F4F0E7;
+  --rouge-fonce: #9E1F30; --turq-fonce: #178079;
+  /* ombre dure : bleu nuit plus sombre pour rester visible sur les fonds bleu nuit */
+  --ombre-couleur: #0a1330;
+  --trait: 4px solid var(--nuit);
+  --ombre: 8px 8px 0 var(--ombre-couleur);
+  /* Polices de la DA ; si elles ne sont pas installées sur le PC, des polices Windows très grasses les remplacent */
+  --f-titre: "Bowlby One", "Arial Black", Impact, sans-serif;
+  --f-texte: "Lilita One", "Arial Rounded MT Bold", "Trebuchet MS", "Segoe UI", sans-serif;
+  --f-vhs: "VT323", Consolas, "Courier New", monospace;
+  --f-chrono: "Rubik Mono One", "Arial Black", Consolas, monospace;
 }
 * { box-sizing: border-box; }
 html, body { margin: 0; height: 100%; background: var(--nuit); color: var(--ivoire);
   font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif; }
+
+/* Cartouche : rectangle à coins francs, contour nuit, ombre dure, légèrement penché (jamais plus de 4°) */
+.cartouche { display: inline-block; border: var(--trait); box-shadow: var(--ombre); background: var(--or); color: var(--nuit); }
+.cartouche.or { background: var(--or); } .cartouche.rouge { background: var(--rouge); color: var(--ivoire); }
+.cartouche.turq { background: var(--turq); } .cartouche.ivoire { background: var(--ivoire); }
+.penche-g { transform: rotate(-3deg); } .penche-d { transform: rotate(3deg); }
