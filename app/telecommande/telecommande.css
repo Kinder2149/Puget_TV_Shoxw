@@ -26,3 +26,8 @@ button.discret { background: transparent; color: var(--ivoire); font-size: 14px;
 .saisie.rouge { border-left: 6px solid var(--rouge); padding-left: 8px; } .saisie.turquoise { border-left: 6px solid var(--turq); padding-left: 8px; }
 button.big { width: 100%; margin-top: 10px; border: 0; border-radius: 10px; padding: 14px; font-size: 17px; font-weight: 700; background: var(--or); color: var(--nuit); }
 button.petit { border: 0; border-radius: 8px; padding: 6px 12px; font-size: 16px; background: var(--ivoire); }
+.demi-ligne { display: flex; align-items: center; gap: 8px; padding: 6px 8px; margin-bottom: 6px; border-radius: 10px; }
+.demi-ligne span { flex: 1; font-size: 15px; } .demi-ligne b { font-size: 14px; min-width: 80px; text-align: right; }
+.demi-ligne.rouge1 { background: var(--rouge); } .demi-ligne.rouge2 { background: #a82738; } .demi-ligne.turquoise1 { background: #178079; } .demi-ligne.turquoise2 { background: #115a56; }
+button.xy { border: 2px solid var(--ivoire); background: transparent; color: var(--ivoire); font-size: 22px; font-weight: 800; width: 52px; height: 46px; border-radius: 10px; }
+button.xy.on { background: var(--or); color: var(--nuit); border-color: var(--or); }

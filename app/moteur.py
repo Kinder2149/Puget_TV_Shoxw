@@ -6,6 +6,8 @@ Le temps est injecté (`maintenant_ms`) pour que tout soit testable.
 """
 import copy
 
+import finale
+
 VERSION_ETAT = 1
 
 
@@ -229,6 +231,57 @@ def _action_son(etat, action, conducteur, t, now):
 
 SON_ACTIONS = ("son_jouer", "son_stop", "extrait_jouer", "extrait_reveler", "extrait_suivant", "blind_lancer", "blind_arreter")
 
+# ---------------------------------------------------------------- grande finale (étape 9)
+# etat["finale"] = {"choix": {demi: X|Y}, "resultats": [{manche, mult, choix, gains}], "appliquee": bool}
+
+def _finale(etat):
+    return etat.setdefault("finale", {"choix": {}, "resultats": [], "appliquee": False})
+
+
+def finale_vue(etat):
+    """Chiffres de la finale pour l'affichage (calculés ici, jamais dans les pages)."""
+    f = _finale(copy.deepcopy(etat))
+    cumul = finale.cumul_demi([r["gains"] for r in f["resultats"]])
+    prochaine = len(f["resultats"]) + 1
+    return {"cumul": cumul, "totaux": finale.total_meres(cumul), "points": finale.points_meres(cumul),
+            "prochaine": prochaine, "mult": finale.multiplicateur(prochaine), "terminee": prochaine > finale.NB_MANCHES,
+            "multiplicateurs": finale.MULTIPLICATEURS}
+
+
+def _retirer_points_finale(etat):
+    etat["journal"] = [j for j in etat["journal"] if j["kind"] != "finale"]
+    _finale(etat)["appliquee"] = False
+
+
+def _action_finale(etat, action, conducteur, t):
+    f = _finale(etat)
+    if t == "finale_choix":
+        if action["demi"] not in finale.DEMI or action["valeur"] not in ("X", "Y"):
+            raise ValueError("choix invalide")
+        f["choix"][action["demi"]] = action["valeur"]
+    elif t == "finale_valider":
+        n = len(f["resultats"]) + 1
+        if n > finale.NB_MANCHES:
+            raise ValueError("la finale est terminée")
+        gains = finale.resultat_manche(f["choix"], n)        # lève ValueError si un choix manque
+        f["resultats"].append({"manche": n, "mult": finale.multiplicateur(n), "choix": dict(f["choix"]), "gains": gains})
+        f["choix"] = {}
+        _retirer_points_finale(etat)
+    elif t == "finale_annuler":
+        if f["resultats"]:
+            f["choix"] = f["resultats"].pop()["choix"]
+            _retirer_points_finale(etat)
+    elif t == "finale_appliquer":
+        _retirer_points_finale(etat)
+        pts = finale.points_meres(finale.cumul_demi([r["gains"] for r in f["resultats"]]))
+        for eq in EQUIPES:
+            if pts[eq]:
+                etat["journal"].append({"univers": "finale", "equipe": eq, "delta": pts[eq], "kind": "finale", "etape": "finale-fin"})
+        f["appliquee"] = True
+
+
+FINALE_ACTIONS = ("finale_choix", "finale_valider", "finale_annuler", "finale_appliquer")
+
 CHRONO_ACTIONS = ("chrono_regler", "chrono_demarrer", "chrono_arreter", "chrono_raz", "compteur",
                   "q43_main", "q43_valider", "q43_passer", "q43_pause")
 
@@ -261,6 +314,8 @@ def appliquer(etat, action, conducteur, maintenant_ms=0):
         suivant(etat, conducteur)
     elif t == "precedent":
         precedent(etat, conducteur)
+    elif t in FINALE_ACTIONS:
+        _action_finale(etat, action, conducteur, t)
     elif t in SON_ACTIONS:
         _action_son(etat, action, conducteur, t, maintenant_ms)
     elif t in ("estimation_saisir", "estimation_attribuer"):

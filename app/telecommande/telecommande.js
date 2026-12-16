@@ -133,6 +133,29 @@ const PANNEAU_SONS = `<section class="bloc"><h3>Sons</h3><div class="rangee">
   <button ${act({ type: 'son_jouer', nom: 'applaudissements' })} data-testid="son-applaudissements">👏</button>
   <button ${act({ type: 'son_stop' })} data-testid="son-stop">⏹ Stop</button></div></section>`;
 
+// --- grande finale (étape 9)
+const DEMIS = ['rouge1', 'rouge2', 'turquoise1', 'turquoise2'];
+const libDemi = (d, vue) => vue.equipes[d.replace(/[12]$/, '')] + (d.endsWith('1') ? ' A' : ' B');
+const eur = (n) => (n > 0 ? '+' : n < 0 ? '−' : '') + Math.abs(n).toLocaleString('fr-FR') + ' €';
+
+PANNEAUX.finale_intro = (e, ph, vue) => bloc('Finale', `<div class="liste">4 demi-équipes (chaque équipe coupée en deux). Multiplicateurs : manche 5 ×3, manche 8 ×5, manche 10 ×10. Suivant ▶ pour commencer les manches.</div>`);
+PANNEAUX.finale = (e, ph, vue) => {
+  const f = vue.etat.finale || { choix: {}, resultats: [] }, fv = vue.finale;
+  const lignes = DEMIS.map((d) => `<div class="demi-ligne ${d}"><span>${esc(libDemi(d, vue))}</span>
+      <button class="xy ${f.choix[d] === 'X' ? 'on' : ''}" ${act({ type: 'finale_choix', demi: d, valeur: 'X' })} data-testid="choix-${d}-X">X</button>
+      <button class="xy ${f.choix[d] === 'Y' ? 'on' : ''}" ${act({ type: 'finale_choix', demi: d, valeur: 'Y' })} data-testid="choix-${d}-Y">Y</button>
+      <b>${eur(fv.cumul[d])}</b></div>`).join('');
+  const hist = f.resultats.map((r) => `<div class="liste">M${r.manche}${r.mult > 1 ? ' ×' + r.mult : ''} : ${DEMIS.map((d) => r.choix[d]).join(' ')}</div>`).join('');
+  return bloc(fv.terminee ? 'Finale terminée' : `Manche ${fv.prochaine} / 10${fv.mult > 1 ? ' — ×' + fv.mult : ''}`, lignes +
+    `<div class="rangee" style="margin-top:10px"><button class="fort" ${act({ type: 'finale_valider' })} data-testid="finale-valider">✔ Valider la manche</button>
+      <button ${act({ type: 'finale_annuler' })} data-testid="finale-annuler">↶ Annuler la dernière</button></div>
+    <div class="liste" style="margin-top:8px">Totaux : ${esc(vue.equipes.rouge)} ${eur(fv.totaux.rouge)} · ${esc(vue.equipes.turquoise)} ${eur(fv.totaux.turquoise)}</div>
+    <div class="liste">Suivant ▶ quand les manches sont finies.</div>` + hist);
+};
+PANNEAUX.finale_fin = (e, ph, vue) => bloc('Résultat de la finale', `<div class="liste">${['rouge', 'turquoise'].map((m) => `${esc(vue.equipes[m])} : ${eur(vue.finale.totaux[m])} = ${vue.finale.points[m]} point(s)`).join('<br>')}</div>
+  <button class="big" ${act({ type: 'finale_appliquer' })} data-testid="finale-appliquer">${vue.etat.finale && vue.etat.finale.appliquee ? '✔ Points ajoutés (recalculer)' : '🏆 Ajouter les points au classement'}</button>`);
+PANNEAUX.cloture = () => bloc('Clôture', '<div class="liste">Classement final à la TV. Remise des prix, générique de fin.</div>');
+
 function panneauScores(e, vue) {
   const pts = e.points || 1;
   const ligne = (eq) => {

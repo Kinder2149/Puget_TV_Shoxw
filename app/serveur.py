@@ -88,6 +88,7 @@ class Regie:
             "conducteur": self.conducteur,
             "equipes": self.equipes,
             "scores": moteur.calculer_scores(self.etat),
+            "finale": moteur.finale_vue(self.etat),
             "serveur_ms": maintenant_ms(),
             "version": self.version,
         }

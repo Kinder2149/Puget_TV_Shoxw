@@ -153,3 +153,54 @@ RENDUS.blindtest = (e, ph, vue) => {
   return `<div class="surtitre">Correction — titre par titre</div>
     <div class="liste-corr" data-testid="correction">${d.chansons.map((c, i) => `<div class="${i < k ? '' : 'cache'}" data-testid="${i < k ? 'corr-vue' : 'corr-cachee'}"><b>${i + 1}.</b>${i < k ? esc(c.interprete) + ' — ' + esc(c.titre) : '?'}</div>`).join('')}</div>`;
 };
+
+// ---------------------------------------------------------------- grande finale (étape 9)
+const DEMI = ['rouge1', 'rouge2', 'turquoise1', 'turquoise2'];
+const nomDemi = (d, vue) => vue.equipes[d.replace(/[12]$/, '')] + (d.endsWith('1') ? ' · A' : ' · B');
+const euros = (n) => (n > 0 ? '+' : n < 0 ? '−' : '') + Math.abs(n).toLocaleString('fr-FR') + ' €';
+const mere = (d) => d.replace(/[12]$/, '');
+
+RENDUS.finale_intro = (e, ph, vue) => `<div class="surtitre">Grande finale</div>
+  <h1 class="titre-grand" style="font-size:78px">Qui veut gagner de l'argent en masse ?</h1>
+  <div class="demis">${DEMI.map((d) => `<div class="demi ${d}">${esc(nomDemi(d, vue))}</div>`).join('')}</div>
+  <div class="mults" data-testid="multiplicateurs">${Object.entries(vue.finale.multiplicateurs).map(([m, k]) => `<div class="mult"><small>Manche ${m}</small>×${k}</div>`).join('')}</div>`;
+
+RENDUS.finale = (e, ph, vue) => {
+  const f = vue.etat.finale || { resultats: [], choix: {} }, fv = vue.finale;
+  const dernier = f.resultats[f.resultats.length - 1];
+  const col = (d) => `<div class="demi-col ${d}" data-testid="demi-${d}">
+      <div class="nom">${esc(nomDemi(d, vue))}</div>
+      <div class="choix" data-testid="choix-${d}">${dernier ? esc(dernier.choix[d]) : '·'}</div>
+      <div class="gain ${dernier && dernier.gains[d] < 0 ? 'neg' : 'pos'}" data-testid="gain-${d}">${dernier ? euros(dernier.gains[d]) : ''}</div>
+      <div class="cumul" data-testid="cumul-${d}">${euros(fv.cumul[d])}</div></div>`;
+  const groupe = (m) => `<div class="groupe ${m}" data-testid="groupe-${m}">
+      <div class="duo-demis">${col(m + '1')}${col(m + '2')}</div>
+      <div class="total-mere" data-testid="total-${m}">${esc(vue.equipes[m])} : <b>${euros(fv.totaux[m])}</b></div></div>`;
+  return `<div class="entete-finale"><span data-testid="manche-num">${fv.terminee ? 'Finale terminée' : 'Manche ' + fv.prochaine + ' / 10'}</span>
+      ${!fv.terminee && fv.mult > 1 ? `<span class="badge-mult" data-testid="mult-annonce">×${fv.mult}</span>` : ''}
+      ${dernier ? `<span class="dernier">Résultat de la manche ${dernier.manche}${dernier.mult > 1 ? ' (×' + dernier.mult + ')' : ''}</span>` : '<span class="dernier">Faites vos choix : X ou Y ?</span>'}</div>
+    <div class="groupes">${groupe('rouge')}${groupe('turquoise')}</div>`;
+};
+
+RENDUS.finale_fin = (e, ph, vue) => {
+  const fv = vue.finale, ap = vue.etat.finale && vue.etat.finale.appliquee;
+  const c = (m) => `<div class="fin ${m}"><div class="nom">${esc(vue.equipes[m])}</div>
+      <div class="total" data-testid="fin-total-${m}">${euros(fv.totaux[m])}</div>
+      <div class="pts-fin" data-testid="fin-points-${m}">${fv.points[m] > 0 ? '+' : fv.points[m] < 0 ? '−' : ''}${Math.abs(fv.points[m])} point${Math.abs(fv.points[m]) > 1 ? 's' : ''}</div></div>`;
+  return `<div class="surtitre">Grande finale — résultat</div>
+    <div class="duos">${c('rouge')}${c('turquoise')}</div>
+    <div class="sous-titre" data-testid="fin-statut">${ap ? '✔ Points ajoutés au classement' : '1 point pour 1 000 €'}</div>`;
+};
+
+RENDUS.cloture = (e, ph, vue) => {
+  const t = vue.scores.total, fin = vue.scores.par_univers.finale || { rouge: 0, turquoise: 0 };
+  const gagnant = t.rouge === t.turquoise ? null : (t.rouge > t.turquoise ? 'rouge' : 'turquoise');
+  const col = (eq) => `<div class="col ${eq} ${gagnant === eq ? 'premier' : ''}" data-testid="col-${eq}">
+    <div class="delta">${fin[eq] ? 'dont ' + (fin[eq] > 0 ? '+' : '') + fin[eq] + ' à la finale' : ''}</div>
+    <div class="pts" data-testid="pts-${eq}">${t[eq]}</div>
+    <div class="barre" style="height:${Math.max(40, 300 * Math.max(0, t[eq]) / Math.max(1, t.rouge, t.turquoise))}px"></div>
+    <div class="nom">${esc(vue.equipes[eq])}</div></div>`;
+  return `<div class="surtitre">Classement final</div>
+    <h1 class="titre-grand" data-testid="vainqueur">${gagnant ? '🏆 Victoire de ' + esc(vue.equipes[gagnant]) + ' !' : 'Égalité parfaite !'}</h1>
+    <div class="classement" style="height:480px">${col('rouge')}${col('turquoise')}</div>`;
+};
