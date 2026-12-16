@@ -1,5 +1,6 @@
 # CHANGELOG — PUGET TV SHOW
 
+- 2026-12-16 — **Relais (conversation de réflexion)** : visuels étapes 1 à 3 closes (8 images ✅), étape 4 faite en 🟡 (8 images 2.3), validation de Kinder attendue ; plafond de la clé d'images à 2 $ par jour.
 - 2026-12-16 — Visuels, étape 4 en cours (relais) : essai 1 des 8 images chargées 2.3 fait ; banquet-gaulois et forêt à refaire (ressemblance avec des personnages protégés), reste à ajuster les questions (document à écrire).
 - 2026-12-16 — Visuels, étape 3 : les 7 images produites (5 validées : logo, clap, burger, loupe, globe ; note, étoile+billets `04-motif-finale.png` et gains `assets/finale/gains.png` en attente de Kinder).
 
