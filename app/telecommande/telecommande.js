@@ -34,14 +34,14 @@ const fmt = (ms) => { const s = Math.ceil(ms / 1000); return `${Math.floor(s / 6
 function panneauChrono(e, vue, avecCompteur, libelle) {
   const c = chronoVue(vue, e, 'principal');
   const n = (vue.etat.compteurs && vue.etat.compteurs[e.id]) || 0;
-  return `<section class="bloc"><h3>Chronomètre</h3>
+  return `<section class="bloc chrono-bloc"><h3>Chronomètre</h3><div class="ligne-chrono">
     <div class="grosnombre" data-testid="chrono-tel" data-cle="${e.id}/principal">${fmt(c.ms)}</div>
     <div class="rangee">
       ${[30, 60, 90].map((d) => `<button ${act({ type: 'chrono_regler', duree_s: d })} data-testid="duree-${d}">${d} s</button>`).join('')}
-    </div><div class="rangee" style="margin-top:8px">
+    </div></div><div class="rangee" style="margin-top:6px">
       <button class="fort" ${act({ type: c.marche ? 'chrono_arreter' : 'chrono_demarrer' })} data-testid="chrono-bascule">${c.marche ? '⏸ Arrêter' : '▶ Démarrer'}</button>
       <button ${act({ type: 'chrono_raz' })} data-testid="chrono-raz">↺ Remettre</button>
-    </div></section>` + (avecCompteur ? `<section class="bloc"><h3>${libelle}</h3>
+    </div></section>` + (avecCompteur ? `<section class="bloc compteur-bloc"><h3>${libelle}</h3>
     <div class="rangee"><button ${act({ type: 'compteur', delta: -1 })} data-testid="compteur-moins">−1</button>
     <span class="grosnombre" data-testid="compteur-tel" style="margin:0 14px">${n}</span>
     <button class="fort" ${act({ type: 'compteur', delta: 1 })} data-testid="compteur-plus">+1</button></div></section>` : '');
@@ -55,10 +55,10 @@ PANNEAUX.compteur = (e, ph, vue) => {
   const q = (vue.etat.q43 && vue.etat.q43[e.id]) || { main: null, q: 0 };
   const question = e.data.questions[q.q % e.data.questions.length];
   const ch = (eq) => `<div class="mini ${eq}" data-testid="chrono-tel-${eq}">${esc(vue.equipes[eq])}<b>${fmt(chronoVue(vue, e, eq).ms)}</b>${q.main === eq ? ' ✋' : ''}</div>`;
-  return `<section class="bloc"><h3>Deux chronos</h3><div class="rangee">${ch('rouge')}${ch('turquoise')}</div>
-    <div class="rangee" style="margin-top:10px">
-      <button class="eq-rouge" ${act({ type: 'q43_main', equipe: 'rouge' })} data-testid="main-rouge">✋ Main : rouge</button>
-      <button class="eq-turq" ${act({ type: 'q43_main', equipe: 'turquoise' })} data-testid="main-turquoise">✋ Main : turquoise</button></div></section>
+  return `<section class="bloc duo-chronos"><h3>Deux chronos</h3><div class="rangee">${ch('rouge')}${ch('turquoise')}</div>
+    <div class="rangee mains" style="margin-top:8px">
+      <button class="eq-rouge" ${act({ type: 'q43_main', equipe: 'rouge' })} data-testid="main-rouge">✋ Main : ${esc(vue.equipes.rouge)}</button>
+      <button class="eq-turq" ${act({ type: 'q43_main', equipe: 'turquoise' })} data-testid="main-turquoise">✋ Main : ${esc(vue.equipes.turquoise)}</button></div></section>
     <section class="bloc"><h3>Question ${q.q + 1}</h3><div class="liste">${esc(question.question)}</div>
       <div class="liste fort">→ ${esc(question.reponse)}</div>
       <div class="rangee" style="margin-top:10px">
@@ -71,7 +71,8 @@ PANNEAUX.compteur = (e, ph, vue) => {
 const bloc = (titre, html) => `<section class="bloc"><h3>${titre}</h3>${html}</section>`;
 const indice = (ph, e) => ph === 0 ? 'Suivant ▶ révèle la réponse' : 'Réponse révélée à la TV';
 
-PANNEAUX.qcm = (e, ph) => bloc('Question' + (e.data.equipe ? ' — ' + e.data.equipe : ''),
+const nomEq = (eq, vue) => eq ? ' — ' + esc(vue.equipes[eq]) : '';
+PANNEAUX.qcm = (e, ph, vue) => bloc('Question' + nomEq(e.data.equipe, vue),
   `<div class="liste">${esc(e.data.question)}</div><div class="liste fort" data-testid="reponse-mj">→ ${'ABCD'[e.data.bonne]}. ${esc(e.data.reponses[e.data.bonne])}</div><div class="liste">${indice(ph, e)}</div>`);
 PANNEAUX.ouverte = (e, ph) => bloc('Question' + (e.data.pouvoir ? ' — ' + esc(e.data.pouvoir) : ''),
   `${e.data.epoque ? `<div class="liste">${esc(e.data.epoque)}</div>` : ''}<div class="liste">${esc(e.data.question)}</div><div class="liste fort" data-testid="reponse-mj">→ ${esc(e.data.reponse)}</div><div class="liste">${indice(ph, e)}</div>`);
@@ -85,7 +86,7 @@ PANNEAUX.images = (e, ph, vue) => {
   if (ph === 0) txt = 'Suivant ▶ affiche l\'image ' + e.duree + ' s (le chrono part tout seul)';
   else if (ph === 1) txt = 'Image à l\'écran… puis Suivant ▶ pour la 1re question';
   else { const k = Math.floor((ph - 2) / 2), q = d.questions[k]; txt = `Question ${k + 1}/${n} : ${esc(q.question)}<br><b>→ ${esc(q.reponse)}</b>`; }
-  return bloc('Ouvrez bien les yeux — ' + (d.equipe || ''), `<div class="liste" data-testid="images-mj">${txt}</div>`);
+  return bloc('Ouvrez bien les yeux' + nomEq(d.equipe, vue), `<div class="liste" data-testid="images-mj">${txt}</div>`);
 };
 
 // --- écrans Culture (étape 6)
@@ -95,13 +96,13 @@ PANNEAUX.estimation = (e, ph, vue) => {
     <input type="number" inputmode="decimal" enterkeyhint="done" step="any" data-testid="saisie-${eq}" value="${v[eq] ?? ''}"
       onchange="Regie.agir({type:'estimation_saisir',equipe:'${eq}',valeur:this.value})"></label>`;
   return bloc('Estimation', `<div class="liste">${esc(e.data.question)}</div>
-    <div class="liste fort" data-testid="reponse-mj">→ ${esc(e.data.reponse)} ${esc(e.data.unite || '')}</div>
+    <div class="liste fort" data-testid="reponse-mj">→ ${esc(Regie.valeur(e.data, e.data.reponse))}</div>
     <div class="rangee">${champ('rouge')}${champ('turquoise')}</div>
     <div class="liste">${ph === 0 ? 'Saisir les deux réponses, puis Suivant ▶ pour révéler' : 'Révélé à la TV'}</div>
     <button class="fort big" ${act({ type: 'estimation_attribuer' })} data-testid="estim-attribuer">🏆 Donner les points (2, ou 4 si exact)</button>`);
 };
 PANNEAUX.plusmoins = (e, ph) => bloc('Plus ou moins',
-  `<div class="liste">${esc(e.data.question)}</div><div class="liste fort" data-testid="reponse-mj">→ ${e.data.reponse.toUpperCase()} (${esc(e.data.valeur)} ${esc(e.data.unite || '')})</div><div class="liste">${indice(ph, e)}</div>`);
+  `<div class="liste">${esc(e.data.question)}</div><div class="liste fort" data-testid="reponse-mj">→ ${e.data.reponse.toUpperCase()} (${esc(Regie.valeur(e.data, e.data.valeur))})</div><div class="liste">${indice(ph, e)}</div>`);
 PANNEAUX.timeline = (e, ph, vue) => bloc('Timeline — ' + esc(e.data.titre),
   `<div class="liste">${e.data.cartes.map((c, i) => `${i + 1}. ${esc(c.texte)} (${esc(c.annee)})`).join('<br>')}</div>
    <div class="liste">${ph === 0 ? 'Les équipes ont 60 s. Suivant ▶ révèle les cartes une à une.' : `${ph}/5 cartes révélées`}</div>`) +
@@ -110,10 +111,10 @@ PANNEAUX.timeline = (e, ph, vue) => bloc('Timeline — ' + esc(e.data.titre),
 // --- sons et musique (étape 7)
 PANNEAUX.quiz_musical = (e, ph, vue) => {
   const m = (vue.etat.musique && vue.etat.musique[e.id]) || { i: -1, revele: false };
-  return panneauChrono(e, vue, true, 'Extraits trouvés') + bloc('Extraits — ' + (e.data.equipe || ''),
+  return panneauChrono(e, vue, true, 'Extraits trouvés') + bloc('Extraits' + nomEq(e.data.equipe, vue),
     `<div class="rangee"><button class="fort" ${act({ type: 'extrait_suivant' })} data-testid="extrait-suivant">▶ Extrait suivant</button>
       <button ${act({ type: 'extrait_reveler' })} data-testid="extrait-reveler">${m.revele ? 'Masquer' : 'Révéler'} le titre</button></div>` +
-    e.data.extraits.map((x, i) => `<div class="liste ${i === m.i ? 'fort' : ''}">
+    e.data.extraits.map((x, i) => `<div class="liste extrait ${i === m.i ? 'fort' : ''}">
       <button class="petit" ${act({ type: 'extrait_jouer', i })} data-testid="extrait-${i}">▶</button> ${i + 1}. ${esc(x.interprete)} — ${esc(x.titre)}</div>`).join(''));
 };
 PANNEAUX.blindtest = (e, ph, vue) => {
@@ -163,7 +164,7 @@ function panneauNoms(vue) {
   const champ = (eq) => `<label class="saisie ${eq}">${eq === 'rouge' ? 'Équipe rouge' : 'Équipe turquoise'}
     <input type="text" maxlength="24" enterkeyhint="done" data-testid="nom-${eq}" value="${esc(vue.equipes[eq])}"
       onchange="Regie.agir({type:'renommer',equipe:'${eq}',nom:this.value})"></label>`;
-  return bloc('Noms des équipes', `<div class="rangee">${champ('rouge')}${champ('turquoise')}</div>
+  return bloc('Noms des équipes', `<div class="rangee noms">${champ('rouge')}${champ('turquoise')}</div>
     <div class="liste">Écrire le nom, valider : il change à la TV. Vider le champ = nom d'origine.</div>`);
 }
 PANNEAUX.lancement = (e, ph, vue) => panneauNoms(vue);

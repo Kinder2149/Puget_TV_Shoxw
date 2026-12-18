@@ -94,10 +94,10 @@ let journalVu = null;
 function annoncer(vue) {
   const j = vue.etat.journal;
   if (journalVu !== null && j.length > journalVu) {
-    const d = j[j.length - 1];
+    const nouveaux = j.slice(journalVu);   // la finale ajoute les points des deux équipes d'un coup
     const el = document.getElementById('annonce');
-    el.textContent = `${d.delta > 0 ? '+' : ''}${d.delta} ${vue.equipes[d.equipe]}`;
-    el.className = 'vu ' + (d.delta < 0 ? 'neg' : '');
+    el.textContent = nouveaux.map((d) => `${d.delta > 0 ? '+' : ''}${d.delta} ${vue.equipes[d.equipe]}`).join('\n');
+    el.className = 'vu ' + (nouveaux.every((d) => d.delta < 0) ? 'neg' : '') + (nouveaux.length > 1 ? ' double' : '');
     clearTimeout(annoncer.t); annoncer.t = setTimeout(() => (el.className = ''), 2500);
   }
   journalVu = j.length;

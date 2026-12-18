@@ -27,5 +27,13 @@
     es.onerror = () => { R.connecte = false; R.etatConnexion && R.etatConnexion(false); };
   }
   R.demarrer = ouvrir;
+  // Une année s'écrit « 1969 » (ni espace des milliers, ni mot « année » derrière) ; les écarts se comptent en ans.
+  R.estAnnee = (d) => d.unite === 'année' || (!d.unite && /(^|\s)année(\s|$)/i.test(d.question || ''));
+  R.valeur = (d, n) => n == null ? '—' : R.estAnnee(d) ? String(n) : (Number(n).toLocaleString('fr-FR') + ' ' + (d.unite || '')).trim();
+  R.ecart = (d, n) => !R.estAnnee(d) ? R.valeur(d, n) : n + (n > 1 ? ' ans' : ' an');
+  // Une année s'écrit « 1969 » (ni espace des milliers, ni mot « année » derrière) ; les écarts se comptent en ans.
+  R.estAnnee = (d) => d.unite === 'année' || (!d.unite && /(^|\s)année(\s|$)/i.test(d.question || ''));
+  R.valeur = (d, n) => n == null ? '—' : R.estAnnee(d) ? String(n) : (Number(n).toLocaleString('fr-FR') + ' ' + (d.unite || '')).trim();
+  R.ecart = (d, n) => !R.estAnnee(d) ? R.valeur(d, n) : n + (n > 1 ? ' ans' : ' an');
   window.Regie = R;
 })();

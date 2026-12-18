@@ -88,22 +88,22 @@ RENDUS.estimation = (e, ph, vue) => {
     const gagne = ph === 1 && pret && ecart(eq) === mini;
     return `<div class="estim ${eq} ${gagne ? 'gagnant' : ''} ${ph === 1 && pret && !gagne ? 'perdant' : ''}" data-testid="estim-${eq}">
       <div class="nom">${esc(vue.equipes[eq])}</div>
-      <div class="val">${ph === 1 || v[eq] == null ? (v[eq] == null ? '…' : nombreFr(v[eq])) : '✔'}</div>
-      ${ph === 1 && pret ? `<div class="ecart">${ecart(eq) === 0 ? 'EXACT !' : 'à ' + nombreFr(ecart(eq)) + ' ' + esc(d.unite || '')}</div>` : '<div class="ecart"></div>'}</div>`;
+      <div class="val">${ph === 1 || v[eq] == null ? (v[eq] == null ? '…' : Regie.estAnnee(d) ? v[eq] : nombreFr(v[eq])) : '✔'}</div>
+      ${ph === 1 && pret ? `<div class="ecart">${ecart(eq) === 0 ? 'EXACT !' : 'à ' + esc(Regie.ecart(d, ecart(eq)))}</div>` : '<div class="ecart"></div>'}</div>`;
   };
   return `<div class="surtitre">Estimation</div>
     <div class="question-grande" data-testid="question">${esc(d.question)}</div>
     <div class="estims">${carte('rouge')}${carte('turquoise')}</div>
-    ${ph === 1 ? `<div class="reponse" data-testid="reponse">${nombreFr(d.reponse)} ${esc(d.unite || '')}</div>` : ''}`;
+    ${ph === 1 ? `<div class="reponse" data-testid="reponse">${esc(Regie.valeur(d, d.reponse))}</div>` : ''}`;
 };
 
 RENDUS.plusmoins = (e, ph, vue) => {
   const d = e.data;
   return `<div class="surtitre">Plus ou moins</div>
     <div class="question-grande" data-testid="question">${esc(d.question)}</div>
-    <div class="chiffre-annonce" data-testid="chiffre">${nombreFr(d.chiffre)} ${esc(d.unite || '')}</div>
+    <div class="chiffre-annonce" data-testid="chiffre">${esc(Regie.valeur(d, d.chiffre))}</div>
     ${ph === 1 ? `<div class="verdict ${d.reponse}" data-testid="verdict">${d.reponse === 'plus' ? '▲ PLUS' : '▼ MOINS'}</div>
-      <div class="reponse petite">${nombreFr(d.valeur)} ${esc(d.unite || '')}</div>`
+      <div class="reponse petite">${esc(Regie.valeur(d, d.valeur))}</div>`
       : '<div class="surtitre" style="margin-top:50px">Plus ou moins ?</div>'}`;
 };
 
@@ -206,6 +206,6 @@ RENDUS.cloture = (e, ph, vue) => {
     <div class="barre" style="height:${Math.max(40, 300 * Math.max(0, t[eq]) / Math.max(1, t.rouge, t.turquoise))}px"></div>
     <div class="nom">${esc(vue.equipes[eq])}</div></div>`;
   return `<div class="surtitre">Classement final</div>
-    <h1 class="titre-grand vhs-titre" data-testid="vainqueur">${gagnant ? '🏆 Victoire ' + esc(deEquipe(vue.equipes[gagnant])) + ' !' : 'Égalité parfaite !'}</h1>
+    <h1 class="titre-grand vhs-titre" data-testid="vainqueur">${gagnant ? '🏆 Victoire ' + esc(deEquipe(vue.equipes[gagnant])) + (/[!?…]\s*$/.test(vue.equipes[gagnant]) ? '' : ' !') : 'Égalité parfaite !'}</h1>
     <div class="classement" style="height:480px">${col('rouge')}${col('turquoise')}</div>${bandeauVHS('Générique de fin — merci d\'avoir joué')}`;
 };

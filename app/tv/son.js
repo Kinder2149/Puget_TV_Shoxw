@@ -70,6 +70,8 @@ const Son = {
 
   // Appelé à chaque nouvel état : exécute le son demandé par la télécommande (une seule fois).
   surVue(vue) {
+    const ecran = vue.etat.pos.etape + '/' + vue.etat.pos.phase;
+    if (ecran !== this.ecranVu) { this.ecranVu = ecran; this.absent(false); }   // le repère ne suit pas sur l'écran d'après
     const s = vue.etat.son || { seq: 0 };
     if (this.seqVue === null) { this.seqVue = s.seq; return; }     // rechargement : on ne rejoue pas
     if (s.seq === this.seqVue) return;

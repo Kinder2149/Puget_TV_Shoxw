@@ -195,3 +195,39 @@ html, body { overflow: hidden; }
 .finale-intro .titre-grand { font-size: 66px; }
 .finale-intro .demis { flex-wrap: wrap; justify-content: center; }
 .finale-intro .mults { gap: 28px; } .finale-intro .mult { font-size: 90px; padding: 4px 32px; }
+
+/* ---- retouches d'affichage du 18/12 (vérification finale) ---- */
+#annonce { max-width: 1100px; white-space: pre-line; overflow-wrap: anywhere; text-align: right; line-height: 1.2; }
+#annonce.double { top: 20px; font-size: 48px; padding: 4px 36px; }
+/* 2.3 : l'image à observer prend toute la place disponible */
+#ecran[data-kind=images][data-phase="1"] { padding-top: 20px; padding-bottom: 126px; }
+#ecran[data-kind=images][data-phase="1"] .badge-equipe { margin-bottom: 14px; }
+#ecran[data-kind=images][data-phase="1"] img.visuel { height: 740px; max-height: none; max-width: 1600px; margin-bottom: 8px; }
+.question-grande + .visuel { margin-top: 30px; }
+/* Noms d'équipes longs : ils passent à la ligne dans leur cadre au lieu d'en sortir */
+.classement .nom, .demi-col .nom, .duo .nom, .estim .nom, .fin .nom, .total-mere, .badge-equipe { max-width: 100%; overflow-wrap: anywhere; }
+.total-mere { width: 0; min-width: 100%; }
+.carte-tl { padding-left: 8px; padding-right: 8px; font-size: 36px; }
+/* Intro de finale : demi-équipes sur deux colonnes, le tout tient entre « REC » et le bandeau */
+#ecran[data-kind=finale_intro] { padding-top: 40px; padding-bottom: 196px; }
+.finale-intro .demis { display: grid; grid-template-columns: repeat(2, minmax(0, 540px)); gap: 14px 24px; margin: 24px 0 10px; }
+.finale-intro .demi { font-size: 34px; padding: 8px 20px; overflow-wrap: anywhere; }
+.finale-intro .mult { font-size: 80px; line-height: 1.15; }
+
+/* ---- retouches d'affichage du 18/12 (vérification finale) ---- */
+#annonce { max-width: 1100px; white-space: pre-line; overflow-wrap: anywhere; text-align: right; line-height: 1.2; }
+#annonce.double { top: 20px; font-size: 48px; padding: 4px 36px; }
+/* 2.3 : l'image à observer prend toute la place disponible */
+#ecran[data-kind=images][data-phase="1"] { padding-top: 20px; padding-bottom: 126px; }
+#ecran[data-kind=images][data-phase="1"] .badge-equipe { margin-bottom: 14px; }
+#ecran[data-kind=images][data-phase="1"] img.visuel { height: 740px; max-height: none; max-width: 1600px; margin-bottom: 8px; }
+.question-grande + .visuel { margin-top: 30px; }
+/* Noms d'équipes longs : ils passent à la ligne dans leur cadre au lieu d'en sortir */
+.classement .nom, .demi-col .nom, .duo .nom, .estim .nom, .fin .nom, .total-mere, .badge-equipe { max-width: 100%; overflow-wrap: anywhere; }
+.total-mere { width: 0; min-width: 100%; }
+.carte-tl { padding-left: 8px; padding-right: 8px; font-size: 36px; }
+/* Intro de finale : demi-équipes sur deux colonnes, le tout tient entre « REC » et le bandeau */
+#ecran[data-kind=finale_intro] { padding-top: 40px; padding-bottom: 196px; }
+.finale-intro .demis { display: grid; grid-template-columns: repeat(2, minmax(0, 540px)); gap: 14px 24px; margin: 24px 0 10px; }
+.finale-intro .demi { font-size: 34px; padding: 8px 20px; overflow-wrap: anywhere; }
+.finale-intro .mult { font-size: 80px; line-height: 1.15; }
