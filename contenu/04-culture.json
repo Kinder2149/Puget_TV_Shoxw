@@ -230,6 +230,30 @@
      "revelation": "Le bateau coule plus vite que le film ne se finit."
     },
     {
+     "id": "K41P-19",
+     "niv": 1,
+     "type": "plusmoins",
+     "question": "Joueurs d'une équipe de rugby à XV",
+     "chiffre": 12,
+     "valeur": 15,
+     "reponse": "plus",
+     "unite": "",
+     "points": 1,
+     "revelation": "Quinze, dont un qui mange du pâté en croûte pendant la mêlée."
+    },
+    {
+     "id": "K41P-20",
+     "niv": 1,
+     "type": "plusmoins",
+     "question": "Planètes du système solaire",
+     "chiffre": 9,
+     "valeur": 8,
+     "reponse": "moins",
+     "unite": "",
+     "points": 1,
+     "revelation": "Pluton n'est plus de la fête."
+    },
+    {
      "id": "K41P-21",
      "niv": 1,
      "type": "plusmoins",

@@ -55,8 +55,8 @@ Le maître du jeu annonce le chiffre ; réponse « plus » ou « moins » (par r
 | K41P-16 | 2 h | Durée du film « Titanic » | **Plus** | 3 h 14 | Le bateau coule plus vite que le film ne se finit. | 1 | tous | ✅ |
 | K41P-17 | 4 000 m | Altitude du mont Blanc | **Plus** | ≈ 4 806 m | Le toit de la France, ça se mérite : prévoyez un bon pique-nique. | 2 | tous | ✅ |
 | K41P-18 | 30 | États membres de l'Union européenne | **Moins** | 27 | Moins que les parfums de glace d'un marchand moyen. | 2 | adultes | ✅ |
-| K41P-19 | 15 | Joueurs d'une équipe de rugby à XV | **Égal** (piège) | 15 | Facultatif : à n'utiliser que si le maître du jeu veut un piège. | 1 | tous | ✅ |
-| K41P-20 | 8 | Planètes du système solaire | **Égal** (piège) | 8 | Facultatif : Pluton n'est plus de la fête. | 1 | tous 🧒 | ✅ |
+| K41P-19 | 12 | Joueurs d'une équipe de rugby à XV | **Plus** | 15 | Quinze, dont un qui mange du pâté en croûte pendant la mêlée. | 1 | tous | ✅ |
+| K41P-20 | 9 | Planètes du système solaire | **Moins** | 8 | Pluton n'est plus de la fête. | 1 | tous 🧒 | ✅ |
 | K41P-21 | 10 millions | Entrées de La Grande Vadrouille en France | **Plus** | ≈ 17,27 millions | Le film le plus vu de France pendant de longues années. | 1 | tous | ✅ |
 | K41P-22 | 30 | Albums de Tintin | **Moins** | 24 | Pas de quoi remplir l'étagère de tout le salon. | 1 | tous 🧒 | ✅ |
 | K41P-23 | 500 ans | Âge de Yoda quand il meurt (dans Le Retour du Jedi) | **Plus** | 900 ans | « Quand 900 ans comme moi tu auras, moins en forme tu seras. » Un grand-père très en forme quand même. | 2 | tous 🧒 | ✅ (vérifié le 18/12, docs/verification-faits.md) |
@@ -66,7 +66,6 @@ Le maître du jeu annonce le chiffre ; réponse « plus » ou « moins » (par r
 | K41P-27 | 1950 | Année de la première apparition de Mickey (Steamboat Willie) | **Moins** | 1928 | Il a 98 ans et n'a pas pris une ride. | 2 | tous 🧒 | ✅ (Steamboat Willie : première projection à New York le 18 novembre 1928) |
 | K41P-28 | 2 milliards de dollars | Recettes mondiales d'Avengers : Endgame | **Plus** | ≈ 2,9 milliards $ (selon la date de relevé) | Thanos a claqué des doigts… et le tiroir-caisse aussi. | 2 | tous | ✅ (chiffre variable selon la source : 2,8 à 2,94 Md$ ; l'annonce de 2 Md$ reste « moins » dans tous les cas) |
 
-> Les deux « égal » (K41P-19/20) sont facultatifs (la règle ne prévoit que « plus » ou « moins »).
 
 ### Timeline — 9 jeux de 5 cartes (4 attendus). Ordre chronologique donné.
 
@@ -177,7 +176,7 @@ Culture générale, réponse courte, réponse validée par le maître du jeu. Ry
 | Séquence | Attendu | Fourni |
 |---|---|---|
 | 4.1 Estimation | 8 | 15 |
-| 4.1 Plus ou moins | 16 | 28 (dont 2 pièges d'égalité facultatifs) |
+| 4.1 Plus ou moins | 16 | 28 |
 | 4.1 Timeline | 4 jeux | 9 jeux (5 anciens, 4 nouveaux) |
 | 4.2 Dijon | 8 mystères 💡 | 8 + 2 de réserve (photos à produire) |
 | 4.3 Quiz à compteur | 60 | 60 |

@@ -4,9 +4,9 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import contenu, conducteur, serveur
 
 RACINE = serveur.RACINE_PROJET
-# éléments préparés par séquence (brouillons + docs/sequences/) ; 4.1 : 15 estimations + 26 plus/moins + 9 timelines
+# éléments préparés par séquence (brouillons + docs/sequences/) ; 4.1 : 15 estimations + 28 plus/moins + 9 timelines
 ATTENDU = {"1.1": 16, "1.2": 12, "1.3": 24, "1.4": 12, "2.1": 10, "2.2": 24, "2.3": 8, "3.1": 30, "3.2": 4,
-           "4.1": 50, "4.3": 60, "5.1": 4, "5.2": 10, "5.3": 20}
+           "4.1": 52, "4.3": 60, "5.1": 4, "5.2": 10, "5.3": 20}
 
 
 class TestContenuReel(unittest.TestCase):

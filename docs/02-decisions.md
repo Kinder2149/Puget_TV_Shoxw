@@ -126,3 +126,4 @@
 | D93 | Cérémonie des prix spéciaux de la clôture : **supprimée** (Kinder, 16/12). La clôture reste : vainqueur, remerciements, générique de fin. | ✅ (16/12) |
 | D94 | Séquence 4.2 « Référence de Dijon » : **sautée** (Kinder, revue du contenu). On passe de 4.1 à 4.3 ; aucune photo à produire ; les 10 mystères restent au brouillon `contenu/brouillons/culture.md`. Tranche Q17. | ✅ 18/12 |
 | D95 | Points ⚠ du contenu (D90) **levés** après vérification web (`docs/verification-faits.md`). Corrections : Omo Micro (« poldomoldave », la date 1995 était fausse) ; « Rio » retiré des chansons avec une ville ; précisions sur les marches de la tour Eiffel, la phrase de Yoda et Burger Quiz (avec Kader Aoun). | ✅ 18/12 |
+| D96 | Plus ou moins : les deux questions « égal » (K41P-19 et K41P-20) sont remplacées : rugby « 12 joueurs ? » → plus (15) ; « 9 planètes ? » → moins (8). 28 questions au total. | ✅ 18/12 |

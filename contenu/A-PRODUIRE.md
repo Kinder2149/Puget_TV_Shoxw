@@ -126,6 +126,5 @@ Et : **R33-x** (3.1, génération opposée) : l'époque visée est indicative, �
 ## Ce qui n'est pas dans le JSON, volontairement
 
 - **4.2 Dijon** : séquence sautée (décision du 18/12), mystères conservés dans contenu/brouillons/culture.md
-- **K41P-19 et K41P-20** (Plus ou moins, réponse « égal », pièges facultatifs) : le format n'accepte que « plus » ou « moins ». Restent dans le brouillon.
 - **3.2 Mime-dessin** : les 40 cartes sont réparties en 4 passages de 10 (2 mime, 2 dessin), niveaux à parts égales ; chaque passage se joue 60 s.
 - **Éléments de réserve** (1.4, 2.1, 3.1, 5.2) : présents, marqués `"reserve": true`, placés en fin de séquence.
