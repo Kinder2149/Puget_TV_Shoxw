@@ -1,5 +1,7 @@
 # CHANGELOG — PUGET TV SHOW
 
+- 2026-12-18 — **Retouches d'affichage vérifiées** par un agent neuf : deux blocs collés en double retirés, banc N3 vert (111 tests). Restent à voir à l'écran : images 2.3, réponse 3.1 près des scores, boutons à atteindre en faisant défiler au téléphone.
+
 - 2026-12-18 — **Retouches d'affichage** après la vérification finale (défauts 2 à 14) : images du 2.3 agrandies, années écrites « 1969 », points tenant sur le téléphone, noms d'équipes longs, télécommande resserrée, badge « Extrait à venir » effacé au changement d'écran ; banc vert (111 tests) ; extraits musicaux toujours manquants, vérification neuve à faire.
 
 - 2026-12-18 — **Revue du contenu faite** : 4.2 Dijon sautée (D94), points ⚠ levés (D95), questions « égal » remplacées (D96), textes d'animation validés (D97) ; restent les choix images et sons.
