@@ -348,7 +348,6 @@ def culture():
                 d = {"id": propre(r["Jeu"]), "type": "timeline", "titre": propre(r["Thème"]), "points": 1, "cartes": cartes}
                 tl.append((0, avec_verif(d, r)))
     seqs["4.1"] = trier(est) + trier(pm) + trier(tl)
-    seqs["4.2"] = []
     items = []
     for tab in section(t, "4.3"):
         for r in tab["lignes"]:
@@ -357,16 +356,6 @@ def culture():
             items.append((niveau(r), avec_verif(d, r, d["id"] in FORCE_VERIF)))
     seqs["4.3"] = trier(items)
     return seqs
-
-
-def dijon_mysteres():
-    """Les 10 mystères de 4.2 (hors JSON : règle en attente, Q17) — pour A-PRODUIRE.md."""
-    t = lire("culture.md")
-    res = []
-    for tab in section(t, "4.2"):
-        for r in tab["lignes"]:
-            res.append((propre(r["ID"]), propre(r["Mystère (réponse)"])))
-    return res
 
 
 # ------------------------------------------------------------------ univers 5 : musique
@@ -436,6 +425,7 @@ def musique():
 # ------------------------------------------------------------------ assemblage
 UNIVERS = [("01-cinema.json", cinema), ("02-burger-quiz.json", burger), ("03-references.json", references),
            ("04-culture.json", culture), ("05-musique.json", musique)]
+SAUTEES = {"4.2"}   # décision du 18/12 : présentes dans l'exemple, pas dans la vraie émission
 
 
 def construire():
@@ -445,13 +435,12 @@ def construire():
         with open(os.path.join(EXEMPLE, fichier), encoding="utf-8") as fh:
             modele = json.load(fh)
         items = f()
+        modele["sequences"] = [s for s in modele["sequences"] if s["id"] not in SAUTEES]
         for s in modele["sequences"]:
             s["items"] = items[s["id"]]
             if s["type"] == "blindtest":
                 s["duree_extrait"] = 30
                 s["liste_taille"] = 10
-            if s["type"] == "a_definir":
-                s["note"] = "Règle en attente de Kinder (Q17). Les 10 mystères proposés sont dans contenu/brouillons/culture.md."
         sortie[fichier] = modele
     with open(os.path.join(EXEMPLE, "emission.json"), encoding="utf-8") as fh:
         em = json.load(fh)
@@ -508,11 +497,7 @@ def a_produire(sortie):
     for it in docs["3.1"]["items"]:
         if it["forme"] == "image":
             L.append("| `%s` | %s | %s | %s%s |" % (it["image"], it["support"], it["reponse"], it["mode"], " (réserve)" if it.get("reserve") else ""))
-    L += ["", "> Trois références sont à l'origine un **extrait sonore ou un générique** (R31-S6, R32-D3, R33-8) : le format `reference` ne sait afficher qu'une image ou un slogan. Une image (logo, titre, capture) suffit pour jouer ; un vrai extrait audio demanderait une évolution de l'application.", "",
-          "## Photos — 4.2 « Référence de Dijon » (règle en attente, Q17)", "",
-          "La séquence est de type `a_definir` : **aucun élément dans le JSON**. Les mystères proposés (dézoom en 3 étapes, 💡 non validé) restent dans `contenu/brouillons/culture.md` ; photos à trouver ou à faire une fois la règle figée :", ""]
-    for i, nom in dijon_mysteres():
-        L.append("- %s — %s (3 photos : `images/4.2-%s-1.jpg`, `-2.jpg`, `-3.jpg`)" % (i, nom, i.lower()))
+    L += ["", "> Trois références sont à l'origine un **extrait sonore ou un générique** (R31-S6, R32-D3, R33-8) : le format `reference` ne sait afficher qu'une image ou un slogan. Une image (logo, titre, capture) suffit pour jouer ; un vrai extrait audio demanderait une évolution de l'application."]
     L += ["", "## Extraits musicaux — 5.1 « Quiz musical » (4 playlists de 8, extraits de 5 à 10 s)", "",
           "Minutages à relever sur le fichier retenu ; « partie suggérée » = quel moment couper.", "",
           "| Fichier | Interprète — titre | Partie suggérée |", "|---|---|---|"]
@@ -541,7 +526,7 @@ def a_produire(sortie):
             L.append("| %s | %s — %s | %s |" % (sid, i, str(t)[:60], v))
     L += ["", "Et : **R33-x** (3.1, génération opposée) : l'époque visée est indicative, à confirmer avec le barème (bonus ❓)."]
     L += ["", "## Ce qui n'est pas dans le JSON, volontairement", "",
-          "- **4.2 Dijon** : 0 élément (type `a_definir`, règle en attente de Kinder, Q17) ; 10 mystères proposés dans le brouillon.",
+          "- **4.2 Dijon** : séquence sautée (décision du 18/12), mystères conservés dans contenu/brouillons/culture.md",
           "- **K41P-19 et K41P-20** (Plus ou moins, réponse « égal », pièges facultatifs) : le format n'accepte que « plus » ou « moins ». Restent dans le brouillon.",
           "- **3.2 Mime-dessin** : les 40 cartes sont réparties en 4 passages de 10 (2 mime, 2 dessin), niveaux à parts égales ; chaque passage se joue 60 s.",
           "- **Éléments de réserve** (1.4, 2.1, 3.1, 5.2) : présents, marqués `\"reserve\": true`, placés en fin de séquence.", ""]

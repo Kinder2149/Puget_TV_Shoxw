@@ -131,11 +131,10 @@
      "id": "K41E-05",
      "niv": 3,
      "type": "estimation",
-     "question": "Combien de marches pour monter jusqu'au 2ᵉ étage de la tour Eiffel, à pied ?",
+     "question": "Combien de marches les visiteurs montent-ils à pied jusqu'au 2ᵉ étage de la tour Eiffel ?",
      "reponse": 674,
      "unite": "marches",
-     "revelation": "1 665 jusqu'au sommet. Pas de panique : l'ascenseur existe.",
-     "verif": "⚠️ à revérifier : (valeur 1 665 au sommet / 674 au 2ᵉ étage : donnée usuelle du site officiel, non revérifiée dans cette session)"
+     "revelation": "1 665 jusqu'au sommet. Pas de panique : l'ascenseur existe."
     },
     {
      "id": "K41E-12",
@@ -396,8 +395,7 @@
      "reponse": "plus",
      "unite": "ans",
      "points": 1,
-     "revelation": "« Neuf cents ans, j'ai. » Un grand-père très en forme.",
-     "verif": "⚠️ (âge tiré du film : dialogue de Yoda « 900 ans », non revérifié par recherche)"
+     "revelation": "« Quand 900 ans comme moi tu auras, moins en forme tu seras. » Un grand-père très en forme quand même."
     },
     {
      "id": "K41P-24",
@@ -712,14 +710,6 @@
      ]
     }
    ]
-  },
-  {
-   "id": "4.2",
-   "titre": "Référence de Dijon",
-   "type": "a_definir",
-   "regle": "Règle à définir plus tard.",
-   "items": [],
-   "note": "Règle en attente de Kinder (Q17). Les 10 mystères proposés sont dans contenu/brouillons/culture.md."
   },
   {
    "id": "4.3",
@@ -1080,9 +1070,8 @@
     {
      "id": "K43-60",
      "niv": 2,
-     "question": "Quel humoriste a lancé l'émission Burger Quiz en 2001 ?",
-     "reponse": "Alain Chabat",
-     "verif": "⚠️ (année 2001 et créateur : connaissance générale, non revérifiée dans cette session)"
+     "question": "Quel humoriste a lancé, avec Kader Aoun, l'émission Burger Quiz en 2001 ?",
+     "reponse": "Alain Chabat"
     },
     {
      "id": "K43-35",

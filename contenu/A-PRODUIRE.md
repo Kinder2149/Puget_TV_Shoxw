@@ -48,21 +48,6 @@ Image très chargée affichée 10 s. **Les réponses valent pour l'image réalis
 
 > Trois références sont à l'origine un **extrait sonore ou un générique** (R31-S6, R32-D3, R33-8) : le format `reference` ne sait afficher qu'une image ou un slogan. Une image (logo, titre, capture) suffit pour jouer ; un vrai extrait audio demanderait une évolution de l'application.
 
-## Photos — 4.2 « Référence de Dijon » (règle en attente, Q17)
-
-La séquence est de type `a_definir` : **aucun élément dans le JSON**. Les mystères proposés (dézoom en 3 étapes, 💡 non validé) restent dans `contenu/brouillons/culture.md` ; photos à trouver ou à faire une fois la règle figée :
-
-- K42-01 — La chouette de Dijon (église Notre-Dame) (3 photos : `images/4.2-k42-01-1.jpg`, `-2.jpg`, `-3.jpg`)
-- K42-02 — La tour Philippe le Bon (3 photos : `images/4.2-k42-02-1.jpg`, `-2.jpg`, `-3.jpg`)
-- K42-03 — Le pain d'épices (3 photos : `images/4.2-k42-03-1.jpg`, `-2.jpg`, `-3.jpg`)
-- K42-04 — Un pot de moutarde de Dijon (3 photos : `images/4.2-k42-04-1.jpg`, `-2.jpg`, `-3.jpg`)
-- K42-05 — Les Hospices de Beaune (toits vernissés) (3 photos : `images/4.2-k42-05-1.jpg`, `-2.jpg`, `-3.jpg`)
-- K42-06 — Le Puits de Moïse (3 photos : `images/4.2-k42-06-1.jpg`, `-2.jpg`, `-3.jpg`)
-- K42-07 — Le lac Kir (3 photos : `images/4.2-k42-07-1.jpg`, `-2.jpg`, `-3.jpg`)
-- K42-08 — Les escargots de Bourgogne (3 photos : `images/4.2-k42-08-1.jpg`, `-2.jpg`, `-3.jpg`)
-- K42-R1 — (réserve) La place de la Libération (3 photos : `images/4.2-k42-r1-1.jpg`, `-2.jpg`, `-3.jpg`)
-- K42-R2 — (réserve) La moutarderie Fallot (Beaune) (3 photos : `images/4.2-k42-r2-1.jpg`, `-2.jpg`, `-3.jpg`)
-
 ## Extraits musicaux — 5.1 « Quiz musical » (4 playlists de 8, extraits de 5 à 10 s)
 
 Minutages à relever sur le fichier retenu ; « partie suggérée » = quel moment couper.
@@ -134,24 +119,13 @@ Minutages à relever sur le fichier retenu ; « partie suggérée » = quel mome
 
 ## Marques ⚠️ restantes (à lever avant de jouer)
 
-Conservées dans le champ `verif` des éléments JSON ; texte repris tel quel des brouillons.
-
-| Séquence | Élément | Point à vérifier |
-|---|---|---|
-| 3.1 | R32-D3 — « Midi les ... » : quelle marque jeunesse de France 5 accuei | ⚠️ « Midi les Zouzous » : nom de la case confirmé par une seule source peu fiable, à contrôler (INA / France Télévisions). |
-| 4.1 | K41E-05 — Combien de marches pour monter jusqu'au 2ᵉ étage de la tour  | ⚠️ à revérifier : (valeur 1 665 au sommet / 674 au 2ᵉ étage : donnée usuelle du site officiel, non revérifiée dans cette session) |
-| 4.1 | K41P-23 — Âge de Yoda quand il meurt (dans Le Retour du Jedi) | ⚠️ (âge tiré du film : dialogue de Yoda « 900 ans », non revérifié par recherche) |
-| 4.3 | K43-60 — Quel humoriste a lancé l'émission Burger Quiz en 2001 ? | ⚠️ (année 2001 et créateur : connaissance générale, non revérifiée dans cette session) |
-| 5.2 | M52-08 — Chansons avec un prénom de fille dans le titre | ⚠️ (exemples connus mais non revérifiés ; « Lucie » retiré, titre douteux) |
-| 5.2 | M52-04 — Chansons avec un animal dans le titre | ⚠️ (exemples non revérifiés ; le maître du jeu accepte tout titre valide, « Chantez-le ! » en cas de doute) |
-| 5.2 | M52-06 — Chansons avec une ville dans le titre | ⚠️ (exemples connus mais non revérifiés) |
-| 5.2 | M52-R2 — Chansons avec une couleur dans le titre | ⚠️ (exemples connus mais non revérifiés ; « Bleu comme toi » retiré, titre douteux) |
+Aucune : les points ⚠️ ont été vérifiés et levés le 18/12 (`docs/verification-faits.md`).
 
 Et : **R33-x** (3.1, génération opposée) : l'époque visée est indicative, à confirmer avec le barème (bonus ❓).
 
 ## Ce qui n'est pas dans le JSON, volontairement
 
-- **4.2 Dijon** : 0 élément (type `a_definir`, règle en attente de Kinder, Q17) ; 10 mystères proposés dans le brouillon.
+- **4.2 Dijon** : séquence sautée (décision du 18/12), mystères conservés dans contenu/brouillons/culture.md
 - **K41P-19 et K41P-20** (Plus ou moins, réponse « égal », pièges facultatifs) : le format n'accepte que « plus » ou « moins ». Restent dans le brouillon.
 - **3.2 Mime-dessin** : les 40 cartes sont réparties en 4 passages de 10 (2 mime, 2 dessin), niveaux à parts égales ; chaque passage se joue 60 s.
 - **Éléments de réserve** (1.4, 2.1, 3.1, 5.2) : présents, marqués `"reserve": true`, placés en fin de séquence.

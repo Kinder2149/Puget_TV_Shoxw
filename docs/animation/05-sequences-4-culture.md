@@ -1,7 +1,7 @@
 # Univers 4 — CULTURE : fiches du présentateur
 
 > 💡 **Proposé**. Textes à lire à voix haute, tirés des règles ✅ de [../sequences/4-culture.md](../sequences/4-culture.md) (4.1 et 4.3). Points : [../11-bareme.md](../11-bareme.md).
-> ⚠️ **4.2 « Référence de Dijon » : la règle n'est pas décidée (Q17)**. La fiche ci-dessous est bâtie sur la piste 💡 de Q17 ; elle ne devient valable que si Kinder valide la règle. Sinon, sauter 4.2.
+> Séquence 4.2 « Référence de Dijon » : sautée le 18/12 (D94).
 > Convention : **« guillemets »** = à dire ; [crochets] = régie ; équipes **[A]** et **[B]** (Q20).
 
 ## ▶ Entrée dans l'univers
@@ -31,14 +31,10 @@ Trois temps, enchaînés. Les questions mêlent le sérieux et le loufoque.
 **Pendant :** « Soixante secondes. Go ! » / « La carte numéro un était… [révéler] ! » / « Retenez votre souffle pour la suivante. »
 **Transition →** « Voilà pour la science. Maintenant, un petit détour par la maison. »
 
-## 4.2 Référence de Dijon — ❓ règle à définir (Q17)
-**Si la piste 💡 de Q17 est retenue**, texte proposé :
-> « Épreuve spéciale : la **Référence de Dijon**. Je vous montre une photo **très zoomée** d'un détail de Dijon. Elle se dézoome en **trois étapes**. Chaque équipe peut **verrouiller sa réponse une seule fois** : plus vous répondez tôt, plus vous gagnez de points. Mais attention : une mauvaise réponse, et c'est fini pour vous ! »
-> « À la révélation, une petite **anecdote** — parce qu'un Dijonnais qui s'ignore est un Dijonnais malheureux. »
+## 4.2 Référence de Dijon — ❌ sautée (D94)
+On passe directement de 4.1 à 4.3.
 
-**Pendant :** « Étape un… c'est très zoomé. Ça pourrait être une porte, une fenêtre, un pot de moutarde. Qui verrouille ? » / « Étape deux… on devine une… »
-**Si la règle n'est pas retenue / est remplacée :** supprimer cette fiche et passer directement de 4.1 à 4.3.
-**Transition →** « On a gardé l'accent. Voyons maintenant si vous gardez **votre calme** ! »
+---
 
 ## 4.3 Quiz à compteur (« deux chronos »)
 **À lire :**

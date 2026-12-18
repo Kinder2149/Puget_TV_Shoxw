@@ -11,7 +11,7 @@
 | [02-sequences-1-cinema.md](02-sequences-1-cinema.md) | Cinéma : entrée, 4 fiches de règles, transitions, sortie |
 | [03-sequences-2-burger-quiz.md](03-sequences-2-burger-quiz.md) | Burger Quiz : entrée, 3 fiches, transitions, sortie |
 | [04-sequences-3-references.md](04-sequences-3-references.md) | Références : entrée, 2 fiches, transitions, sortie |
-| [05-sequences-4-culture.md](05-sequences-4-culture.md) | Culture : entrée, 3 fiches (4.2 Dijon conditionnelle), transitions, sortie |
+| [05-sequences-4-culture.md](05-sequences-4-culture.md) | Culture : entrée, 2 fiches (4.2 Dijon sautée, D94), transitions, sortie |
 | [06-sequences-5-musique.md](06-sequences-5-musique.md) | Musique : entrée, 3 fiches, transitions, sortie → passage à la finale |
 | [07-finale-et-cloture.md](07-finale-et-cloture.md) | Script de la finale (4 demi-équipes, manches ×3/×5/×10, conversion) et de la clôture |
 | [08-sequences-humoristiques.md](08-sequences-humoristiques.md) | 6 séquences humoristiques proposées (Q51), avec leur texte |
@@ -37,7 +37,7 @@
 ❓ **Reste à trancher**
 1. **Noms d'équipes** : choisir une paire parmi celles de `01-ouverture.md` (ou autre).
 2. **Joker intergénérationnel** : la règle 1.3 (`sequences/1-cinema.md`) et le barème parlent de **consulter l'équipe adverse** (« si juste, l'équipe consultée gagne 1 »). La précision de Kinder (faire intervenir quelqu'un d'autre) est-elle un remplacement, ou le joueur de **l'autre équipe** qui répond ? À mettre à jour dans la règle et le barème si besoin.
-3. **4.2 Référence de Dijon** (Q17) : ✅ repoussée à plus tard par Kinder ; fiche conditionnelle en attendant, on saute 4.2 si la règle n'est pas prête.
+3. **4.2 Référence de Dijon** (Q17) : ✅ sautée le 18/12 (D94).
 4. ~~Cérémonie de prix spéciaux~~ : ✅ supprimée par Kinder le 2026-12-16 (D93).
 5. Minutage des textes lus (≈ 30 à 45 s par fiche), à vérifier en répétition le 23/12, surtout les 5 min d'ouverture.
 

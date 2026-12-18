@@ -20,8 +20,8 @@
 - ~~Q12~~ — Remplacé par D09 : la structure en 5 actes cède la place aux 5 univers.
 - Q13 — Ouverture de l'émission : générique + présentation des candidats (cartes) + constitution des équipes sur place ?
 - ~~Q14~~ — ✅ Résolu le 15/12 → minutage validé dans [10-deroule.md](10-deroule.md).
-- ~~Q16~~ — ✅ Résolu le 15/12 → `docs/sequences/` (D80 à D84), sauf 4.2 Dijon (Q17).
-- Q17 — Règle de « Référence de Dijon » : Kinder y reviendra plus tard. 💡 Piste du 15/12 : photo très zoomée d'un détail de Dijon, dézoom en 3 étapes, chaque équipe verrouille sa réponse une fois (plus tôt = plus de points), anecdote à la révélation ; 8 mystères préparés.
+- ~~Q16~~ — ✅ Résolu le 15/12 → `docs/sequences/` (D80 à D84), 4.2 Dijon sautée (D94).
+- ~~Q17~~ — ✅ Tranché le 18/12 → D94 : la séquence 4.2 « Référence de Dijon » est sautée.
 
 ### Équipes
 - Q20 — (paires proposées dans `docs/animation/01-ouverture.md`, à choisir) Les 2 noms d'équipes (+ les noms des 4 demi-équipes pour la finale ?).

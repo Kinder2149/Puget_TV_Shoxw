@@ -19,7 +19,7 @@ Une seule réponse sur ardoise ; la plus proche gagne. Les révélations ont tou
 | K41E-02 | En quelle année le premier homme a-t-il marché sur la Lune ? | 1969 | année | Neil Armstrong, Apollo 11. Tintin, lui, y avait mis les pieds en 1954 : avec Milou et le capitaine, et avec 15 ans d'avance. | 1 | tous 🧒 | ✅ |
 | K41E-03 | Combien d'habitants compte la France, à peu près ? | 68 000 000 | habitants | Environ 68 millions… dont plusieurs millions ont déjà vu La Grande Vadrouille. | 2 | tous | ✅ |
 | K41E-04 | Quelle distance sépare la Terre de la Lune ? | 384 400 | kilomètres | Distance moyenne. Han Solo ferait ça en un clin d'œil… mais en « parsecs », qui est une distance, pas un temps. | 2 | tous | ✅ |
-| K41E-05 | Combien de marches pour monter jusqu'au 2ᵉ étage de la tour Eiffel, à pied ? | 674 | marches | 1 665 jusqu'au sommet. Pas de panique : l'ascenseur existe. | 3 | adultes | ✅ (valeur 1 665 au sommet / 674 au 2ᵉ étage : donnée usuelle du site officiel, non revérifiée dans cette session) |
+| K41E-05 | Combien de marches les visiteurs montent-ils à pied jusqu'au 2ᵉ étage de la tour Eiffel ? | 674 | marches | 1 665 jusqu'au sommet. Pas de panique : l'ascenseur existe. | 3 | adultes | ✅ (vérifié le 18/12, docs/verification-faits.md) |
 | K41E-06 | Combien de pays sont membres de l'ONU ? | 193 | pays | Plus qu'il n'y a de langues dans votre famille, probablement. | 2 | adultes | ✅ |
 | K41E-07 | Quelle est l'altitude de l'Everest ? | 8 849 | mètres | Mesure de 2020 : 8 848,86 m. Sacrément haut pour un tas de cailloux. | 2 | tous | ✅ |
 | K41E-08 | Combien d'habitants compte Dijon ? | 159 000 | habitants | 159 346 en 2021 (Insee, population municipale). Une ville, un pot de moutarde par frigo (probablement). | 2 | tous | ✅ |
@@ -59,7 +59,7 @@ Le maître du jeu annonce le chiffre ; réponse « plus » ou « moins » (par r
 | K41P-20 | 8 | Planètes du système solaire | **Égal** (piège) | 8 | Facultatif : Pluton n'est plus de la fête. | 1 | tous 🧒 | ✅ |
 | K41P-21 | 10 millions | Entrées de La Grande Vadrouille en France | **Plus** | ≈ 17,27 millions | Le film le plus vu de France pendant de longues années. | 1 | tous | ✅ |
 | K41P-22 | 30 | Albums de Tintin | **Moins** | 24 | Pas de quoi remplir l'étagère de tout le salon. | 1 | tous 🧒 | ✅ |
-| K41P-23 | 500 ans | Âge de Yoda quand il meurt (dans Le Retour du Jedi) | **Plus** | 900 ans | « Neuf cents ans, j'ai. » Un grand-père très en forme. | 2 | tous 🧒 | ⚠️ (âge tiré du film : dialogue de Yoda « 900 ans », non revérifié par recherche) |
+| K41P-23 | 500 ans | Âge de Yoda quand il meurt (dans Le Retour du Jedi) | **Plus** | 900 ans | « Quand 900 ans comme moi tu auras, moins en forme tu seras. » Un grand-père très en forme quand même. | 2 | tous 🧒 | ✅ (vérifié le 18/12, docs/verification-faits.md) |
 | K41P-24 | 1970 | Année de la naissance d'Astérix dans Pilote | **Moins** | 1959 | Plus vieux que Johnny n'a eu de tubes. | 2 | tous | ✅ |
 | K41P-25 | 20 millions | Entrées des Visiteurs en France | **Moins** | ≈ 13,7 millions | Mais 13,7 M, c'est déjà beaucoup de « Okay ». | 2 | tous | ✅ |
 | K41P-26 | 1950 | Année de sortie de Blanche-Neige (premier long métrage de Disney) | **Moins** | 1937 | Les 7 nains sont plus vieux que vos parents. | 2 | tous 🧒 | ✅ (1937, première en Amérique ; sortie française : 4 mai 1938) |
@@ -168,7 +168,7 @@ Culture générale, réponse courte, réponse validée par le maître du jeu. Ry
 | K43-57 | Combien d'étoiles figurent sur le drapeau européen ? | 12 | 2 | tous | ✅ |
 | K43-58 | Quel apéritif (vin blanc + crème de cassis) porte le nom d'un maire de Dijon ? | Le kir | 2 | adultes | ✅ |
 | K43-59 | Quel animal est le symbole de Dijon (celui qu'on caresse de la main gauche) ? | La chouette | 2 | tous | ✅ |
-| K43-60 | Quel humoriste a lancé l'émission Burger Quiz en 2001 ? | Alain Chabat | 2 | adultes | ⚠️ (année 2001 et créateur : connaissance générale, non revérifiée dans cette session) |
+| K43-60 | Quel humoriste a lancé, avec Kader Aoun, l'émission Burger Quiz en 2001 ? | Alain Chabat | 2 | adultes | ✅ (vérifié le 18/12, docs/verification-faits.md) |
 
 ---
 
@@ -182,5 +182,5 @@ Culture générale, réponse courte, réponse validée par le maître du jeu. Ry
 | 4.2 Dijon | 8 mystères 💡 | 8 + 2 de réserve (photos à produire) |
 | 4.3 Quiz à compteur | 60 | 60 |
 
-**Points ⚠️ restants** : K41E-05 (marches 674 / 1 665 non revérifiées), K41P-23 (âge de Yoda, dialogue du film), K42-03 (date 1796 du pain d'épices Mulot & Petitjean), K43-60 (année 2001 de Burger Quiz). Les autres ⚠️ du brouillon précédent (tour Eiffel, moutarde, tramway, marches de la tour Philippe le Bon, anecdote moutarde, place de la Libération, moutarderie Fallot) sont réglés : voir le rapport de la session.
+**Points ⚠️** : aucun, levés le 18/12 (`docs/verification-faits.md`).
 Question supprimée par manque de source : « consommation de moutarde par Français » (K41E-09 d'origine) : les sources donnent 1 kg ou 2 kg sans source officielle (Tribunal du Net / facarospauls.com) ; remplacée par la question sur La Grande Vadrouille.

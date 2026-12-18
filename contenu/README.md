@@ -34,7 +34,7 @@ Une **séquence** : `id` (ex. `"1.1"`), `titre`, `type`, `regle` (rappel court a
 | `compteur` | 4.3 | tous les éléments sont des questions `{question, reponse}` d'un seul écran ; `duree` 60 |
 | `quiz_musical` | 5.1 | une playlist par élément : `equipe` (`"rouge"`/`"turquoise"`), `extraits` : liste de `{src, interprete, titre}` ; `duree` 60 |
 | `blindtest` | 5.3 | chansons `{src, interprete, titre}`, jouées d'affilée ; `duree_extrait` (secondes par chanson, 30 en vrai) |
-| `a_definir` | 4.2 | pas d'élément ; l'écran annonce « Bientôt » |
+| `a_definir` | aucune (4.2 sautée) | pas d'élément ; l'écran annonce « Bientôt » |
 
 ## Champs facultatifs
 - Tout élément : `id` (repère du brouillon, ex. `C11-04`), `niv` (1 facile à 3 difficile ; les éléments sont classés par niveau croissant), `revelation` (petite phrase du maître du jeu), `verif` (⚠️ à lever avant de jouer), `reserve: true` (élément de réserve, placé en fin de séquence). La régie ignore ces champs : ils servent au maître du jeu et aux relectures.

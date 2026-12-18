@@ -23,7 +23,7 @@
 | 4.1 Estimation | 2 pour la plus proche ; 4 si exacte | ~4 |
 | 4.1 Plus ou moins | 1 par bonne réponse | ~6 |
 | 4.1 Timeline | 1 par carte à la bonne place | ~3 |
-| 4.2 Dijon | ❓ en attente (Q17) | — |
+| 4.2 Dijon | — séquence sautée (D94) | — |
 | 4.3 Deux chronos | 10 pour l'équipe qui garde du temps | ~5 |
 | 5.1 Quiz musical | 1 par extrait trouvé | ~8 |
 | 5.2 30 secondes musique | 1 par chanson valide | ~12 |

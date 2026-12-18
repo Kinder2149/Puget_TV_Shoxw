@@ -6,7 +6,7 @@ import contenu, conducteur, serveur
 RACINE = serveur.RACINE_PROJET
 # éléments préparés par séquence (brouillons + docs/sequences/) ; 4.1 : 15 estimations + 26 plus/moins + 9 timelines
 ATTENDU = {"1.1": 16, "1.2": 12, "1.3": 24, "1.4": 12, "2.1": 10, "2.2": 24, "2.3": 8, "3.1": 30, "3.2": 4,
-           "4.1": 50, "4.2": 0, "4.3": 60, "5.1": 4, "5.2": 10, "5.3": 20}
+           "4.1": 50, "4.3": 60, "5.1": 4, "5.2": 10, "5.3": 20}
 
 
 class TestContenuReel(unittest.TestCase):
@@ -25,7 +25,11 @@ class TestContenuReel(unittest.TestCase):
         self.assertEqual(sum(len(p["extraits"]) for p in self.seqs["5.1"]["items"]), 32)
         self.assertEqual(sum(len(i["cartes"]) for i in self.seqs["3.2"]["items"]), 40)
         self.assertEqual(sum(len(i["questions"]) for i in self.seqs["2.3"]["items"]), 24)
-        self.assertEqual(self.seqs["4.2"]["type"], "a_definir")
+
+    def test_4_2_sautee(self):
+        seqs = [e["data"]["id"] for e in conducteur.construire(self.c) if e["kind"] == "sequence"]
+        self.assertNotIn("4.2", seqs)
+        self.assertEqual(seqs[seqs.index("4.1") + 1], "4.3")
 
     def test_ordre_de_difficulte_croissante(self):
         for sid in ("1.1", "1.2", "2.2", "2.3", "4.3"):
@@ -38,9 +42,9 @@ class TestContenuReel(unittest.TestCase):
             res = [bool(i.get("reserve")) for i in self.seqs[sid]["items"]] if sid != "1.1" else []
             self.assertEqual(res, sorted(res), sid)
 
-    def test_marques_a_verifier_conservees(self):
+    def test_aucune_marque_a_verifier_restante(self):
         ids = {i.get("id") for s in self.seqs.values() for i in s["items"] if "verif" in i}
-        self.assertTrue({"R32-D3", "K41E-05", "K41P-23", "K43-60", "M52-04", "M52-06", "M52-08", "M52-R2"} <= ids, ids)
+        self.assertEqual(ids, set())
 
     def test_conducteur_complet(self):
         cond = conducteur.construire(self.c)

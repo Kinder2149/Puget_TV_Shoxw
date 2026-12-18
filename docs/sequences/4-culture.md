@@ -1,6 +1,6 @@
 # Univers 4 — CULTURE : règles des séquences
 
-> ✅ 4.1 et 4.3 validées le 15/12 ; ❓ 4.2 à définir plus tard (Q17). Durée de l'univers : 12 min, classement compris (D09c).
+> ✅ 4.1 et 4.3 validées le 15/12 ; 4.2 sautée le 18/12 (D94). Durée de l'univers : 12 min, classement compris (D09c).
 > Contenu préparé en double, choix et adaptation sur place par le maître du jeu (D09d).
 > Points : voir [../11-bareme.md](../11-bareme.md) (D85).
 
@@ -12,7 +12,7 @@ Questions sérieuses et loufoques mélangées (« Combien de moutarde un Dijonna
 3. **Timeline** : chaque équipe reçoit 5 cartes (inventions, événements, films, objets) et les remet dans l'ordre chronologique en 60 s ; correction révélée carte par carte à la TV. Une par équipe, **4 jeux de 5 cartes préparés**.
 
 ## 4.2 Référence de Dijon
-❓ Règle à définir plus tard (Q17). Piste 💡 dans `03-questions-ouvertes.md`.
+❌ Séquence sautée le 18/12 (D94) : on passe de 4.1 à 4.3.
 
 ## 4.3 Quiz à compteur (esprit « deux chronos »)
 - Deux chronomètres de 60 s, un par équipe, affichés à la TV ; seul celui de l'équipe qui a la main tourne.

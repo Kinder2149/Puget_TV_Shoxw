@@ -25,7 +25,7 @@
 |---|---|---|---|---|---|---|---|
 | R32-D1 | Image | Quel dessin animé Disney (1994) met en scène un lionceau nommé Simba ? | Le Roi Lion | Et son oncle Scar n'est pas un modèle de famille. | 1 | tous 🧒 | ✅ |
 | R32-D2 | Image du fort | Quelle émission de télévision se tient dans un fort au large de l'île d'Aix et se termine par la salle du Trésor ? | Fort Boyard | Première diffusion le 7 juillet 1990 ; le Père Fouras en est le personnage central. | 2 | adultes | ✅ |
-| R32-D3 | Générique / logo | « Midi les ... » : quelle marque jeunesse de France 5 accueillait les tout-petits à l'heure du déjeuner ? | Zouzous (« Midi les Zouzous ») | Marque lancée en 1999 sur La Cinquième / France 5. ⚠️ « Midi les Zouzous » : nom de la case confirmé par une seule source peu fiable, à contrôler (INA / France Télévisions). | 2 | tous 🧒 | ⚠️ |
+| R32-D3 | Générique / logo | « Midi les ... » : quelle marque jeunesse de France 5 accueillait les tout-petits à l'heure du déjeuner ? | Zouzous (« Midi les Zouzous ») | Marque lancée en 1999 sur La Cinquième / France 5. | 2 | tous 🧒 | ✅ (vérifié le 18/12, docs/verification-faits.md) |
 | R32-D4 | Image | Quel étalon sauvage, héros d'un dessin animé DreamWorks de 2002, a pour chanteur Bryan Adams ? | Spirit | « Spirit, l'étalon des plaines » : un cheval qui ne dit pas un mot. | 1 | tous 🧒 | ✅ |
 | R32-D5 | Image | Quel jeu de blocs qui tombent, venu de Russie, est un classique de la Game Boy ? | Tetris | Créé en 1984 par Alexeï Pajitnov. | 2 | tous | ✅ |
 | R32-D6 | Slogan | « Orangina, secouez-... » | moi | Le slogan « Secouez-moi » vient du fait qu'il faut mélanger la pulpe. | 1 | tous | ✅ |
@@ -37,7 +37,7 @@ Colonne **Époque** : la référence vise une époque ; l'équipe envoie un joue
 | ID | Époque visée | Support | Question | Réponse | Révélation | Niv | Âge | Vérif |
 |---|---|---|---|---|---|---|---|---|
 | R33-1 | Années 70-80 (ancien) | Image + thème | Quel robot géant défend la Terre dans un dessin animé japonais, avec des « fulguropoings » ? | Goldorak | Première diffusion en France le 3 juillet 1978, dans « Récré A2 » sur Antenne 2. | 2 | 50+ | ✅ |
-| R33-2 | Années 90 (ancien) | Extrait de pub | Dans la pub Omo Micro avec des singes : « Omo Micro, tutti rikiki, maousse ... » | costo | Les singes y parlent une langue inventée, lancée pour la marque en 1995. | 3 | adultes | ✅ |
+| R33-2 | Années 90 (ancien) | Extrait de pub | Dans la pub Omo Micro avec des singes : « Omo Micro, tutti rikiki, maousse ... » | costo | Les singes y parlent une langue inventée, le « poldomoldave », star de la pub des années 90. | 3 | adultes | ✅ |
 | R33-3 | Années 80 | Image | Quel casse-tête de 6 faces colorées se « mélange » et se résout ? | Le Rubik's Cube | Inventé en 1974 par Ernő Rubik, mondialement célèbre dans les années 80. | 1 | tous | ✅ |
 | R33-4 | Années 2010-20 (jeune) | Image | Quel jeu en ligne à succès permet de bâtir en cubes et de survivre aux monstres comme les creepers ? | Minecraft | Sorti en 2011. | 1 | 10+ 🧒 | ✅ |
 | R33-5 | Années 2010-20 | Image | Quel jeu de bataille royale a popularisé la danse « Floss » ? | Fortnite | Sorti en 2017. | 2 | 10+ 🧒 | ✅ |
@@ -152,4 +152,4 @@ Cartes en papier. Mime = personnages et scènes ; dessin = objets et personnages
 | Goldorak, Tamagotchi, Manège enchanté, Fort Boyard, Lego, Among Us | ✅ dates confirmées (Goldorak 3/7/1978 ; Tamagotchi 23/11/1996 au Japon ; Manège 1963-64 selon les sources ; Fort Boyard 7/7/1990) | Wikipédia, MyAnimeList, presse |
 | Minecraft 2011, Fortnite 2017, Rubik 1974, Tetris 1984 | culture générale certaine, non sondée (pas de page trouvée par la recherche) | — |
 
-**Points ⚠️** : R32-D3 (nom exact de la case « Midi les Zouzous », seule la marque Zouzous depuis 1999 est confirmée). R33-x : l'époque est indicative, à contrôler avec le barème (bonus ❓).
+**Points ⚠️** : aucun, levés le 18/12 (`docs/verification-faits.md`). R33-x : l'époque est indicative, à contrôler avec le barème (bonus ❓).

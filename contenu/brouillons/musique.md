@@ -77,13 +77,13 @@ Réponse : titre de chanson, valable sans l'artiste ; « Chantez-le ! » si dout
 | M52-01 | **Chansons de Claude François** | Alexandrie Alexandra, Comme d'habitude, Cette année-là, Le Téléphone pleure, Le Lundi au soleil, Magnolias for ever | 1 | tous | ✅ (années : Lundi au soleil 1972, Téléphone 1974, Magnolias 1977 confirmés ; « Cette année-là » : hit de l'été 1976 selon Deezer, adaptation d'un titre de 1963) |
 | M52-02 | **Chansons de Jean-Jacques Goldman** (seul ou en groupe) | Il suffira d'un signe, Quand la musique est bonne, Envole-moi, Encore un matin, Là-bas, Au bout de mes rêves, Né en 17 à Leidenstadt | 2 | tous | ✅ (Il suffira d'un signe 1981 ; Quand la musique est bonne 1982 ; Envole-moi et Encore un matin 1984 ; Là-bas 1987 avec Sirima ; Au bout de mes rêves 1982/83) |
 | M52-03 | Chansons de Noël | Petit Papa Noël, Jingle Bells, Vive le vent, Mon beau sapin, Last Christmas, All I Want for Christmas Is You | 1 | tous | ✅ |
-| M52-04 | Chansons avec un animal dans le titre | Eye of the Tiger, Le Lion est mort ce soir, Les Sardines, Le Loup, la Biche et le Chevalier | 2 | tous | ⚠️ (exemples non revérifiés ; le maître du jeu accepte tout titre valide, « Chantez-le ! » en cas de doute) |
+| M52-04 | Chansons avec un animal dans le titre | Eye of the Tiger, Le Lion est mort ce soir, Les Sardines, Le Loup, la Biche et le Chevalier | 2 | tous | ✅ (vérifié le 18/12, docs/verification-faits.md) |
 | M52-05 | Chansons de Disney (n'importe quel film) | Libérée délivrée, Hakuna Matata, Le Cercle de la vie, Il en faut peu pour être heureux, Bibbidi-Bobbidi-Boo | 1 | tous 🧒 | ✅ (Hakuna Matata, *Le Roi Lion*, 1994, confirmé ; les autres titres : connaissance générale) |
-| M52-06 | Chansons avec une ville dans le titre | New York New York, San Francisco, Paris s'éveille, Rio | 2 | tous | ⚠️ (exemples connus mais non revérifiés) |
+| M52-06 | Chansons avec une ville dans le titre | New York New York, San Francisco, Paris s'éveille | 2 | tous | ✅ (vérifié le 18/12, docs/verification-faits.md) |
 | M52-07 | **Chansons de Johnny Hallyday** | Allumer le feu, Que je t'aime, Je suis né dans la rue, L'envie, Quelque chose de Tennessee, Le Pénitencier, Gabrielle | 2 | tous | ✅ (Pénitencier 1964, Que je t'aime 1969, Je suis né dans la rue 1969, Gabrielle 1976, Quelque chose de Tennessee 1985, L'envie 1987/88, Allumer le feu 1998) |
-| M52-08 | Chansons avec un prénom de fille dans le titre | Alexandrie Alexandra, Angie, Caroline, Michelle, Marinella, Gloria | 1 | tous | ⚠️ (exemples connus mais non revérifiés ; « Lucie » retiré, titre douteux) |
+| M52-08 | Chansons avec un prénom de fille dans le titre | Alexandrie Alexandra, Angie, Caroline, Michelle, Marinella, Gloria | 1 | tous | ✅ (vérifié le 18/12, docs/verification-faits.md) |
 | M52-R1 | (réserve) **Chansons de Mozart, l'opéra rock** | Tatoue-moi, L'Assasymphonie, Six pieds sous terre | 2 | adultes | ✅ (trois titres confirmés comme présents dans le spectacle de 2009) |
-| M52-R2 | (réserve) Chansons avec une couleur dans le titre | Yellow, Purple Rain, Noir c'est noir, Yellow Submarine, La vie en rose, Back in Black | 1 | tous | ⚠️ (exemples connus mais non revérifiés ; « Bleu comme toi » retiré, titre douteux) |
+| M52-R2 | (réserve) Chansons avec une couleur dans le titre | Yellow, Purple Rain, Noir c'est noir, Yellow Submarine, La vie en rose, Back in Black | 1 | tous | ✅ (vérifié le 18/12, docs/verification-faits.md) |
 
 ---
 
@@ -131,5 +131,5 @@ Chaque chanson : environ 30 s ; les équipes notent **interprète + titre dans l
 | 5.2 | 8 sujets | 8 + 2 réserve |
 | 5.3 | 20 chansons | 20 (2 listes de 10) |
 
-**Points ⚠️ restants** : exemples des sujets 5.2 M52-04, M52-06 et M52-R2 (titres non revérifiés ; le maître du jeu valide à l'oreille avec « Chantez-le ! »), M52-08 (exemples non revérifiés). Le générique Dragon Ball Z (interprète non établi : Bernard Minet et Ariane Carletti sont cités selon les sources) a été retiré du jeu.
+**Points ⚠️** : aucun, levés le 18/12 (`docs/verification-faits.md`).
 Aucun minutage ni fichier audio : à faire quand les sources seront choisies (droits à vérifier).
