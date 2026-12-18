@@ -15,16 +15,11 @@
 STATUT DU PROJET : Actif
 MISSION : Revue du contenu — En chantier
 REPRISE
-  Fait : conception, régie, télécommande v2 ; revue du contenu avec Kinder faite le 18/12 (4.2 sautée D94, ⚠ levés D95, « égal » remplacés D96, textes d'animation validés D97), tests app/tests/test_*.py verts
-  Reste : 1 deux choix de Kinder (images, sons) · 2 sons et musique (52 extraits) · 3 polices de la DA à installer · 4 vérification finale R9 puis test de Kinder sur la vraie TV (avant le 22/12) · 5 répétition générale le 23/12
-  Prochaine action : poser à Kinder, une question à la fois : (a) faut-il encore la recherche de vraies images par Hermès Recherche (les 27 images du contenu sont validées ; recommandation : non) ; (b) quels sons télécharger d'abord, docs/plan-sons.md §5 (recommandation : playlists A1 rouge et B1 turquoise du 5.1 + liste L1 du blind-test, 26 fichiers, qu'il télécharge lui-même) ; noter les réponses dans docs/02-decisions.md
+  Fait : régie + télécommande v2 ; revue du contenu (18/12) ; vérification finale du 18/12 réussie (docs/bilans/2026-12-18-verification-finale.md) ; ses défauts « gênant » 2 à 8 et « mineur » 9 à 14 retouchés et constatés à l'écran le 18/12 (banc : 111 tests verts) ; reste connu, accepté par personne : au téléphone 390×900, les boutons Sons (et au quiz musical le bas des points) demandent encore de faire défiler, idem les Sons sur tablette 820×1180 au quiz musical
+  Reste : 1 vérification des retouches par un agent ou une session neuve (V:\DEV\METHODO\3_CHANTIER.md) · 2 deux choix de Kinder (images : encore la recherche Hermès ? reco non ; sons : lesquels d'abord, docs/plan-sons.md §5, reco playlists A1 rouge et B1 turquoise du 5.1 + liste L1, 26 fichiers), à noter dans docs/02-decisions.md · 3 sons et musique (52 extraits) · 4 polices de la DA · 5 test de Kinder sur la vraie TV (avant le 22/12 ; regarder : images du 2.3 depuis le canapé, intro de finale, télécommande sur ses vrais appareils) · 6 répétition le 23/12
+  Prochaine action : lancer l'agent « verificateur » sur le commit « Retouches d'affichage » (git log) avec pour critères les défauts 2 à 14 du bilan de vérification ; captures refaites avec audit.py et montage.py (dossier C:\Users\vcout\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\side-session-notes\local_13fad71d-3d1b-4fe4-bef5-bfec052ee085 ; « python audit.py <sortie> tv » ou « 390x900 », données temporaires, app/donnees non touché)
   Branche : main — Kinder2149/Puget_TV_Show
   Date : 2026-12-18
-SERVICES : section 2
-IDÉES PARQUÉES :
-  - buzzers et réponses sur les téléphones des équipes (non retenu, D87)
-  - noms définitifs des équipes et des demi-équipes (Q20/Q43) : pour l'instant « Équipe rouge / turquoise », demi-équipes A et B
-  - Référence de Dijon (4.2) : sautée (D94), mystères conservés dans contenu/brouillons/culture.md
 ```
 
 ---

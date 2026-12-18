@@ -1,5 +1,7 @@
 # CHANGELOG — PUGET TV SHOW
 
+- 2026-12-18 — **Retouches d'affichage** après la vérification finale (défauts 2 à 14) : images du 2.3 agrandies, années écrites « 1969 », points tenant sur le téléphone, noms d'équipes longs, télécommande resserrée, badge « Extrait à venir » effacé au changement d'écran ; banc vert (111 tests) ; extraits musicaux toujours manquants, vérification neuve à faire.
+
 - 2026-12-18 — **Revue du contenu faite** : 4.2 Dijon sautée (D94), points ⚠ levés (D95), questions « égal » remplacées (D96), textes d'animation validés (D97) ; restent les choix images et sons.
 
 - 2026-12-16 — **Remise à plat de la fiche** (mission de la méthode) : mission « Visuels de l'émission (Hermès Image) » close (validée par Kinder le 2026-12-16), sortie du bloc STATUT. Retiré du bloc, conservé mot pour mot :
