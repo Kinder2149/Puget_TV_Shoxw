@@ -1,6 +1,6 @@
 # Animation & séquences — textes du présentateur (axe 4)
 
-> 💡 **Tout est proposé, rien n'est décidé.** Ces textes habillent les règles ✅ déjà validées (`docs/sequences/`, `07-finale.md`, `11-bareme.md`) sans les modifier. Ils ne deviennent officiels que si Kinder les valide (CLAUDE.md règle 1).
+> ✅ **Textes validés le 18/12 (D97)** : les prioritaires un à un, les autres en bloc ; retouches possibles en direct (D12) et à la répétition. Ils habillent les règles (`docs/sequences/`, `07-finale.md`, `11-bareme.md`) sans les modifier.
 > Écrits le 2026-12-16. Ton : chaleureux, grand public, une touche de parodie (D04), pour un public de 10 à 80 ans.
 
 ## Les fichiers
@@ -35,8 +35,8 @@
 - **Pas de pause** avant la finale : on enchaîne.
 
 ❓ **Reste à trancher**
-1. **Noms d'équipes** : choisir une paire parmi celles de `01-ouverture.md` (ou autre).
-2. **Joker intergénérationnel** : la règle 1.3 (`sequences/1-cinema.md`) et le barème parlent de **consulter l'équipe adverse** (« si juste, l'équipe consultée gagne 1 »). La précision de Kinder (faire intervenir quelqu'un d'autre) est-elle un remplacement, ou le joueur de **l'autre équipe** qui répond ? À mettre à jour dans la règle et le barème si besoin.
+1. ~~Noms d'équipes~~ : ✅ rouge / turquoise (D92).
+2. ~~Joker intergénérationnel~~ : ✅ un joueur de l'autre génération (D92).
 3. **4.2 Référence de Dijon** (Q17) : ✅ sautée le 18/12 (D94).
 4. ~~Cérémonie de prix spéciaux~~ : ✅ supprimée par Kinder le 2026-12-16 (D93).
 5. Minutage des textes lus (≈ 30 à 45 s par fiche), à vérifier en répétition le 23/12, surtout les 5 min d'ouverture.

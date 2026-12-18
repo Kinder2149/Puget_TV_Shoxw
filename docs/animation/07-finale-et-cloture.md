@@ -1,6 +1,6 @@
 # Finale et clôture : scripts du présentateur
 
-> 💡 **Proposé**. Règles de référence ✅ : [../07-finale.md](../07-finale.md) (D50 à D59) et [../11-bareme.md](../11-bareme.md) (1 point pour 1 000 €, sans plafond). Rien n'est changé aux règles.
+> ✅ **Validé le 18/12 (D97)**. Règles de référence ✅ : [../07-finale.md](../07-finale.md) (D50 à D59) et [../11-bareme.md](../11-bareme.md) (1 point pour 1 000 €, sans plafond). Rien n'est changé aux règles.
 > ✅ Kinder (16/12) : il connaît ce jeu par cœur, **aucun détail de manche à écrire**. Il affiche les valeurs de gain potentielles et, à chaque manche, le suivi des euros de chaque équipe. Ce script reste donc **générique** : modèle de phrases par manche, à piocher si utile.
 > Durées : finale **18 min**, clôture **5 min** (D09c).
 

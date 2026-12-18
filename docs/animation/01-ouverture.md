@@ -1,6 +1,6 @@
 # Script d'ouverture de l'émission (Q13)
 
-> 💡 **Proposé** — rien ici n'est décidé. Texte pour le présentateur, à dire tel quel ou à plier à sa façon (D12 : liberté de modifier en direct).
+> ✅ **Validé le 18/12 (D97)**. Texte pour le présentateur, à dire tel quel ou à plier à sa façon (D12 : liberté de modifier en direct).
 > Durée visée : **5 min** (D09c). Répond à la question Q13 : générique + présentation + constitution des équipes sur place (D22, D20).
 > Les mots entre [crochets] sont des indications de régie ou des trous à remplir (noms d'équipes : Q20, pas encore tranchés).
 
@@ -42,7 +42,7 @@ Le générique tourne. Le présentateur fait son entrée **pendant** les derniè
 
 > « Parfait ! Place aux noms. Ce soir, la production vous en offre un, tout chaud. »
 
-**Noms d'équipes proposés 💡** (Kinder a demandé une proposition ; rien n'est choisi). Le présentateur pioche une paire, ou la laisse choisir parmi deux :
+**Noms d'équipes : « Équipe rouge / Équipe turquoise » (D92), bouton Renommer.** Idées non retenues, gardées pour mémoire :
 | Paire | Clin d'œil |
 |---|---|
 | **Les Moutardes** / **Les Cassis** | Dijon : moutarde (jaune/or) et cassis (rouge) ; collent à la palette |

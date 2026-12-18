@@ -5,7 +5,7 @@
 > Si une demande sort de ce cadre : poser UNE question avant d'agir.
 
 **Famille** : Proche-petit groupe
-**Dernière mise à jour** : 2026-12-16
+**Dernière mise à jour** : 2026-12-18
 
 ---
 
@@ -15,16 +15,16 @@
 STATUT DU PROJET : Actif
 MISSION : Revue du contenu — En chantier
 REPRISE
-  Fait : conception, régie, contenu des 5 univers (D90), missions Visuels et Intégration V2 (partie technique validée par Kinder le 2026-12-16), télécommande v2, banc N3 vert (110 tests) ; Q20, D92 et D93 tranchées le 2026-12-16
-  Reste : 1 revue du contenu avec Kinder (Q17 Dijon, ⚠ D90, textes d'animation, K41P-19 et K41P-20) · 2 recherche d'images par Hermès Recherche · 3 sons et musique (52 sons) · 4 polices de la DA à installer · 5 vérification finale R9 puis test de Kinder sur la vraie TV (avant le 22/12) · 6 répétition générale le 23/12 (détail : CHANGELOG du 2026-12-16)
-  Prochaine action : avec Kinder, trancher Q17 (règle de Dijon : garder la piste « dézoom en 3 étapes » ou sauter 4.2), puis lui faire relire les textes d'animation et lever les ⚠ du contenu (D90).
-  Branche : main — Kinder2149/Puget_TV_Show (tout est envoyé au 2026-12-16)
-  Date : 2026-12-16
+  Fait : conception, régie, télécommande v2 ; revue du contenu avec Kinder faite le 18/12 (4.2 sautée D94, ⚠ levés D95, « égal » remplacés D96, textes d'animation validés D97), tests app/tests/test_*.py verts
+  Reste : 1 deux choix de Kinder (images, sons) · 2 sons et musique (52 extraits) · 3 polices de la DA à installer · 4 vérification finale R9 puis test de Kinder sur la vraie TV (avant le 22/12) · 5 répétition générale le 23/12
+  Prochaine action : poser à Kinder, une question à la fois : (a) faut-il encore la recherche de vraies images par Hermès Recherche (les 27 images du contenu sont validées ; recommandation : non) ; (b) quels sons télécharger d'abord, docs/plan-sons.md §5 (recommandation : playlists A1 rouge et B1 turquoise du 5.1 + liste L1 du blind-test, 26 fichiers, qu'il télécharge lui-même) ; noter les réponses dans docs/02-decisions.md
+  Branche : main — Kinder2149/Puget_TV_Show
+  Date : 2026-12-18
 SERVICES : section 2
 IDÉES PARQUÉES :
   - buzzers et réponses sur les téléphones des équipes (non retenu, D87)
   - noms définitifs des équipes et des demi-équipes (Q20/Q43) : pour l'instant « Équipe rouge / turquoise », demi-équipes A et B
-  - écran de la Référence de Dijon (4.2) quand sa règle sera fixée (Q17)
+  - Référence de Dijon (4.2) : sautée (D94), mystères conservés dans contenu/brouillons/culture.md
 ```
 
 ---

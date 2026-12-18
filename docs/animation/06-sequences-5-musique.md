@@ -1,6 +1,6 @@
 # Univers 5 — MUSIQUE : fiches du présentateur
 
-> 💡 **Proposé**. Textes à lire à voix haute, tirés des règles ✅ de [../sequences/5-musique.md](../sequences/5-musique.md). Points : [../11-bareme.md](../11-bareme.md).
+> ✅ **Validé le 18/12 (D97)**. Textes à lire à voix haute, tirés des règles ✅ de [../sequences/5-musique.md](../sequences/5-musique.md). Points : [../11-bareme.md](../11-bareme.md).
 > Convention : **« guillemets »** = à dire ; [crochets] = régie ; équipes **[A]** et **[B]** (Q20).
 
 ## ▶ Entrée dans l'univers

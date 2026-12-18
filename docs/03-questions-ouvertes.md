@@ -18,13 +18,13 @@
 - ~~Q10~~ — ✅ Résolu → D09 (5 univers et leurs séquences).
 - ~~Q11~~ — ✅ Fil continu (score cumulé D41).
 - ~~Q12~~ — Remplacé par D09 : la structure en 5 actes cède la place aux 5 univers.
-- Q13 — Ouverture de l'émission : générique + présentation des candidats (cartes) + constitution des équipes sur place ?
+- ~~Q13~~ — ✅ Résolu le 18/12 → D97 : [animation/01-ouverture.md](animation/01-ouverture.md).
 - ~~Q14~~ — ✅ Résolu le 15/12 → minutage validé dans [10-deroule.md](10-deroule.md).
 - ~~Q16~~ — ✅ Résolu le 15/12 → `docs/sequences/` (D80 à D84), 4.2 Dijon sautée (D94).
 - ~~Q17~~ — ✅ Tranché le 18/12 → D94 : la séquence 4.2 « Référence de Dijon » est sautée.
 
 ### Équipes
-- Q20 — (paires proposées dans `docs/animation/01-ouverture.md`, à choisir) Les 2 noms d'équipes (+ les noms des 4 demi-équipes pour la finale ?).
+- ~~Q20~~ — ✅ D92 : « Équipe rouge / Équipe turquoise », bouton Renommer.
 - Q21 — Règle d'équilibrage des générations sur place.
 - Q22 — Besoin ou non d'un capitaine (à revoir pendant la conception des manches).
 

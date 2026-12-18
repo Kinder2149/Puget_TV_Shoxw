@@ -1,6 +1,6 @@
 # Séquences humoristiques : sélection proposée (Q51)
 
-> ✅ **Kinder (16/12) : les 6 sont gardées**, il choisira sur place celles qu'il utilise. ✅ La **fausse pub** est retenue, placée juste avant la finale. Le détail de chaque texte reste 💡.
+> ✅ **Kinder (16/12) : les 6 sont gardées**, il choisira sur place celles qu'il utilise. ✅ La **fausse pub** est retenue, placée juste avant la finale. ✅ Textes validés en bloc le 18/12 (D97).
 > Avant : 💡 **Proposé** — aucune n'est retenue. Q51 reste ouverte ; **on ne retire aucune idée du catalogue** ([../06-sequences-animations.md](../06-sequences-animations.md) §2 reste entier, D65). Ces 6 sont un choix de départ parmi les 💡 du catalogue, pas un tri.
 > Principe : des **respirations** de 30 à 60 s, pas des interruptions (⚠️ du catalogue). Version minimale du jour J : **2 ou 3 suffisent** (roadmap, axe 4).
 > Ton : humour bon enfant, jamais sarcastique (concept). Elles se glissent dans le temps des classements ou des transitions, sans rallonger l'émission.

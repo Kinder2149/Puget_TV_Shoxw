@@ -1,6 +1,6 @@
 # Univers 3 — RÉFÉRENCES : fiches du présentateur
 
-> 💡 **Proposé**. Textes à lire à voix haute, tirés des règles ✅ de [../sequences/3-references.md](../sequences/3-references.md). Points : [../11-bareme.md](../11-bareme.md).
+> ✅ **Validé le 18/12 (D97)**. Textes à lire à voix haute, tirés des règles ✅ de [../sequences/3-references.md](../sequences/3-references.md). Points : [../11-bareme.md](../11-bareme.md).
 > Convention : **« guillemets »** = à dire ; [crochets] = régie ; équipes **[A]** et **[B]** (Q20).
 
 ## ▶ Entrée dans l'univers
@@ -10,7 +10,7 @@
 
 ## 3.1 Références au buzzer (3 modes)
 **À lire :**
-> « Première épreuve : les **Références au buzzer**. Une référence pop apparaît à l'écran : une image, un son, un slogan à compléter. Vous buzzez avec l'objet, première main gagne. Mauvaise réponse : l'adversaire répond. Deux points la bonne réponse. »
+> « Première épreuve : les **Références au buzzer**. Une référence pop apparaît à l'écran : une image ou un slogan à compléter. Vous buzzez avec l'objet, première main gagne. Mauvaise réponse : l'adversaire répond. Deux points la bonne réponse. »
 > « Trois modes qui s'enchaînent, trois références chacun. »
 > « **Mode 1 — Solo.** Une personne par équipe. Pas d'aide, pas de public, juste vous et votre enfance. »
 > « **Mode 2 — Duo.** Deux personnes par équipe, composées librement. Vous pouvez vous parler. Vous avez le droit de vous disputer. »
